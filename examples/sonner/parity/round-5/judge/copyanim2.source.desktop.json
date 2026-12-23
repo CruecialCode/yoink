@@ -1,0 +1,882 @@
+[
+  {
+    "idx": 0,
+    "anims": [
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 1.5,
+        "seenAt": 32,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 164.6,
+        "seenAt": 198,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 2003.3,
+        "seenAt": 2031,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 2165.2,
+        "seenAt": 2198,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      }
+    ],
+    "post": [
+      [
+        -20,
+        "A",
+        1,
+        1
+      ],
+      [
+        -4,
+        "A",
+        1,
+        1
+      ],
+      [
+        15,
+        "A",
+        0.881,
+        0.935
+      ],
+      [
+        32,
+        "A",
+        0.714,
+        0.846
+      ],
+      [
+        48,
+        "A",
+        0.561,
+        0.769
+      ],
+      [
+        65,
+        "A",
+        0.421,
+        0.703
+      ],
+      [
+        82,
+        "A",
+        0.297,
+        0.64
+      ],
+      [
+        98,
+        "A",
+        0.189,
+        0.586
+      ],
+      [
+        115,
+        "A",
+        0.1,
+        0.546
+      ],
+      [
+        131,
+        "A",
+        0.036,
+        0.516
+      ],
+      [
+        147,
+        "A",
+        0.003,
+        0.501
+      ],
+      [
+        164,
+        "A",
+        0,
+        0.5
+      ],
+      [
+        180,
+        "B",
+        0.155,
+        0.58
+      ],
+      [
+        198,
+        "B",
+        0.321,
+        0.668
+      ],
+      [
+        215,
+        "B",
+        0.47,
+        0.744
+      ],
+      [
+        230,
+        "B",
+        0.606,
+        0.809
+      ],
+      [
+        247,
+        "B",
+        0.728,
+        0.867
+      ],
+      [
+        264,
+        "B",
+        0.832,
+        0.919
+      ],
+      [
+        281,
+        "B",
+        0.915,
+        0.963
+      ],
+      [
+        296,
+        "B",
+        0.974,
+        0.988
+      ],
+      [
+        313,
+        "B",
+        1,
+        1
+      ],
+      [
+        332,
+        "B",
+        1,
+        1
+      ],
+      [
+        348,
+        "B",
+        1,
+        1
+      ],
+      [
+        364,
+        "B",
+        1,
+        1
+      ],
+      [
+        380,
+        "B",
+        1,
+        1
+      ],
+      [
+        1998,
+        "B",
+        1,
+        1
+      ],
+      [
+        2015,
+        "B",
+        0.901,
+        0.94
+      ],
+      [
+        2032,
+        "B",
+        0.732,
+        0.855
+      ],
+      [
+        2047,
+        "B",
+        0.578,
+        0.786
+      ],
+      [
+        2065,
+        "B",
+        0.436,
+        0.71
+      ],
+      [
+        2080,
+        "B",
+        0.31,
+        0.654
+      ],
+      [
+        2097,
+        "B",
+        0.2,
+        0.598
+      ],
+      [
+        2113,
+        "B",
+        0.109,
+        0.552
+      ],
+      [
+        2131,
+        "B",
+        0.042,
+        0.518
+      ],
+      [
+        2148,
+        "B",
+        0.004,
+        0.501
+      ],
+      [
+        2165,
+        "B",
+        0,
+        0.5
+      ],
+      [
+        2180,
+        "A",
+        0.149,
+        0.575
+      ],
+      [
+        2198,
+        "A",
+        0.313,
+        0.668
+      ],
+      [
+        2215,
+        "A",
+        0.464,
+        0.74
+      ],
+      [
+        2231,
+        "A",
+        0.602,
+        0.805
+      ],
+      [
+        2248,
+        "A",
+        0.724,
+        0.87
+      ],
+      [
+        2263,
+        "A",
+        0.828,
+        0.914
+      ],
+      [
+        2281,
+        "A",
+        0.913,
+        0.961
+      ],
+      [
+        2296,
+        "A",
+        0.972,
+        0.987
+      ],
+      [
+        2315,
+        "A",
+        0.999,
+        1
+      ],
+      [
+        2330,
+        "A",
+        1,
+        1
+      ],
+      [
+        2347,
+        "A",
+        1,
+        1
+      ],
+      [
+        2363,
+        "A",
+        1,
+        1
+      ],
+      [
+        2380,
+        "A",
+        1,
+        1
+      ],
+      [
+        2397,
+        "A",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "idx": 1,
+    "anims": [
+      {
+        "type": "CSSTransition",
+        "prop": "background-color",
+        "target": "BUTTON.code-block_copyButton___ka9N",
+        "start": null,
+        "seenAt": -303,
+        "duration": 200,
+        "delay": 0,
+        "easing": "ease",
+        "fill": "backwards",
+        "keyframes": [
+          {
+            "offset": 0,
+            "easing": "linear"
+          },
+          {
+            "offset": 1,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "type": "CSSTransition",
+        "prop": "opacity",
+        "target": "BUTTON.code-block_copyButton___ka9N",
+        "start": null,
+        "seenAt": -303,
+        "duration": 200,
+        "delay": 0,
+        "easing": "ease",
+        "fill": "backwards",
+        "keyframes": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "type": "CSSTransition",
+        "prop": "background-color",
+        "target": "BUTTON.code-block_copyButton___ka9N",
+        "start": -305.7,
+        "seenAt": -288,
+        "duration": 200,
+        "delay": 0,
+        "easing": "ease",
+        "fill": "backwards",
+        "keyframes": [
+          {
+            "offset": 0,
+            "easing": "linear"
+          },
+          {
+            "offset": 1,
+            "easing": "linear"
+          }
+        ]
+      },
+      {
+        "type": "CSSTransition",
+        "prop": "opacity",
+        "target": "BUTTON.code-block_copyButton___ka9N",
+        "start": -305.7,
+        "seenAt": -288,
+        "duration": 200,
+        "delay": 0,
+        "easing": "ease",
+        "fill": "backwards",
+        "keyframes": [
+          {
+            "offset": 0,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": 1,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 1.2,
+        "seenAt": 28,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 162.5,
+        "seenAt": 196,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 2001.9,
+        "seenAt": 2028,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          }
+        ]
+      },
+      {
+        "type": "Animation",
+        "prop": null,
+        "target": "DIV",
+        "start": 2162.2,
+        "seenAt": 2196,
+        "duration": 150,
+        "delay": 0,
+        "easing": "ease-out",
+        "fill": "both",
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "0"
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "opacity": "1"
+          }
+        ]
+      }
+    ],
+    "post": [
+      [
+        -5,
+        "A",
+        1,
+        1
+      ],
+      [
+        12,
+        "A",
+        0.893,
+        0.946
+      ],
+      [
+        28,
+        "A",
+        0.725,
+        0.86
+      ],
+      [
+        46,
+        "A",
+        0.572,
+        0.777
+      ],
+      [
+        62,
+        "A",
+        0.432,
+        0.714
+      ],
+      [
+        79,
+        "A",
+        0.305,
+        0.647
+      ],
+      [
+        96,
+        "A",
+        0.196,
+        0.592
+      ],
+      [
+        112,
+        "A",
+        0.106,
+        0.552
+      ],
+      [
+        129,
+        "A",
+        0.04,
+        0.519
+      ],
+      [
+        145,
+        "A",
+        0.004,
+        0.501
+      ],
+      [
+        162,
+        "A",
+        0,
+        0.5
+      ],
+      [
+        180,
+        "B",
+        0.162,
+        0.59
+      ],
+      [
+        197,
+        "B",
+        0.326,
+        0.673
+      ],
+      [
+        212,
+        "B",
+        0.476,
+        0.74
+      ],
+      [
+        230,
+        "B",
+        0.611,
+        0.813
+      ],
+      [
+        245,
+        "B",
+        0.732,
+        0.867
+      ],
+      [
+        263,
+        "B",
+        0.835,
+        0.922
+      ],
+      [
+        279,
+        "B",
+        0.918,
+        0.961
+      ],
+      [
+        296,
+        "B",
+        0.975,
+        0.99
+      ],
+      [
+        313,
+        "B",
+        1,
+        1
+      ],
+      [
+        330,
+        "B",
+        1,
+        1
+      ],
+      [
+        346,
+        "B",
+        1,
+        1
+      ],
+      [
+        363,
+        "B",
+        1,
+        1
+      ],
+      [
+        380,
+        "B",
+        1,
+        1
+      ],
+      [
+        1996,
+        "B",
+        1,
+        1
+      ],
+      [
+        2012,
+        "B",
+        0.902,
+        0.946
+      ],
+      [
+        2028,
+        "B",
+        0.733,
+        0.865
+      ],
+      [
+        2047,
+        "B",
+        0.578,
+        0.782
+      ],
+      [
+        2062,
+        "B",
+        0.437,
+        0.714
+      ],
+      [
+        2078,
+        "B",
+        0.31,
+        0.654
+      ],
+      [
+        2095,
+        "B",
+        0.2,
+        0.598
+      ],
+      [
+        2112,
+        "B",
+        0.11,
+        0.552
+      ],
+      [
+        2129,
+        "B",
+        0.042,
+        0.519
+      ],
+      [
+        2145,
+        "B",
+        0.005,
+        0.502
+      ],
+      [
+        2162,
+        "B",
+        0,
+        0.5
+      ],
+      [
+        2180,
+        "A",
+        0.164,
+        0.59
+      ],
+      [
+        2196,
+        "A",
+        0.327,
+        0.673
+      ],
+      [
+        2212,
+        "A",
+        0.477,
+        0.74
+      ],
+      [
+        2230,
+        "A",
+        0.613,
+        0.816
+      ],
+      [
+        2246,
+        "A",
+        0.733,
+        0.87
+      ],
+      [
+        2262,
+        "A",
+        0.837,
+        0.919
+      ],
+      [
+        2278,
+        "A",
+        0.919,
+        0.961
+      ],
+      [
+        2296,
+        "A",
+        0.976,
+        0.99
+      ],
+      [
+        2314,
+        "A",
+        1,
+        1
+      ],
+      [
+        2328,
+        "A",
+        1,
+        1
+      ],
+      [
+        2346,
+        "A",
+        1,
+        1
+      ],
+      [
+        2363,
+        "A",
+        1,
+        1
+      ],
+      [
+        2378,
+        "A",
+        1,
+        1
+      ],
+      [
+        2396,
+        "A",
+        1,
+        1
+      ]
+    ]
+  }
+]

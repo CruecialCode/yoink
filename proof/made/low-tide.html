@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Low Tide · Which cover would you release?</title>
+<link rel="icon" href="../../skills/yoink/assets/mark.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: DM; src: url(../../assets/dm-sans.woff2); font-weight: 100 900; font-display: swap }
+  * { box-sizing:border-box }
+  body {
+    display:grid;
+    place-items:center;
+    margin:0;
+    background:#f3ebdf;
+    color:#15100b;
+    min-height:100svh;
+    font:490 clamp(16px,2vw,20px)/1.32 DM,Arial,sans-serif;
+    letter-spacing:-.023em;
+    text-align:center;
+    padding:clamp(18px,4svh,42px) 3vw;
+  }
+  h1 { margin:0 auto; max-width:14em; font-size:clamp(31px,5.6vw,50px); line-height:1; font-weight:540; letter-spacing:-.065em; text-wrap:balance }
+  p { max-width:28em; margin:.8em auto 0; font-size:.92em; color:#5b534d; text-wrap:balance }
+  .pair { display:flex; justify-content:center; gap:3vw; margin:clamp(26px,5svh,44px) 0 0 }
+  button {
+    color:inherit;
+    cursor:pointer;
+    background:none;
+    border:0;
+    padding:0;
+    width:min(44vw,54svh,425px);
+    font:inherit;
+    letter-spacing:inherit;
+  }
+  button:focus-visible { outline:2px solid #a23d19; outline-offset:5px }
+  img { display:block; width:100%; height:auto; box-shadow:0 1px 2px #2d160c8a,2px 10px 11px #3319072b }
+  button span { display:inline-block; margin:16px 0; border-radius:100%; width:40px; line-height:40px; font-size:18px }
+  [aria-pressed=true] img { outline:3px solid #b4370a; outline-offset:4px }
+  [aria-pressed=true] span { background:#191410; color:#fffaf4 }
+  output { display:block; max-width:38em; margin:auto; min-height:3.96em; font-size:.92em; text-wrap:pretty }
+  output:empty::after { content:"Pick A or B to see the agent’s call."; color:#64584d }
+  @media (hover:hover) { button:hover span { box-shadow:0 0 0 1px #50230377 } }
+  @media(max-width:540px) {
+    h1 { max-width:10em }
+    output { max-width:24em; min-height:8em; padding-inline:1em }
+    p { max-width:21em }
+  }
+  @media(max-height:560px) {
+    body { padding-block:12px; font-size:15px }
+    h1 { font-size:27px }
+    .pair { margin-top:18px }
+    button span { margin-block:9px; line-height:32px; width:32px; font-size:16px }
+    output { min-height:6.6em }
+  }
+</style>
+<main>
+  <h1>Which cover would you release?</h1>
+  <p>We simulated eight choices for one listener. The agent used those picks to predict a ninth.</p>
+  <div class="pair">
+    <button value="A" aria-pressed="false"><img src="whole.webp" alt="Low Tide in large type, whole glass crab on black" width="1024" height="1024"><span>A</span></button>
+    <button value="B" aria-pressed="false"><img src="close.webp" alt="Low Tide in smaller type, close crop of the crab on ivory" width="1024" height="1024"><span>B</span></button>
+  </div>
+  <output></output>
+</main>
+<script>
+  const buttons = document.querySelectorAll('button');
+  const result = document.querySelector('output');
+  const call = fetch('prediction.json').then(r => r.json()).catch(() => null);
+  for (const button of buttons) {
+    button.onclick = async () => {
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      const guess = await call;
+      if (!guess) {
+        result.textContent = 'The prediction didn’t load. Reopen the covers to try again.';
+        return;
+      }
+      result.textContent = 'You picked ' + button.value + '. The agent predicted ' + guess.predictedCover +
+        '. ' + guess.reason;
+    };
+  }
+</script>
+</html>

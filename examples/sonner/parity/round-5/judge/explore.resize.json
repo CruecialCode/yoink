@@ -1,0 +1,550 @@
+{
+ "resize": {
+  "source": {
+   "320": {
+    "toast": [
+     16,
+     730.5,
+     288,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     320,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "320px"
+    },
+    "h1": [
+     75.6,
+     -653,
+     168.8
+    ],
+    "heroStackW": 288,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16px, ",
+    "buttonsH": 136.5,
+    "docH": 3183,
+    "docW": 338
+   },
+   "390": {
+    "toast": [
+     16,
+     730.5,
+     358,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     390,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "390px"
+    },
+    "h1": [
+     110.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 358,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16px, ",
+    "buttonsH": 136.5,
+    "docH": 2912,
+    "docW": 390
+   },
+   "480": {
+    "toast": [
+     16,
+     730.5,
+     448,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     480,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "480px"
+    },
+    "h1": [
+     155.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 448,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16px, ",
+    "buttonsH": 91,
+    "docH": 2754,
+    "docW": 480
+   },
+   "599": {
+    "toast": [
+     16,
+     730.5,
+     567,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     599,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "599px"
+    },
+    "h1": [
+     215.1,
+     -585,
+     168.8
+    ],
+    "heroStackW": 567,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16px, ",
+    "buttonsH": 91,
+    "docH": 2711,
+    "docW": 599
+   },
+   "600": {
+    "toast": [
+     16,
+     730.5,
+     568,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     600,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "600px"
+    },
+    "h1": [
+     215.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 568,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 16px, ",
+    "buttonsH": 91,
+    "docH": 2711,
+    "docW": 600
+   },
+   "601": {
+    "toast": [
+     221,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     221,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "221px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     216.1,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2747,
+    "docW": 601
+   },
+   "700": {
+    "toast": [
+     320,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     320,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "320px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     265.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 700
+   },
+   "900": {
+    "toast": [
+     520,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     520,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "520px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     365.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 900
+   },
+   "1440": {
+    "toast": [
+     1060,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     1060,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "1060px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     635.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 1440
+   },
+   "shot480": "parity/round-5/judge/resize-480.source.desktop.png"
+  },
+  "clone": {
+   "320": {
+    "toast": [
+     16,
+     730.5,
+     288,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     320,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "320px"
+    },
+    "h1": [
+     75.6,
+     -653,
+     168.8
+    ],
+    "heroStackW": 288,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(23, 23, 23) 16p",
+    "buttonsH": 136.5,
+    "docH": 3183,
+    "docW": 338
+   },
+   "390": {
+    "toast": [
+     16,
+     730.5,
+     358,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     390,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "390px"
+    },
+    "h1": [
+     110.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 358,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(23, 23, 23) 16p",
+    "buttonsH": 136.5,
+    "docH": 2912,
+    "docW": 390
+   },
+   "480": {
+    "toast": [
+     16,
+     730.5,
+     448,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     480,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "480px"
+    },
+    "h1": [
+     155.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 448,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(23, 23, 23) 16p",
+    "buttonsH": 91,
+    "docH": 2754,
+    "docW": 480
+   },
+   "599": {
+    "toast": [
+     16,
+     730.5,
+     567,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     599,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "599px"
+    },
+    "h1": [
+     215.1,
+     -585,
+     168.8
+    ],
+    "heroStackW": 567,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(23, 23, 23) 16p",
+    "buttonsH": 91,
+    "docH": 2711,
+    "docW": 599
+   },
+   "600": {
+    "toast": [
+     16,
+     730.5,
+     568,
+     53.5
+    ],
+    "list": [
+     16,
+     784,
+     600,
+     0
+    ],
+    "listCss": {
+     "left": "16px",
+     "right": "24px",
+     "bottom": "16px",
+     "width": "600px"
+    },
+    "h1": [
+     215.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 568,
+    "buttonsMask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(23, 23, 23) 16p",
+    "buttonsH": 91,
+    "docH": 2711,
+    "docW": 600
+   },
+   "601": {
+    "toast": [
+     221,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     221,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "221px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     216.1,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2747,
+    "docW": 601
+   },
+   "700": {
+    "toast": [
+     320,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     320,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "320px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     265.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 700
+   },
+   "900": {
+    "toast": [
+     520,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     520,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "520px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     365.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 900
+   },
+   "1440": {
+    "toast": [
+     1060,
+     722.5,
+     356,
+     53.5
+    ],
+    "list": [
+     1060,
+     776,
+     356,
+     0
+    ],
+    "listCss": {
+     "left": "1060px",
+     "right": "24px",
+     "bottom": "24px",
+     "width": "356px"
+    },
+    "h1": [
+     635.6,
+     -585,
+     168.8
+    ],
+    "heroStackW": 400,
+    "buttonsMask": "none",
+    "buttonsH": 91,
+    "docH": 2651,
+    "docW": 1440
+   },
+   "shot480": "parity/round-5/judge/resize-480.clone.desktop.png"
+  }
+ }
+}

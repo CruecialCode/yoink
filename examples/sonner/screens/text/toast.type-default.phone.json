@@ -1,0 +1,187 @@
+[
+  {
+    "text": "Enrollment for AI for UI is open",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "!",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Types",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "You can customize the type of toast you want to render, and pass an options object as the second argument.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "Default",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Description",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Success",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Info",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Warning",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Error",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Action",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Promise",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Custom",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "toast",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'Event has been created'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Position",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Swipe direction changes depending on the position.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "top-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "position",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "bottom-right",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Expand",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "You can change the amount of toasts visible through the prop.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "visibleToasts",
+    "tag": "code",
+    "role": null
+  },
+  {
+    "text": "Event has been created",
+    "tag": "div",
+    "role": null
+  }
+]

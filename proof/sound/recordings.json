@@ -1,0 +1,477 @@
+[
+ {
+  "file": "000.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_A4_k1_vl3_rr2.wav",
+  "sha256": "153c55100dc25cdbec013b1153018e78fa094e5c0ee0b9f050ee57c2b198a500"
+ },
+ {
+  "file": "001.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav",
+  "sha256": "b4bd2db5c868be7398e2028ec818a3edc3979e49df620f2250b786f2e45b3905"
+ },
+ {
+  "file": "002.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav",
+  "sha256": "42a57057cfd5516545cb82c74b8512cc5d83fb2302c3c765eeae03031793e1eb"
+ },
+ {
+  "file": "003.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k3_vl3_rr2.wav",
+  "sha256": "d35e8f5773ee989511e376876d9698e0027f44a754eb9e001de01abb29b19808"
+ },
+ {
+  "file": "004.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav",
+  "sha256": "b26d42ab0fe80fd54ec8cfb1cea72ef26cd07ef2dae914e1ffa00471a05f1698"
+ },
+ {
+  "file": "005.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#3_k7_vl3_rr2.wav",
+  "sha256": "3ba8ac79db31fbdb68f907de7c59da0c64ae48bc75350a4f7f0c957f72c420cc"
+ },
+ {
+  "file": "006.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav",
+  "sha256": "79643a37ffc158acb9995390c3c20aa8d0246375e074e2ea38661313e58b6a5f"
+ },
+ {
+  "file": "007.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k6_vl3_rr2.wav",
+  "sha256": "429e2a4797dcd79905cbd9cd13a8a221bf0f4dace5c8ff4290aa70087f08a7ce"
+ },
+ {
+  "file": "008.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#3_k9_vl3_rr2.wav",
+  "sha256": "91d09e2ef04fb5fadfc2b279d28a8125e0b187c65987e12c598b1f5fbf4b896f"
+ },
+ {
+  "file": "009.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_D#4_k13_vl3_rr2.wav",
+  "sha256": "25cee2aabafa43a0acac052a93f95e43b61f12686c0b0f47176f80a06e10deee"
+ },
+ {
+  "file": "010.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2.wav",
+  "sha256": "274fff90bf95d9c39408387117a16a8d7732a42094f5ae6d32b9e26528c7fe24"
+ },
+ {
+  "file": "011.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k5_vl3_rr2.wav",
+  "sha256": "b1f9bbb8a3860306aab71c9fcbeff5ed9cf17a123eef0381380fb20f0e3daa95"
+ },
+ {
+  "file": "012.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#4_k14_vl3_rr2.wav",
+  "sha256": "534754f601c2a16577bd26e87b8c8241b5d76c53a01ed196e54bf53f22cea7bc"
+ },
+ {
+  "file": "013.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav",
+  "sha256": "a08933d57f270b1f98474b328e158d5738ae34bbe10c7ce3e256f5c2e34287f7"
+ },
+ {
+  "file": "014.wav",
+  "path": "Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k4_vl3_rr2.wav",
+  "sha256": "6b6fd6225b6589e21e49850d51405c7881ba2e297b6e1ec448b09383e0953155"
+ },
+ {
+  "file": "015.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr1.wav",
+  "sha256": "4c9f3fe4a34733b9be6ed9ce5e5aad48b19c1029ae9c6dd1b96294a847539e3f"
+ },
+ {
+  "file": "016.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr2.wav",
+  "sha256": "5ae64e838b76d0658cc541f07c3c7dcfd4b08815a915f32843a8279bf2c33b9a"
+ },
+ {
+  "file": "017.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr3.wav",
+  "sha256": "e8c13dc41f31b479f8e3ec49e9dfc49c17d299cce36eedb657fe170f0e6fcb44"
+ },
+ {
+  "file": "018.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr4.wav",
+  "sha256": "3415613351d0af8de674ebc3e8200784c2ffc691da60698cb81ba03704ad748a"
+ },
+ {
+  "file": "019.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr5.wav",
+  "sha256": "7117311949d6640fb0d016bfe780fe3351924c49f48e876433893f4287f692ba"
+ },
+ {
+  "file": "020.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/Clap_rr6.wav",
+  "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+ },
+ {
+  "file": "021.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/SoloClap_vl1.wav",
+  "sha256": "2a16d804adcb2fa3ed20a12579ca30aa3628a9b876a87476a9259a419cd3fd12"
+ },
+ {
+  "file": "022.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/SoloClap_vl2.wav",
+  "sha256": "f8afd95a16e8846f1c0c831c15482af65765107cab267fa262a218a10b0297db"
+ },
+ {
+  "file": "023.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/SoloClap_vl3.wav",
+  "sha256": "03dc4fa78deabcbfa0972accf45e538b25b69526e69fad6a81b48ca508caeb63"
+ },
+ {
+  "file": "024.wav",
+  "path": "Idiophones/Struck Idiophones/Claps/SoloClap_vl4.wav",
+  "sha256": "6611570b169578e3f6be2c253c4148420396e4f8ec1ef3fc3c2df158484ce769"
+ },
+ {
+  "file": "025.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C5_01.wav",
+  "sha256": "b28baea01b6028e061e5cc978fca70f9062af6a59d155b0fe55e54ec89f42c07"
+ },
+ {
+  "file": "026.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C6_01.wav",
+  "sha256": "7ca228de549d54770f90bb125e23edcd1dc06cec2b9e1f452661720262f0ecd0"
+ },
+ {
+  "file": "027.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C7_01.wav",
+  "sha256": "d9410b4cd52c1b5eb458098d9f8e7685d6dc12d512ee32db378f19d04f2b1f4b"
+ },
+ {
+  "file": "028.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G#6_01.wav",
+  "sha256": "7649dda2c67decfcf7a8b98b5225c1b2693a191713d4bb83d4e0afa8b88e51c6"
+ },
+ {
+  "file": "029.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G4_01.wav",
+  "sha256": "be0bf94731720c0094276fea5646e75ff3a8a646b3c828258e9aaab6a8ef6c49"
+ },
+ {
+  "file": "030.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G5_01.wav",
+  "sha256": "8aaf97481ef2582c14ef0382ec54c17c1b0a2f901a42976c332bac20fadd74a2"
+ },
+ {
+  "file": "031.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C5_01.wav",
+  "sha256": "635f898e0bcb6975b96b18efd9c896f6f1b97ff12174a339ada4814e49675660"
+ },
+ {
+  "file": "032.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C6_01.wav",
+  "sha256": "e942cbf502cf6731df2925945fe3234c876cb63f047d91007b6929887f9e4904"
+ },
+ {
+  "file": "033.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C7_01.wav",
+  "sha256": "b2ecbe0e60c983bbfaa49a1f45f8a11559f7dba27b8c8a032eb2cb7366a36910"
+ },
+ {
+  "file": "034.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G4_01.wav",
+  "sha256": "6c4649b13e24fa01e4634edad8fe8edf18aef33facc5d49fe53097b376bac4da"
+ },
+ {
+  "file": "035.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G5_01.wav",
+  "sha256": "7045c0ef7260e2f1ad11a64406cf7575ed898d1207a91104d33d78caefac63e4"
+ },
+ {
+  "file": "036.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav",
+  "sha256": "a2ba94e59119cd5272c1161fc8b8fbfb94c7b44de45a9a6cc5973b1c332103af"
+ },
+ {
+  "file": "037.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C5_02.wav",
+  "sha256": "4fa149e6f224557df5fab98ad660a8f192bc6fbf2556077dd1089509bf4424e2"
+ },
+ {
+  "file": "038.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C6_01.wav",
+  "sha256": "e0fdb3a134ee828530c654db7f94b04f94272984938875b0d5535ec40c658324"
+ },
+ {
+  "file": "039.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C7_03.wav",
+  "sha256": "68d823a0deffef138d4ed583bd027b9932643a630064274e73d67a644385be4c"
+ },
+ {
+  "file": "040.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G4_01.wav",
+  "sha256": "cd92f9402c28d3e951dc8d575ce61f0a550b7e316cb6427b1b455ac3aab09000"
+ },
+ {
+  "file": "041.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G5_01.wav",
+  "sha256": "73f6a6de89291d0292b303d641444de5e6e1561881f09f6cf20d77f245f7bec3"
+ },
+ {
+  "file": "042.wav",
+  "path": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G6_01.wav",
+  "sha256": "b4407b60c2dff43a3a80fe5231beed95caad4d9b8f3f9cdbd80a27642207f35d"
+ },
+ {
+  "file": "043.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav",
+  "sha256": "a329138008daae1c03652822d7079c0e1e9941071b8c22195e1985f0c685fdeb"
+ },
+ {
+  "file": "044.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+  "sha256": "4d0ffc47858d0c4545191eef3240d470c40df1c090841c0fb2ae2f47900794ee"
+ },
+ {
+  "file": "045.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_soft_01.wav",
+  "sha256": "10e4a47853920c93423fd72f224e46bf1bce60319d5e7ae501d1b8431ec7d78a"
+ },
+ {
+  "file": "046.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav",
+  "sha256": "d04aed26222822d14435fa61b88cdcce95606a5e94bb5e7167d266875343a39c"
+ },
+ {
+  "file": "047.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav",
+  "sha256": "d676b76e3850d85333c85b1fc77d20f4524ff2e9e6f03551f52c5b22fbe8ab30"
+ },
+ {
+  "file": "048.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_soft_01.wav",
+  "sha256": "278f5123442162e7946fa68a48ed650e3838b1ddcd3e2173d3ea69f30079c534"
+ },
+ {
+  "file": "049.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav",
+  "sha256": "bfad3b0e57d04c31e6079aba11fb0a6c5c84627fd4bc46e4e0923663586c460c"
+ },
+ {
+  "file": "050.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+  "sha256": "fd9c329513ed9d54c36174bbe45add471a80ffad411c686428bbf0bbc0121438"
+ },
+ {
+  "file": "051.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_soft_01.wav",
+  "sha256": "5fd3c75ab7eafebc24a693793e2c4404922dfad37d8dd9bf80e8ca483500ed80"
+ },
+ {
+  "file": "052.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+  "sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8"
+ },
+ {
+  "file": "053.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+  "sha256": "3e88c006eef05e8f7891f8f6027042006199a4ec3b53a0ad7308f9782a52d4df"
+ },
+ {
+  "file": "054.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_soft_01.wav",
+  "sha256": "4d03d005166e8b366e6a983b7a4a89e0847e1d58a6d34dda35ddf74289cace94"
+ },
+ {
+  "file": "055.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav",
+  "sha256": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89"
+ },
+ {
+  "file": "056.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav",
+  "sha256": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2"
+ },
+ {
+  "file": "057.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_soft_01.wav",
+  "sha256": "55d5793308bb10feaf3c1e341c0e4e4dbf8ce7fbea805e118b55177389ec3a09"
+ },
+ {
+  "file": "058.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+  "sha256": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193"
+ },
+ {
+  "file": "059.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav",
+  "sha256": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4"
+ },
+ {
+  "file": "060.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_soft_01.wav",
+  "sha256": "eadaeb8bd491b3161197478119be60771e0e1d8620d4848e39595976f9c9c998"
+ },
+ {
+  "file": "061.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+  "sha256": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843"
+ },
+ {
+  "file": "062.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+  "sha256": "a493b31ac2e588ed961c522a66b790acc584b59a08918bd7193d6e6fa8df4756"
+ },
+ {
+  "file": "063.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F3_soft_01.wav",
+  "sha256": "6eb7ccf5fa10b1bdaf10f0cc7a50d8c42ef086636a9e88c6527fb3af58e5ee1f"
+ },
+ {
+  "file": "064.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav",
+  "sha256": "a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86"
+ },
+ {
+  "file": "065.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav",
+  "sha256": "430da3d4f0a323838b7495d9cc5a98bc3829e2f11be11335af526a48ea88b8e6"
+ },
+ {
+  "file": "066.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F5_soft_01.wav",
+  "sha256": "f98ea1bd715aee0091ec8eaf61c9fc3c96440f403e9d32ec33f194fb70d9938c"
+ },
+ {
+  "file": "067.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+  "sha256": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d"
+ },
+ {
+  "file": "068.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+  "sha256": "e9c2d33b9f50f0689b349dc9aee20a5b621961cf8294abb5ac4ba5a4674bd7c2"
+ },
+ {
+  "file": "069.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G2_soft_01.wav",
+  "sha256": "bb41b6fce6b5cf73086480754f83a4b33ae61a7e6f19c7e7ee3b01d0171e7f63"
+ },
+ {
+  "file": "070.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+  "sha256": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf"
+ },
+ {
+  "file": "071.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav",
+  "sha256": "278e738d8214cdc192e63c3350b1e464a72c86dc135ddf0c5ce035569be66c71"
+ },
+ {
+  "file": "072.wav",
+  "path": "Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_G4_soft_01.wav",
+  "sha256": "d3e23f018b091a60d91c3c93b38b605d02a9e26c7cf5830ffb866cfe84130cd0"
+ },
+ {
+  "file": "073.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v1_rr1_Main.wav",
+  "sha256": "b6e23a94322107d0ab884d7c38e51be538eb45f613c6a24e980c2261151bed75"
+ },
+ {
+  "file": "074.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A2_v2_rr1_Main.wav",
+  "sha256": "683d2b5a9ece5e5bcf421a9ae62d74e5004b40493e1b5893f125bb96fd52cb64"
+ },
+ {
+  "file": "075.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav",
+  "sha256": "48e942290a982768d7a0038e28a76a99cb666673518b29ebdc55de5e1491025f"
+ },
+ {
+  "file": "076.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+  "sha256": "fb507c5cb2f2023289fdf1384092f3c5e13f03a2b5b1c39f6792cc57aa77d58d"
+ },
+ {
+  "file": "077.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v1_rr1_Main.wav",
+  "sha256": "7edfbd70f93781d2cbb17c2fc8befe474de9987c6353db2358af4e13a0269345"
+ },
+ {
+  "file": "078.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v2_rr1_Main.wav",
+  "sha256": "9d2466c4d3375f2eb24c57f17e15736052a5492d6c84b876c1d0a4997eea99a0"
+ },
+ {
+  "file": "079.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v1_rr2_Main.wav",
+  "sha256": "1dda9a4c3205c365345d66dcb68c8e09c0dca76a310b8fe8108e43c7e8c1cd0a"
+ },
+ {
+  "file": "080.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C3_v2_rr1_Main.wav",
+  "sha256": "83950902ab4323f372bbf81b924fc05c6bd0ea42c9742db44464d562c20414bf"
+ },
+ {
+  "file": "081.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav",
+  "sha256": "be995c1164dcbbcf83688d095864a4abd0feaa68b71d1d2e78c35f62461fc03b"
+ },
+ {
+  "file": "082.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+  "sha256": "129c5661e386f3c08a4f777c108815f174d96e02f5fb4b4026a9437905327847"
+ },
+ {
+  "file": "083.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v1_rr1_Main.wav",
+  "sha256": "daedf613863d4de0a383d66b2db6ab9ffd8dc492d16ff7d735cf3b3107046a26"
+ },
+ {
+  "file": "084.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_D4_v2_rr1_Main.wav",
+  "sha256": "aa5626038a653de08057e1dae8a7160b12f2ce26c85a525bc545b8d14843ce80"
+ },
+ {
+  "file": "085.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v1_rr2_Main.wav",
+  "sha256": "620a241017d0de0e6cb789c97d439401f25d659d08f753746690632e71de8f0b"
+ },
+ {
+  "file": "086.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v2_rr1_Main.wav",
+  "sha256": "268f0a703ca5e394533913bce3760e8c06661a5d72841601ade887ea72a00312"
+ },
+ {
+  "file": "087.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v1_rr1_Main.wav",
+  "sha256": "d2a9412550115bfdc4e1087cad3cd6e9d8146c1f4a91bf47f60aa7936c5f5dbe"
+ },
+ {
+  "file": "088.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+  "sha256": "7e854b01269cd206cd863025c5b61416bba90362fa965597a7b174851d07648e"
+ },
+ {
+  "file": "089.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v1_rr1_Main.wav",
+  "sha256": "df5cfcc72af80fac2191300d09922474c4ac25c5cbc43ff387953d607f7c1320"
+ },
+ {
+  "file": "090.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F2_v2_rr1_Main.wav",
+  "sha256": "14c3f7a2492f6a87aecd6463611bbbbfe2094383bfa267a2df67f94766e00df5"
+ },
+ {
+  "file": "091.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav",
+  "sha256": "95b7d6eeb71d77cce607c0c52b0a6dfd23d0eeedc2eb393fb9a6c5a5768f4aa5"
+ },
+ {
+  "file": "092.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+  "sha256": "76c2813ea1e87870dfbf3035360af46aee54214eda5e95b03bffb83f64a89b1c"
+ },
+ {
+  "file": "093.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v1_rr1_Main.wav",
+  "sha256": "9b479e4c84fb1caafba8c1c106a8922cea20bba81c37d65f93afae339626767f"
+ },
+ {
+  "file": "094.wav",
+  "path": "Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_G3_v2_rr1_Main.wav",
+  "sha256": "ecd350b0fec96ce465a185c44a9c3b2ee966d6b56784c27c17d42e9b5d887882"
+ }
+]

@@ -1,0 +1,422 @@
+{
+  "at": "2026-12-16T09:14:29Z",
+  "round": 5,
+  "rubric_version": 1,
+  "dimensions": [
+    {
+      "id": "fidelity",
+      "min": 9,
+      "computed": {
+        "score": 9.5,
+        "metrics": [
+          {
+            "metric": "unchanged_hard_matched_share",
+            "value": 0.948,
+            "score": 9.5
+          }
+        ]
+      },
+      "judge": {
+        "score": 9,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "shot",
+            "ref": "parity/round-5/toast.stack-expanded.desktop.side.png"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/stills.diff.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/stills.diff.phone.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/posswitch.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/posswitch.clone.desktop.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.posswitch-bottom-center.png"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyanim2.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyanim2.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyreduced.clone.desktop.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.code-usage.png"
+          },
+          {
+            "type": "doc",
+            "ref": "parity/round-5/judge.md"
+          }
+        ],
+        "note": "Every still, every toast motion, every swipe and timer behaviour and both things a daily user could catch last round now measure equal, in fresh captures against the current build; one point is held because seven unchanged rows are still open, all needing an instrument or a setting to find: the copy icon's fade starts 29ms after the click for 1.5ms and is instant under reduced motion where the source animates, plus code glyph antialiasing, the avatar bitmap, a one-row banner highlight and the build-time day count on load.",
+        "at": "2026-12-16"
+      },
+      "score": 9,
+      "pass": true
+    },
+    {
+      "id": "human-signal",
+      "min": 9,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "protected_matched_share",
+            "value": 1,
+            "score": 10
+          },
+          {
+            "metric": "protected_changed_count",
+            "value": 0,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 10,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/sheen.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/sheen.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/swap.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/swap.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/bridge.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/hidden.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/touch.clone.phone.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/trace.swipe-mid-expanded.desktop.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/focus.sheet.png"
+          },
+          {
+            "type": "doc",
+            "ref": "parity/round-5/personas.md"
+          }
+        ],
+        "note": "All eight soul decisions are present at their measured values and all 30 protected rows were re-measured equal this round (16-stop sheen, 14px and 0.05 deck, 400ms ease with interruption, 12-bar spinner to icon, no sound, momentum swipe with capture and friction, 4s timer with its pauses); the sideways list slide that cost a point last round is gone, and neither review in character finds a soul decision touched.",
+        "at": "2026-12-16"
+      },
+      "score": 10,
+      "pass": true
+    },
+    {
+      "id": "slop",
+      "min": 8,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "slop_addressed_share",
+            "value": 1,
+            "score": 10
+          },
+          {
+            "metric": "new_slop_candidates",
+            "value": 0,
+            "score": 10
+          },
+          {
+            "metric": "slop_weight_ratio",
+            "value": 1,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 10,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "shot",
+            "ref": "parity/round-5/home.full.desktop.side.png"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/behaviours.sound.json"
+          },
+          {
+            "type": "doc",
+            "ref": "parity/slop-candidates.json"
+          },
+          {
+            "type": "doc",
+            "ref": "reports/stage-8.md"
+          }
+        ],
+        "note": "The source had no confirmed slop to remove and the clone adds none: no pills, colour, gradients, badges or sound, and the one scan candidate (a success toast) is the source's own demo.",
+        "at": "2026-12-16"
+      },
+      "score": 10,
+      "pass": true
+    },
+    {
+      "id": "complaints",
+      "min": 8,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "fix_complaints_resolved_share",
+            "value": 1,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 9,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "doc",
+            "ref": "voice/complaints.md"
+          },
+          {
+            "type": "doc",
+            "ref": "idealize.md"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyreduced.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyreduced.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/explore2.reduced.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/toast.close-button.desktop.side.png"
+          }
+        ],
+        "note": "No complaint is marked fix, so there is nothing to resolve, and the ones marked keep are as the source has them for toasts (swipe directions by position, top-left close button, instant toasts under reduced motion); one point is held because the reduced-motion complaint is marked keep and the clone now goes beyond the source there, making the copy icon instant.",
+        "at": "2026-12-16"
+      },
+      "score": 9,
+      "pass": true
+    },
+    {
+      "id": "loved",
+      "min": 8,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "loved_intact_share",
+            "value": 1,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 10,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "shot",
+            "ref": "parity/round-5/toast.stack-expanded.desktop.side.png"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/explore.rapid.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/swap.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/swap.clone.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/behaviours.observer.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/trace.promise-hover.desktop.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.posswitch-top-left.png"
+          }
+        ],
+        "note": "The beautiful defaults, the stacking and the promise spinner-to-check animation that users singled out are intact to the pixel and the frame, toast() and toast.promise() behave the same, and the 200ms break in the seamless feel on a position change that cost a point last round is gone.",
+        "at": "2026-12-16"
+      },
+      "score": 10,
+      "pass": true
+    },
+    {
+      "id": "restraint",
+      "min": 8,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "changed_share_over_budget",
+            "value": 0,
+            "score": 10
+          },
+          {
+            "metric": "restraint_breaches",
+            "value": 0,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 9,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "doc",
+            "ref": "parity/round-5/personas.md"
+          },
+          {
+            "type": "doc",
+            "ref": "idealize.md"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyreduced.source.desktop.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/copyreduced.clone.desktop.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/home.default.desktop.side.png"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.selpic.png"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.avatar-desktop.png"
+          }
+        ],
+        "note": "Anyone who loves the source would take this for it at once and nothing reads as a redesign; one point is held because the plan is no changes and the builder made one while fixing the copy icon, an instant swap under reduced motion that the source does not have, which the founder review counts as a decision taken on the author's behalf.",
+        "at": "2026-12-16"
+      },
+      "score": 9,
+      "pass": true
+    },
+    {
+      "id": "evidence",
+      "min": 8,
+      "computed": {
+        "score": 10,
+        "metrics": [
+          {
+            "metric": "ledger_problems",
+            "value": 0,
+            "score": 10
+          },
+          {
+            "metric": "gate_failures",
+            "value": 0,
+            "score": 10
+          }
+        ]
+      },
+      "judge": {
+        "score": 8,
+        "model": "claude-fable-5-2",
+        "family": "anthropic",
+        "evidence": [
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/allshots.json"
+          },
+          {
+            "type": "probe",
+            "ref": "parity/round-5/judge/stills.diff.phone.json"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/home.full.desktop.side.png"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/z.banner-desktop.png"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/footer-bottom.source.desktop.png"
+          },
+          {
+            "type": "shot",
+            "ref": "parity/round-5/judge/footer-bottom.clone.desktop.png"
+          },
+          {
+            "type": "doc",
+            "ref": "reports/stage-8.md"
+          },
+          {
+            "type": "doc",
+            "ref": "parity/round-5/judge.md"
+          }
+        ],
+        "note": "The ledger verifies and the stage 8 report's claims held when re-measured, including its account of the day-count rollover; what is left is that 28 of the 60 clone shots cited as passing were taken before the build they stand for, every desktop pair passes with a banner that reads 3 days on one side and 2 on the other, both home.full pairs show no avatar on either side so cannot see the avatar difference, one string row fails on a stale source capture, and three of my own round 4 crops pictured the wrong region and are corrected this round.",
+        "at": "2026-12-16"
+      },
+      "score": 8,
+      "pass": true
+    }
+  ],
+  "ledger_share": 0.979,
+  "pass": true,
+  "failed": []
+}

@@ -1,0 +1,187 @@
+# Slop catalog: animation and transitions.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+# Timing values in `collapses_to` were checked against Tailwind's v4 theme.css.
+entries:
+  - id: motion-uniform-fade-up
+    name: Fade and slide up on every section
+    looks_like: "Each section, card and heading fades in while rising a few pixels as it scrolls into view, all with the same timing"
+    collapses_to: "The scroll-reveal snippet on everything: opacity 0 and a 20px upward offset to visible, about 300ms, ease-in-out"
+    severity: 3
+    intentional_when: "One orchestrated entrance that belongs to the brand's motion language and plays on the first screen only, or reveals that carry meaning (a chart drawing its own data, a step appearing in turn)"
+    detect:
+      - kind: test
+        name: uniform-fade
+        share_gte: 0.8
+      - kind: judge
+        question: "Does scrolling reveal content with one repeated fade, or is there a single composed moment?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/emilkowalski/skills/main/skills/remove-animations/SKILL.md
+
+  - id: motion-one-easing-one-duration
+    name: One easing and one duration for everything
+    looks_like: "Every hover, reveal and panel moves on the same symmetric curve at the same speed, so the interface feels uniformly soft and a little slow"
+    collapses_to: "Tailwind duration-300 ease-in-out (cubic-bezier(0.4, 0, 0.2, 1)), or the 150ms default of the transition utility, on every element"
+    severity: 1
+    intentional_when: "A motion system with named tokens exists and one curve is a stated choice, with durations that still vary by distance and size"
+    detect:
+      - kind: css
+        in: transitions
+        pattern: 'ease-in-out|cubic-bezier\(0\.4, 0, 0\.2, 1\)'
+        share_gte: 0.8
+      - kind: judge
+        question: "Do small and large movements, entrances and exits, differ in speed and curve, or is everything one setting?"
+    sources:
+      - https://blog.vibecoder.me/animation-patterns-framer-motion-ai
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+
+  - id: motion-infinite-pulse
+    name: Things that pulse forever
+    looks_like: "Badges, status dots, buttons or icons pulse, ping or bounce on a loop with nothing in progress"
+    collapses_to: "Tailwind animate-pulse (2s cubic-bezier(0.4, 0, 0.6, 1) infinite), animate-ping (1s) or animate-bounce (1s) on a decorative element"
+    severity: 3
+    intentional_when: "The loop reports a live process that will end (recording, syncing three items, a call in progress) and stops when it does, or it is a skeleton shown while real content loads"
+    detect:
+      - kind: test
+        name: infinite-pulse
+        min: 2
+      - kind: dom
+        selector: '[class*="animate-ping"], [class*="animate-bounce"], [class*="animate-pulse"]:not([data-slot="skeleton"])'
+        min: 2
+      - kind: judge
+        question: "Is each looping animation tied to something in flight, or does it loop on a static page?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://motionspec.dev/blog/what-is-motion-slop
+      - https://impeccable.style/slop/
+
+  - id: motion-hover-lift-every-card
+    name: The same hover lift on every card
+    looks_like: "Every card rises a few pixels, grows slightly or gains a bigger shadow when the pointer passes over it"
+    collapses_to: "hover:-translate-y-1 hover:shadow-lg (or hover:scale-105) with transition-all duration-300 on each card"
+    severity: 2
+    intentional_when: "Only cards that are links lift, the lift is the product's one hover signal, and surfaces that cannot be clicked stay still"
+    detect:
+      - kind: dom
+        selector: '[class*="hover:-translate-y"], [class*="hover:scale-10"]'
+        min: 6
+      - kind: judge
+        question: "Does hover feedback differ by what an element does, or does every card get the same lift?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://falia.co/en/insights/web-design/spot-ai-built-website/
+
+  - id: motion-bounce-easing
+    name: Bounce and overshoot on ordinary UI
+    looks_like: "Dialogs, menus and buttons spring past their resting place and settle back"
+    collapses_to: "Overshoot curves (a cubic-bezier with a control point above 1 or below 0) or bounce keyframes applied to interface state"
+    severity: 1
+    intentional_when: "A playful product with a declared spring language (a kids' app, a game, a consumer social app), or direct manipulation where physics is expected (drag to dismiss, pull to refresh)"
+    detect:
+      - kind: css
+        in: transitions
+        pattern: 'cubic-bezier\([^)]*[(,]\s*(?:-\d*\.?\d*[1-9]|1\.\d*[1-9]|[2-9])'
+        min: 2
+      - kind: css
+        in: keyframes
+        pattern: 'bounce|elastic|wobble|jiggle'
+        min: 1
+      - kind: judge
+        question: "Does the overshoot suit the product's character and the moment, or does routine UI bounce?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://impeccable.style/slop/
+
+  - id: motion-linear-stagger
+    name: Mechanical stagger
+    looks_like: "A row of cards appears one after another at perfectly even intervals, every time the section enters"
+    collapses_to: "Linear delay steps on siblings: 0ms, 100ms, 200ms, 300ms (Tailwind delay-100, delay-200, delay-300)"
+    severity: 1
+    intentional_when: "The order of appearance teaches the reading order of a real sequence, it plays once, and the whole cascade stays short"
+    detect:
+      - kind: dom
+        selector: '[class*="delay-100"] ~ [class*="delay-200"] ~ [class*="delay-300"]'
+        min: 1
+      - kind: css
+        in: stylesheet
+        pattern: 'animation-delay:\s*(?:0?\.1s|100ms)[^}]*\}[^}]*animation-delay:\s*(?:0?\.2s|200ms)[^}]*\}[^}]*animation-delay:\s*(?:0?\.3s|300ms)'
+        min: 1
+      - kind: judge
+        question: "Does the stagger follow a real order and finish quickly, or is it an even drum roll on every list?"
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+
+  - id: motion-auto-marquee
+    name: Auto-scrolling marquee
+    looks_like: "A strip of logos, testimonials or words slides sideways forever, with no way to pause it"
+    collapses_to: "The infinite marquee component (a translateX keyframe, linear, infinite) dropped under the hero"
+    severity: 1
+    intentional_when: "There are too many real items to show at once and the strip pauses on hover and focus, or a ticker is native to the content (live scores, prices, departures)"
+    detect:
+      - kind: css
+        in: keyframes
+        pattern: 'marquee|ticker|scroll-x|infinite-scroll'
+        min: 1
+      - kind: dom
+        selector: 'marquee, [class*="marquee"], [class*="animate-scroll"]'
+        min: 1
+      - kind: judge
+        question: "Does the moving strip pause for the reader, and is there a reason it moves at all?"
+    sources:
+      - https://impeccable.style/slop/
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: motion-decorative-typing
+    name: Decorative typing effect
+    looks_like: "A headline types itself out, or a fake caret blinks after static text, on a page that has no terminal or editor"
+    collapses_to: "The typewriter hero and the blinking pipe: a stepped keyframe on a border or a blinking span after the last word"
+    severity: 1
+    intentional_when: "The product is a terminal, editor or chat and the caret shows a real input, or text streams because it is being generated live"
+    detect:
+      - kind: css
+        in: keyframes
+        pattern: 'blink|typewriter|typing|caret'
+        min: 1
+      - kind: judge
+        question: "Is the caret or typing tied to a real input or live output, or is it decoration on static text?"
+    sources:
+      - https://impeccable.style/slop/
+
+  - id: motion-counter-jump
+    name: Count-up numbers that jitter
+    looks_like: "Statistics count up from zero as they scroll into view, and the digits shift sideways as the number changes width"
+    collapses_to: "The scroll-triggered count-up on a stat strip, set in proportional figures with no fixed width"
+    severity: 1
+    intentional_when: "The number is live (a balance, a timer, a vote count) and is set in tabular figures so nothing moves but the digits"
+    detect:
+      - kind: test
+        name: counter-jump
+      - kind: judge
+        question: "Is the counting number live data in tabular figures, or a static statistic animated for effect?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/CATALOG.md
+
+  - id: motion-unmotivated-effects
+    name: Ambient effects with no motive
+    looks_like: "Parallax layers, animated gradient borders, drifting orbs or shimmer sweeps that respond to nothing and explain nothing"
+    collapses_to: "Effects added because the page looked too plain without them: the unmotivated camera move"
+    severity: 2
+    intentional_when: "The effect is the single composed moment of the page, tied to the product's subject (depth for a 3D tool, light for a camera), and everything around it is still"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: 'animation:[^;}]*\b(?:gradient|shimmer|float|aurora|glow|border-(?:spin|rotate|beam))[\w-]*[^;}]*\binfinite\b'
+        min: 2
+      - kind: dom
+        selector: '[data-parallax], [class*="parallax"], [data-scroll-speed]'
+        min: 2
+      - kind: judge
+        question: "For each ambient animation: does it communicate state or guide attention to an action, or would nothing be lost without it?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+      - https://raw.githubusercontent.com/emilkowalski/skills/main/skills/remove-animations/SKILL.md

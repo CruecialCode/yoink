@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Motion"
+  short_description: "Recover timing, gestures and cuts from a recording"
+  default_prompt: "Use $yoink-motion to match this movement and show me the frame that gives the copy away."
+  brand_color: "#FF4E13"

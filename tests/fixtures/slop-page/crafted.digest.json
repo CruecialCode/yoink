@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "url": "https://fixture.test/crafted.html",
+    "title": "Slack Water: tide times for sea kayakers",
+    "at": "2026-12-10T00:00:00Z",
+    "scheme": "light",
+    "viewport": {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    }
+  },
+  "fonts": {
+    "families": [
+      {
+        "family": "Iowan Old Style",
+        "generic": "serif",
+        "share": 0.8,
+        "count": 40
+      },
+      {
+        "family": "Avenir Next",
+        "generic": "sans-serif",
+        "share": 0.2,
+        "count": 10
+      }
+    ],
+    "faces": []
+  },
+  "type": [
+    {
+      "family": "Iowan Old Style",
+      "size_px": 17,
+      "line_px": 26.35,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#1d1c1a",
+      "count": 24,
+      "sample": "High",
+      "tags": [
+        "td",
+        "p",
+        "li"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 15,
+      "line_px": 23.25,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#5c5a55",
+      "count": 5,
+      "sample": "Android in spring 2027.",
+      "tags": [
+        "span",
+        "figcaption",
+        "p"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 15,
+      "line_px": 23.25,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0b6e69",
+      "count": 4,
+      "sample": "Join the list",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Avenir Next",
+      "size_px": 13,
+      "line_px": 20.15,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#5c5a55",
+      "count": 4,
+      "sample": "Tide",
+      "tags": [
+        "th"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 24,
+      "line_px": 32,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#1d1c1a",
+      "count": 4,
+      "sample": "Slack in the races, not just at the harb",
+      "tags": [
+        "h2"
+      ]
+    },
+    {
+      "family": "Avenir Next",
+      "size_px": 15,
+      "line_px": 23.25,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#5c5a55",
+      "count": 3,
+      "sample": "Stations",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Avenir Next",
+      "size_px": 17,
+      "line_px": 26.35,
+      "weight": 600,
+      "tracking_em": -0.01,
+      "transform": "none",
+      "color": "#1d1c1a",
+      "count": 1,
+      "sample": "Slack Water",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 40,
+      "line_px": 48,
+      "weight": 400,
+      "tracking_em": -0.015,
+      "transform": "none",
+      "color": "#1d1c1a",
+      "count": 1,
+      "sample": "Tide times and streams for 412 stations ",
+      "tags": [
+        "h1"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 19,
+      "line_px": 30,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#5c5a55",
+      "count": 1,
+      "sample": "Slack Water predicts high and low water,",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Avenir Next",
+      "size_px": 15,
+      "line_px": 23.25,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Download for iPhone, £4.99",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Iowan Old Style",
+      "size_px": 17,
+      "line_px": 26.35,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0b6e69",
+      "count": 1,
+      "sample": "method page",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Avenir Next",
+      "size_px": 24,
+      "line_px": 37.2,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#1d1c1a",
+      "count": 1,
+      "sample": "£4.99, once",
+      "tags": [
+        "p"
+      ]
+    }
+  ],
+  "color": {
+    "text": [
+      {
+        "value": "#1d1c1a",
+        "count": 31
+      },
+      {
+        "value": "#5c5a55",
+        "count": 13
+      },
+      {
+        "value": "#0b6e69",
+        "count": 5
+      },
+      {
+        "value": "#ffffff",
+        "count": 1
+      }
+    ],
+    "fill": [
+      {
+        "value": "#0b6e69",
+        "count": 1
+      }
+    ],
+    "border": [
+      {
+        "value": "#e3e0d8",
+        "count": 26
+      }
+    ],
+    "ground_shares": [
+      {
+        "value": "#ffffff",
+        "share": 0.962
+      },
+      {
+        "value": "#111111",
+        "share": 0.007
+      },
+      {
+        "value": "#006666",
+        "share": 0.007
+      },
+      {
+        "value": "#eeeedd",
+        "share": 0.004
+      },
+      {
+        "value": "#555555",
+        "share": 0.004
+      },
+      {
+        "value": "#eeeeee",
+        "share": 0.002
+      },
+      {
+        "value": "#dddddd",
+        "share": 0.001
+      },
+      {
+        "value": "#cccccc",
+        "share": 0.001
+      }
+    ]
+  },
+  "border": [
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#e3e0d8",
+      "count": 26
+    }
+  ],
+  "radius": [
+    {
+      "px": 4,
+      "count": 1
+    }
+  ],
+  "shadow": [],
+  "gradient": [],
+  "space": {
+    "unit": 4,
+    "values": [
+      {
+        "px": 8,
+        "kind": "padding",
+        "count": 20
+      },
+      {
+        "px": 16,
+        "kind": "margin",
+        "count": 7
+      },
+      {
+        "px": 8,
+        "kind": "margin",
+        "count": 5
+      },
+      {
+        "px": 24,
+        "kind": "gap",
+        "count": 4
+      },
+      {
+        "px": 40,
+        "kind": "padding",
+        "count": 4
+      },
+      {
+        "px": 24,
+        "kind": "padding",
+        "count": 2
+      },
+      {
+        "px": 64,
+        "kind": "padding",
+        "count": 1
+      },
+      {
+        "px": 32,
+        "kind": "margin",
+        "count": 1
+      },
+      {
+        "px": 10,
+        "kind": "padding",
+        "count": 1
+      },
+      {
+        "px": 16,
+        "kind": "padding",
+        "count": 1
+      },
+      {
+        "px": 20,
+        "kind": "padding",
+        "count": 1
+      },
+      {
+        "px": 32,
+        "kind": "padding",
+        "count": 1
+      }
+    ]
+  },
+  "width": [],
+  "transition": [
+    {
+      "property": "color",
+      "duration_ms": 120,
+      "delay_ms": 0,
+      "easing": "ease-out",
+      "sample": "a",
+      "count": 10
+    }
+  ],
+  "keyframes": [],
+  "vars": [
+    {
+      "name": "--ink",
+      "value": "#1d1c1a"
+    },
+    {
+      "name": "--ink-2",
+      "value": "#5c5a55"
+    },
+    {
+      "name": "--ground",
+      "value": "#fcfcfa"
+    },
+    {
+      "name": "--rule",
+      "value": "#e3e0d8"
+    },
+    {
+      "name": "--sea",
+      "value": "#0b6e69"
+    }
+  ],
+  "classes": [
+    {
+      "name": "num",
+      "count": 8
+    },
+    {
+      "name": "page",
+      "count": 1
+    },
+    {
+      "name": "masthead",
+      "count": 1
+    },
+    {
+      "name": "wordmark",
+      "count": 1
+    },
+    {
+      "name": "ui",
+      "count": 1
+    },
+    {
+      "name": "intro",
+      "count": 1
+    },
+    {
+      "name": "lede",
+      "count": 1
+    },
+    {
+      "name": "actions",
+      "count": 1
+    },
+    {
+      "name": "button",
+      "count": 1
+    },
+    {
+      "name": "small",
+      "count": 1
+    },
+    {
+      "name": "sample",
+      "count": 1
+    },
+    {
+      "name": "stations",
+      "count": 1
+    },
+    {
+      "name": "price",
+      "count": 1
+    }
+  ],
+  "breakpoints": [],
+  "icons": {
+    "svg_count": 0,
+    "sizes": [],
+    "stroke_widths": [],
+    "libraries": [],
+    "icon_fonts": []
+  },
+  "counts": {
+    "elements": 69,
+    "text_nodes": 50,
+    "words": 346,
+    "bordered": 26,
+    "pills": 0,
+    "shadows": 0,
+    "animations": 0,
+    "text_styles": 12,
+    "text_sizes": 6,
+    "min_text_px": 13,
+    "colors": 5
+  },
+  "warnings": []
+}

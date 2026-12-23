@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The Night Train · A folding card</title>
+<style>
+* { box-sizing: border-box }
+html,body { margin:0; width:100%; height:100%; overflow:hidden }
+body {
+  background: radial-gradient(ellipse at 38% 15%,#f8f3e8 0%,#efe9dd 67%,#e7dfd2);
+  color:#203634; font:16px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  -webkit-user-select:none; user-select:none; -webkit-tap-highlight-color:transparent;
+  --paper:#faf0d0; --w:min(78vw, 52svh, 445px); --h:calc(var(--w) * 4 / 3);
+}
+body::before { content:""; position:absolute; inset:0; background:var(--grain); opacity:.085; pointer-events:none }
+h1 { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap }
+main { position:relative; width:100%;height:100%; display:grid; place-items:center }
+#stage {
+  position:relative; width:var(--w); height:var(--h);
+  transform:translateY(-35px); perspective:calc(7 * var(--w)); pointer-events:none;
+}
+#book {
+  position:absolute; inset:0; transform-origin:0 50%;
+  left:50%; width:100%; transform-style:preserve-3d;
+}
+#leaf { position:absolute; inset:0; transform-origin:0 50%; transform-style:preserve-3d }
+.paper {
+  position:absolute; inset:0; overflow:hidden; background:var(--paper);
+  border-radius:2px 6px 6px 2px; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  box-shadow:inset 0 0 0 1px #14110e22, 0 1px 0 #b6a98d, 0 2px 0 #e8dcbd, 0 3px 0 #b5a98c,
+              0 3px 5px #33281733, 2px 9px 12px #43311920, 6px 24px 29px #44341e1a;
+}
+.paper svg { display:block; width:100%; height:100% }
+.paper::before,.paper::after { content:""; position:absolute; inset:0; pointer-events:none }
+.paper::before { background:var(--grain); opacity:.32; mix-blend-mode:soft-light }
+.paper::after {
+  background:linear-gradient(to right,#130f083d,transparent 2.5%,#fffbe414 4%,transparent 7%),
+  linear-gradient(112deg,#fff7db16,transparent 45%,#0008060b);
+  box-shadow:inset 0 0 0 1px #ffffff29;
+}
+#front { transform:translateZ(.4px); background:#0b3039 }
+#back { transform:rotateY(180deg) translateZ(.4px); border-radius:6px 2px 2px 6px }
+#back::after {
+  background:linear-gradient(to left,#040e1c75,transparent 4%,#c4ece608 9%,transparent 17%),
+    linear-gradient(to right,transparent,#09131b52);
+  opacity:var(--fold)
+}
+#right { transform:translateZ(-.5px) }
+#right::after {
+  background:linear-gradient(to right, #050e1366,transparent 5%,#f6efc307 10%,transparent 20%),
+    linear-gradient(to right, #06171a88, transparent 98%);
+  opacity:var(--shadow)
+}
+#shine { position:absolute; inset:0; background:linear-gradient(108deg,transparent 21%,#fff9d94a 48%,transparent 73%); opacity:var(--glow); mix-blend-mode:screen }
+#card { position:absolute; z-index:2; margin:0; padding:0; border:0; background:transparent; touch-action:none; cursor:grab; border-radius:7px; }
+#card:active { cursor:grabbing }
+button:focus-visible { outline:2px solid #1b6864; outline-offset:8px }
+#tips { position:absolute; display:grid; justify-items:center; gap:6px; text-align:center; width:100%; }
+#action { display:flex; align-items:center; gap:10px; font:600 15px/1.25 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif; padding:4px; color:inherit; border:none; border-radius:4px; background:none; cursor:pointer; }
+#action svg { width:21px; height:16px }
+#action:hover { color:#a13525 }
+#action[data-open] { flex-direction:row-reverse }
+#action[data-open] svg { transform:rotate(180deg) }
+#help { font-size:13px; color:#5c6157; letter-spacing:.005em }
+@media(max-height:520px){body { --w:min(72vw,49svh) } #tips {gap:1px} #help {font-size:12px} #stage{transform:translateY(-25px)} }
+@media(max-height:340px){ #help {display:none} #stage{transform:translateY(-16px)} }
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+  <linearGradient id="evening" x2="0" y2="1">
+    <stop stop-color="#082936"/><stop offset=".5" stop-color="#1a5960"/><stop offset=".82" stop-color="#b7a374"/>
+  </linearGradient>
+  <linearGradient id="midnight" x2="0" y2="1">
+    <stop stop-color="#092738"/><stop offset=".43" stop-color="#125363"/><stop offset=".63" stop-color="#6a9b8c"/><stop offset=".84" stop-color="#ffd88a"/>
+  </linearGradient>
+  <linearGradient id="water" x2="0" y2="1">
+    <stop stop-color="#97baa3"/><stop offset="1" stop-color="#104a56"/>
+  </linearGradient>
+  <radialGradient id="moon">
+    <stop stop-color="#fff7ce"/><stop offset="1" stop-color="#f7d991"/>
+  </radialGradient>
+  <linearGradient id="body" x2="0" y2="1">
+    <stop stop-color="#f37646"/><stop offset=".32" stop-color="#d94725"/><stop offset="1" stop-color="#882516"/>
+  </linearGradient>
+  <linearGradient id="beam"><stop stop-color="#ffeab4" stop-opacity=".75"/><stop offset="1" stop-color="#ffe4ac" stop-opacity=".09"/></linearGradient>
+  <g id="star" fill="#ffe6a0"><path d="M0 -12 Q.4 -.8 8 0 Q.4 .8 0 12 Q-.4 .8 -8 0 Q-.4 -.8 0 -12"/></g>
+  <path id="tree" d="M0 0 L-3 0 -3 -17 -24 -11 -14 -22 -26 -19 -9 -41 -21 -36 -13 -47 -18 -45 -7 -63 -14 -60 -5 -79 -9 -77 0 -108 8 -77 5 -79 15 -58 8 -62 18 -43 13 -47 22 -35 9 -40 26 -18 13 -23 24 -12 3 -17 3 0Z"/>
+  <g id="pines">
+    <use href="#tree" transform="translate(0 0) scale(.55)"/><use href="#tree" transform="translate(18 -3) scale(.42)"/>
+    <use href="#tree" transform="translate(30 0) scale(.84)"/><use href="#tree" transform="translate(53 1) scale(.48)"/>
+    <use href="#tree" transform="translate(68 2) scale(.7)"/><use href="#tree" transform="translate(84 -3) scale(.47)"/>
+    <use href="#tree" transform="translate(101 0) scale(.6)"/>
+  </g>
+  <g id="windows" fill="#ffe5a1">
+    <rect x="0" width="15" height="16" rx="2"/><rect x="21" width="15" height="16" rx="2"/><rect x="42" width="15" height="16" rx="2"/>
+    <rect x="63" width="15" height="16" rx="2"/><rect x="84" width="15" height="16" rx="2"/>
+  </g>
+  <g id="night">
+    <path fill="url(#midnight)" d="M0 0H960V640H0Z"/>
+    <g id="inside-stars"></g>
+    <circle cx="691" cy="218" r="111" fill="#ffe4aa" opacity=".04"/>
+    <circle cx="691" cy="218" r="99" fill="#ffe4aa" opacity=".06"/>
+    <circle cx="691" cy="218" r="89" fill="url(#moon)"/>
+    <g fill="#ffefb5">
+      <path opacity=".74" d="M825 57Q691 50 518 150Q698 45 825 54Z"/>
+      <use href="#star" transform="translate(826 55) scale(1.2)"/>
+      <path opacity=".45" d="M738 45 Q640 63 589 95 Q660 56 738 45"/>
+    </g>
+    <path fill="#efda9b" opacity=".47" d="M548 247L663 244 620 240 707 243 829 246ZM800 226L865 224 924 227ZM524 267L626 264 691 269Z"/>
+    <path fill="#69988e" d="M0 341L102 305 289 377 346 341 398 348 440 288 475 314 514 285 542 300 607 243 641 267 682 234 696 245 718 221 741 248 753 244 812 297 867 269 960 314V462H0Z"/>
+    <path fill="#d1ce9f" d="M548 295L607 243 641 267 609 257 593 277 596 262ZM632 276L682 234 696 245 718 221 741 248 753 244 782 271 751 254 733 264 718 231 698 264 681 245Z"/>
+    <path fill="#326b70" d="M0 343L134 380 278 416 403 316 456 345 508 305 634 368 743 265 766 286 849 174 860 180 887 140 929 199 960 170V485H0Z"/>
+    <path fill="#a5bda1" d="M370 344L403 316 456 345 411 327 422 346 402 324ZM675 330L743 265 766 286 849 174 860 180 887 140 929 199 960 170 960 194 925 215 916 196 886 157 871 193 855 201 825 248 840 201 808 245 777 300 761 293 744 276 716 316 716 301Z"/>
+    <path fill="#174c55" d="M0 338L89 390 180 414 295 428 379 393 409 370 452 352 551 398 671 417 777 371 863 315 960 303V473H0Z"/>
+    <path fill="url(#water)" d="M0 431H960V640H0Z"/>
+    <g id="reflection"></g>
+    <g fill="#0c3640">
+      <use href="#pines" transform="translate(369 415) scale(.62)"/><use href="#pines" transform="translate(427 413) scale(.86)"/>
+      <use href="#pines" transform="translate(500 424) scale(.49)"/><use href="#pines" transform="translate(822 395) scale(.86)"/>
+      <use href="#pines" transform="translate(903 370) scale(1.1)"/>
+      <path d="M0 335Q120 467 291 424L464 385 565 425 552 435 217 447 0 450ZM960 331L840 387 806 433 960 445Z"/>
+      <path d="M427 379H960V553H899V460A47 59 0 0 0 805 460V567H781V460A47 59 0 0 0 687 460V567H663V460A47 59 0 0 0 569 460V557H545V460A47 59 0 0 0 451 460V550H427Z"/>
+      <path stroke="#0d3844" stroke-width="11" d="M448 373H960"/>
+      <path stroke="#dcb681" stroke-width="2" d="M448 381H960"/>
+    </g>
+    <g fill="#8b3328" stroke="#0c3640" stroke-width="3">
+      <rect x="503" y="343" width="106" height="27" rx="5"/><rect x="611" y="343" width="106" height="27" rx="5"/>
+      <path d="M719 370V343H802Q827 343 836 366L834 370Z" fill="#dc502e"/>
+    </g>
+    <g transform="translate(509 348) scale(.47 .58)">
+      <use href="#windows"/><use href="#windows" x="106"/><use href="#windows" x="230"/><use href="#windows" x="336"/>
+      <use href="#windows" x="460"/><use href="#windows" x="566"/>
+    </g>
+    <path fill="#ffe09d" d="M507 362H833V365H507Z"/><path fill="url(#beam)" d="M826 355L905 338V367L828 358Z"/>
+    <path fill="#0b3039" d="M0 520L170 475 360 511 478 506 604 530 772 524 896 497 960 515V640H0Z"/>
+    <g fill="#0b3039">
+      <use href="#pines" transform="translate(302 523) scale(1.3)"/><use href="#pines" transform="translate(433 530) scale(1)"/>
+      <use href="#pines" transform="translate(816 533) scale(1.35)"/><use href="#tree" transform="translate(927 578) scale(2.9)"/>
+      <use href="#pines" transform="translate(-15 535) scale(1.8)"/>
+    </g>
+    <path fill="#08242d" d="M0 555Q184 521 423 566T960 530V640H0Z"/>
+    <g fill="#08242d">
+      <use href="#pines" transform="translate(11 605) scale(2.4)"/><use href="#pines" transform="translate(272 582) scale(1.47)"/>
+      <use href="#pines" transform="translate(530 613) scale(.77)"/><use href="#pines" transform="translate(796 608) scale(1.67)"/>
+      <use href="#tree" transform="translate(28 559) scale(2.87)"/>
+    </g>
+    <g fill="#fff0c7" text-anchor="middle" font-family="Georgia, 'Times New Roman',serif" font-style="italic" font-size="77" letter-spacing="-3">
+      <text x="243" y="222">Wish you</text><text x="236" y="300">were here.</text>
+    </g>
+    <g transform="translate(240 115)">
+      <use href="#star" transform="scale(1.25)"/><use href="#star" transform="translate(-28 0) scale(.46)"/><use href="#star" transform="translate(28 0) scale(.46)"/>
+    </g>
+    <rect x="16" y="16" width="928" height="608" rx="4" fill="none" stroke="#ffe0a4" stroke-width="1.4" opacity=".73"/>
+  </g>
+</defs>
+</svg>
+<main>
+  <h1>The Night Train</h1>
+  <div id="stage" aria-hidden="true">
+    <div id="book">
+      <div class="paper" id="right"><svg viewBox="480 0 480 640"><use href="#night"/></svg></div>
+      <div id="leaf">
+        <div class="paper" id="back"><svg viewBox="0 0 480 640"><use href="#night"/></svg></div>
+        <div class="paper" id="front">
+          <svg viewBox="0 0 480 640" xmlns="http://www.w3.org/2000/svg">
+            <path fill="url(#evening)" d="M0 0H480V640H0Z"/>
+            <g id="cover-stars"></g>
+            <circle cx="321" cy="265" r="103" fill="#f8d889" opacity=".05"/>
+            <circle cx="321" cy="265" r="93" fill="#f8d889" opacity=".07"/>
+            <circle cx="321" cy="265" r="85" fill="url(#moon)"/>
+            <path fill="#ffedae" opacity=".68" d="M195 265L256 260 324 263ZM295 277L347 272 380 274 430 278ZM33 293L95 288 216 291Z"/>
+            <path fill="#54877a" d="M0 312L57 270 74 278 109 245 167 314 235 258 279 304 321 288 353 247 370 268 388 260 480 337V455H0Z"/>
+            <path fill="#b9c698" d="M57 283L109 245 127 267 107 254 99 273 98 264ZM194 292L235 258 266 290 234 267 220 286 222 275ZM308 299L353 247 370 268 388 260 437 304 386 270 370 276 355 258 337 292 339 272Z"/>
+            <path fill="#225860" d="M0 239L41 289 65 271 137 334 206 281 223 297 241 293 304 344 352 313 411 229 426 238 455 204 480 229V457H0Z"/>
+            <path fill="#9db69b" d="M145 330L206 281 223 297 241 293 271 319 240 302 216 307 207 292 194 314 192 303ZM359 304L411 229 426 238 455 204 480 229 459 218 438 253 437 242 418 265 411 241Z"/>
+            <path fill="#103d46" d="M0 293L62 319 82 315 172 352 301 376 410 321 480 315V489H0Z"/>
+            <g fill="#103d46">
+              <use href="#pines" transform="translate(23 335) scale(.82)"/><use href="#pines" transform="translate(85 347) scale(.50)"/>
+              <use href="#pines" transform="translate(335 372) scale(.6)"/><use href="#pines" transform="translate(399 346) scale(.93)"/>
+            </g>
+            <g fill="#072c36">
+              <use href="#tree" transform="translate(24 389) scale(1.96)"/><use href="#tree" transform="translate(60 379) scale(1.06)"/>
+              <use href="#tree" transform="translate(439 451) scale(1.73)"/><use href="#tree" transform="translate(478 409) scale(2.51)"/>
+              <path d="M0 365L323 449 480 385V640H0Z"/>
+            </g>
+            <path fill="#31575a" d="M0 395L480 518V612Z"/>
+            <path fill="#08242d" d="M0 395L480 544V563ZM0 395L480 581V602Z"/>
+            <path fill="#f3bd78" d="M0 395L480 535V543ZM0 395L480 573V580Z"/>
+            <path fill="#fcd285" d="M95 406L275 454 320 499 83 422Z"/>
+            <path fill="#061e26" d="M0 393L116 408 339 463 335 514 230 481Z"/>
+            <g fill="#061e26" stroke="#865035" stroke-width="5">
+              <ellipse cx="147" cy="435" rx="12" ry="16"/><ellipse cx="185" cy="444" rx="13" ry="20"/>
+              <ellipse cx="226" cy="456" rx="14" ry="21"/><ellipse cx="267" cy="466" rx="16" ry="23"/>
+            </g>
+            <path fill="url(#body)" d="M0 350L231 334C319 328 374 374 384 443Q388 466 367 484L345 500 285 476 265 447 0 393Z"/>
+            <path fill="#f7d692" d="M0 356L235 347Q333 343 370 409L344 416 288 403 0 381Z"/>
+            <path fill="#0c3238" d="M0 359L230 353Q280 352 310 369L321 394 285 396 0 378Z"/>
+            <path fill="#ffd998" d="M8 363H20V378L8 376ZM25 363H38V379L25 378ZM44 363H58V380L44 379ZM65 363H82V381L65 380ZM91 362H110V382L91 381ZM122 362H144V384L122 382ZM157 361H183V386L157 385ZM199 360H224V388L199 387Z"/>
+            <path fill="#ae3622" d="M236 345L241 425 256 429 250 344ZM273 350L286 406 318 409 299 355Z"/>
+            <path fill="#0c3238" d="M263 355Q311 357 338 378L352 398 295 390Z"/>
+            <path fill="#49726a" d="M280 362L305 366 321 388 298 384Z"/>
+            <path fill="#ee905c" d="M0 350L237 330Q311 323 355 376 299 333 237 339Z"/>
+            <path fill="#072a30" d="M201 335L204 323 248 320 267 331Z"/>
+            <path stroke="#913324" stroke-width="3" d="M77 345V407M141 339L148 423"/>
+            <path fill="#ffdda1" d="M0 383L286 412Q346 422 382 434L383 441Q345 431 285 422ZM0 389L283 429Q349 439 382 447V452L282 435Z"/>
+            <path fill="#0b2933" d="M258 445L342 465Q365 470 384 457L378 487 349 516 289 494Z"/>
+            <path fill="#bd3821" d="M270 456L340 475 340 504 293 486Z"/>
+            <path fill="#7c241a" d="M348 475L382 464 373 491 348 505Z"/>
+            <path fill="#ecb969" d="M266 443L337 460Q371 468 384 454L382 462Q364 476 339 467L273 450Z"/>
+            <path fill="#ffdb9a" d="M282 464L334 479V482ZM288 472L334 486V489ZM294 480L334 493V496Z"/>
+            <path fill="url(#beam)" d="M350 398L480 368V449L350 424Z"/>
+            <circle cx="348" cy="410" r="26" fill="#932c18"/>
+            <circle cx="348" cy="410" r="21" fill="#132e31" stroke="#efd49b" stroke-width="3"/>
+            <circle cx="348" cy="410" r="15" fill="#fff3bd"/>
+            <use href="#star" transform="translate(348 410) scale(1.5)" fill="#fff"/>
+            <path fill="#0c3740" d="M0 453L198 550 381 588 480 588V640H0Z"/>
+            <path fill="#082832" d="M0 458Q86 522 207 556L480 603V640H0Z"/>
+            <g fill="#082832"><use href="#pines" transform="translate(-8 580) scale(1.45)"/><use href="#pines" transform="translate(100 577) scale(.7)"/></g>
+            <g fill="#ffefc6" text-anchor="middle">
+              <text x="243" y="66" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="6">THE</text>
+              <text x="237" y="146" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="84" letter-spacing="-4" word-spacing="8" textLength="397" lengthAdjust="spacingAndGlyphs">Night Train</text>
+              <text x="243" y="592" font-family="Arial,sans-serif" font-size="13" font-weight="bold" letter-spacing="5">ALL ABOARD</text>
+            </g>
+            <g stroke="#ffdda1" stroke-width="1.3" fill="none">
+              <rect x="16" y="16" width="448" height="608" rx="4"/>
+              <path d="M137 61H192M288 61H343M80 588H142M338 588H400"/>
+            </g>
+            <use href="#star" transform="translate(160 588) scale(.65)"/><use href="#star" transform="translate(320 588) scale(.65)"/>
+            <use href="#star" transform="translate(82 197)"/><use href="#star" transform="translate(163 236) scale(.64)"/>
+            <use href="#star" transform="translate(218 198) scale(.95)"/><use href="#star" transform="translate(410 178) scale(.84)"/>
+          </svg>
+          <div id="shine"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button id="card" aria-label="The Night Train. Open the card." aria-describedby="help" aria-expanded="false"></button>
+  <div id="tips">
+    <button id="action" aria-controls="card">
+      <svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8H2M9 1L2 8L9 15"/></svg>
+      <span>Flick left to open</span>
+    </button>
+    <span id="help">Catch it mid-flight and throw it back.</span>
+  </div>
+</main>
+<script type="module">
+/* Bundled from yoink-spring, with unused fitting and CLI code omitted.
+MIT License
+
+Copyright (c) 2026 CruecialCode
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+// scripts/spring.mjs
+// Solve x'' + 2*zeta*omega*x' + omega^2*(x-target) = 0.
+// Time in seconds. Velocity uses the same distance unit as x, per second.
+function basis(omega, zeta, t) {
+  const decay = omega * zeta;
+  if (Math.abs(1 - zeta) < 1e-9) {
+    const f = Math.exp(-omega * t);
+    return [f, t * f];
+  }
+  if (zeta < 1) {
+    const w = omega * Math.sqrt(1 - zeta * zeta);
+    const f = Math.exp(-decay * t);
+    return [f * Math.cos(w * t), (f * Math.sin(w * t)) / w];
+  }
+  // Difference of exponentials stays finite even for long pauses.
+  const w = omega * Math.sqrt(zeta * zeta - 1);
+  const a = Math.exp((-decay + w) * t),
+    b = Math.exp((-decay - w) * t);
+  return [(a + b) / 2, (a - b) / (2 * w)];
+}
+
+export function at({ response, dampingRatio }, { x, target, velocity = 0 }, seconds) {
+  const omega = (2 * Math.PI) / response;
+  const [c, s] = basis(omega, dampingRatio, seconds);
+  const d = omega * dampingRatio * s;
+  return {
+    x: target + (x - target) * (c + d) + velocity * s,
+    velocity: -(x - target) * omega * omega * s + velocity * (c - d)
+  };
+}
+
+// motion.mjs
+export const spring = {"response":0.620049,"dampingRatio":0.639632};
+export const sample = (state, seconds) => at(spring, state, seconds);
+
+const el = id => document.getElementById(id);
+const stage = el('stage'), book = el('book'), leaf = el('leaf');
+const card = el('card'), action = el('action'), tips = el('tips');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const clamp = (x, lo, hi) => Math.max(lo, Math.min(x, hi));
+
+// Static ink and paper detail, generated locally once.
+let seed = 463;
+function random() {
+  seed = (Math.imul(1664525, seed) + 1013904223) >>> 0;
+  return seed / 4294967296;
+}
+const paper = document.createElement('canvas');
+paper.width = paper.height = 256;
+const ctx = paper.getContext('2d');
+const ink = ctx.createImageData(256, 256);
+for (let i=0; i<ink.data.length; i+=4) {
+  const light = Math.round(random()*255);
+  ink.data.set([light, light, light, 150], i);
+}
+ctx.putImageData(ink, 0, 0);
+document.body.style.setProperty('--grain', 'url(' + paper.toDataURL() + ')');
+function stars(id, n, w, h, skip) {
+  let dots = '';
+  for (let i=0; i<n; i++) {
+    const x = random()*w, y = random()*h;
+    if (skip(x, y)) continue;
+    const r = .45 + random()*1.1;
+    dots += random() < .08
+      ? '<use href="#star" transform="translate('+x+' '+y+') scale('+(r*.43)+')"/>'
+      : '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#ffedbe" opacity="'+(.24+random()*.64)+'"/>';
+  }
+  el(id).innerHTML = dots;
+}
+stars('cover-stars', 146, 480, 312, (x,y) => y<161 || Math.hypot(x-321,y-265)<91);
+stars('inside-stars', 368, 960, 352, (x,y) => (x<429 && x>60 && y>94 && y<317) || Math.hypot(x-691,y-218)<99);
+let shimmer = '';
+for (let i=0; i<145; i++) {
+  const y = 432 + random()*107;
+  const x = 687 + (random()-.5)*(80+(y-432)*1.68);
+  shimmer += '<rect x="'+x+'" y="'+y+'" width="'+(3+random()*39)+'" height="'+(.6+random()*2)+'" fill="#ffe1a2" opacity="'+(.08+random()*.55)+'"/>';
+}
+el('reflection').innerHTML = shimmer;
+
+let w, h, scaleMin, centre, travel;
+let pose = { x:0, velocity:0 }, target = 0, flight = null, drag = null, frame = 0;
+function measure() {
+  const bounds = stage.getBoundingClientRect();
+  w = bounds.width;
+  h = bounds.height;
+  centre = bounds.y + h/2;
+  scaleMin = Math.min(1, (innerWidth - 36)/(2*w));
+  travel = Math.min(innerWidth*.64, w*1.28);
+  draw();
+}
+function draw() {
+  const {x} = pose;
+  const p = clamp(x, 0, 1);
+  const t = p*p*(3-2*p);
+  const bend = Math.sin(Math.PI*p);
+  const fit = 1 + (scaleMin-1)*t;
+  const size = fit*(1 - .084*bend);
+  // The paper flexes back at the desk while the spring finishes its travel.
+  const angle = 180*p - 62*(x-p);
+  const flex = Math.abs(x-p);
+  book.style.transform = 'translateX('+(-w*size*(1-t)*.5)+'px) scale('+size+')';
+  leaf.style.transform = 'rotateY('+(-angle)+'deg)';
+  book.style.setProperty('--glow', Math.min(1,bend*1.2));
+  book.style.setProperty('--fold', .37 + .6*bend);
+  book.style.setProperty('--shadow', .34+.63*(1-p));
+  const reach = (1+p)*w*size;
+  card.style.width = Math.min(innerWidth, reach + 24 + 88*bend) + 'px';
+  const touchHeight = h*size*(1 + .17*bend + flex*.1) + 18;
+  card.style.height = touchHeight + 'px';
+  card.style.top = (centre - touchHeight*.5) + 'px';
+  tips.style.top = (centre + h*fit*.5 + Math.min(34,innerHeight*.04)) + 'px';
+}
+function label() {
+  const open = target === 1;
+  card.setAttribute('aria-expanded', String(open));
+  card.setAttribute('aria-label', open ? 'Wish you were here. Close the card.' : 'The Night Train. Open the card.');
+  action.toggleAttribute('data-open', open);
+  action.querySelector('span').textContent = open ? 'Flick right to close' : 'Flick left to open';
+}
+function current(now) {
+  return flight ? sample(flight, Math.max(0, now - flight.start)/1000) : pose;
+}
+function finish() {
+  cancelAnimationFrame(frame);
+  flight = null;
+  pose = {x:target,velocity:0};
+  draw();
+}
+function animate(now) {
+  pose = current(now);
+  if (Math.abs(pose.x-target) < .00004 && Math.abs(pose.velocity) < .0008) return finish();
+  draw();
+  frame = requestAnimationFrame(animate);
+}
+function move(next, now = performance.now(), initial = current(now)) {
+  cancelAnimationFrame(frame);
+  target = next;
+  pose = initial;
+  label();
+  if (reduced.matches) return finish();
+  flight = {...initial, target, start:now};
+  draw();
+  frame = requestAnimationFrame(animate);
+}
+function toggle() { if (!drag) move(1-target); }
+
+card.addEventListener('pointerdown', event => {
+  if (drag || !event.isPrimary || event.button !== 0) return;
+  const now = performance.now();
+  pose = current(now);
+  cancelAnimationFrame(frame);
+  flight = null;
+  drag = {
+    pointer:event.pointerId, anchor:pose, down:now, start:event.clientX,
+    moved:false, points:[{x:event.clientX, time:event.timeStamp}]
+  };
+  card.setPointerCapture(event.pointerId);
+  draw();
+});
+function pull(event) {
+  if (event.pointerId !== drag?.pointer) return;
+  const dx = drag.start-event.clientX;
+  drag.moved ||= Math.abs(dx) > 4;
+  if (!drag.moved) return;
+  const points = drag.points;
+  points.push({x:event.clientX, time:event.timeStamp});
+  while (points.length>2 && event.timeStamp - points[1].time > 82) points.shift();
+  const first = points[0], last = points.at(-1);
+  const speed = (first.x-last.x)*1000/(Math.max(12,last.time-first.time)*travel);
+  pose = {x:clamp(drag.anchor.x + dx/travel, -.06, 1.06),velocity:clamp(speed,-6,6)};
+  draw();
+}
+card.addEventListener('pointermove', pull);
+function release(event) {
+  if (event.pointerId !== drag?.pointer) return;
+  const cancelled = event.type !== 'pointerup';
+  if (!cancelled) pull(event);
+  const gesture = drag;
+  drag = null;
+  const now = performance.now();
+  if (cancelled) {
+    move(target,now,{x:pose.x,velocity:0});
+  } else if (!gesture.moved) {
+    const held = now-gesture.down>120;
+    // A tap redirects the moving leaf. Holding the paper arrests its velocity.
+    move(held ? Number(pose.x >= .5) : 1-target, now, held ? {x:pose.x,velocity:0} : gesture.anchor);
+  } else {
+    const v = pose.velocity;
+    const next = Math.abs(v) > .72 ? Number(v>0) : Number(pose.x + .15*v >= .5);
+    move(next, now, pose);
+  }
+}
+for (const type of ['pointerup','pointercancel','lostpointercapture']) card.addEventListener(type,release);
+card.addEventListener('click', event => { if (event.detail===0) toggle(); });
+action.addEventListener('click', toggle);
+document.addEventListener('keydown', event => {
+  if (drag || event.ctrlKey || event.altKey || event.metaKey || event.repeat) return;
+  if (event.key==='ArrowLeft') move(1);
+  else if (event.key==='ArrowRight' || event.key==='Escape') move(0);
+  else if ((event.key===' ' || event.key==='Enter') && event.target===document.body) toggle();
+  else return;
+  event.preventDefault();
+});
+reduced.addEventListener('change', () => { if (reduced.matches && flight) finish(); });
+window.addEventListener('resize', measure);
+measure();
+</script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+{
+  "how": "trace",
+  "name": "toast-swipe-out",
+  "viewport": "phone",
+  "selector": "@toast-front ([data-toast-item][data-front='true'])",
+  "declared": [
+    {
+      "property": null,
+      "name": "swipe-out-down",
+      "type": "CSSAnimation",
+      "duration_ms": 200,
+      "delay_ms": 0,
+      "easing": "ease-out",
+      "start_ms": 169.5
+    }
+  ],
+  "samples": [
+    {
+      "t": 3.7,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 754.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 19.5,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 754.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 36.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 754.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 52.8,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 754.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 69.5,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 754.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 86.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 22)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 776.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 102.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 22)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 776.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 119.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 33)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 787.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 136.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 44)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 798.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 152.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 55)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 809.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 169.5,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 55)",
+        "opacity": "1",
+        "rect": {
+          "x": 16,
+          "y": 809.31,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 186.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 64.9295)",
+        "opacity": "0.865249",
+        "rect": {
+          "x": 16,
+          "y": 819.24,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 202.8,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 74.1433)",
+        "opacity": "0.740209",
+        "rect": {
+          "x": 16,
+          "y": 828.46,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 219.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 82.8933)",
+        "opacity": "0.621465",
+        "rect": {
+          "x": 16,
+          "y": 837.21,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 236.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 90.9811)",
+        "opacity": "0.511706",
+        "rect": {
+          "x": 16,
+          "y": 845.29,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 252.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 98.5378)",
+        "opacity": "0.409156",
+        "rect": {
+          "x": 16,
+          "y": 852.85,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 269.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 105.473)",
+        "opacity": "0.315045",
+        "rect": {
+          "x": 16,
+          "y": 859.79,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 286.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 111.691)",
+        "opacity": "0.230657",
+        "rect": {
+          "x": 16,
+          "y": 866,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 302.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 117.188)",
+        "opacity": "0.156062",
+        "rect": {
+          "x": 16,
+          "y": 871.5,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 319.5,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 121.79)",
+        "opacity": "0.0936064",
+        "rect": {
+          "x": 16,
+          "y": 876.1,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 336.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 125.407)",
+        "opacity": "0.0445197",
+        "rect": {
+          "x": 16,
+          "y": 879.72,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 352.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 127.804)",
+        "opacity": "0.0119832",
+        "rect": {
+          "x": 16,
+          "y": 882.12,
+          "w": 358,
+          "h": 73.69
+        }
+      }
+    }
+  ],
+  "start_ms": 170,
+  "end_ms": 370,
+  "duration_ms": 200,
+  "easing": "ease-out",
+  "stopped_by": "quiet"
+}

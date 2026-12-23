@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The postcard drawer</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#173530;--rust:#a63c1c;--paper:#f6f3e9;--line:#ccc8b9;--travel:200px;--handle:48px}
+body{min-height:100svh;margin:0;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+main{width:min(760px,100%);padding:38px 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:11px;border-bottom:1px solid var(--ink)}
+small,.mono{font:600 11px/1.45 ui-monospace,monospace;letter-spacing:1.2px;text-transform:uppercase}
+small{display:flex;align-items:center;gap:8px}
+mark{background:var(--rust);height:8px;width:8px;border-radius:50%}
+h1{font:normal clamp(38px,7vw,63px)/1.03 "Iowan Old Style",Georgia,serif;letter-spacing:-.05em;margin:25px 0 8px}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;padding:0}
+button:focus-visible{outline:3px solid #00669a;outline-offset:3px}
+.stage{isolation:isolate;position:relative;overflow:hidden;height:254px;margin:24px 0 12px;background:repeating-linear-gradient(90deg,#16332a07 0 1px,transparent 1px 24px),repeating-linear-gradient(0deg,#16332a07 0 1px,transparent 1px 24px),#e7e3d7;border-radius:7px;--origin:calc((100% - var(--travel) - var(--handle))/2)}
+#track{position:absolute;left:var(--origin);top:32px;height:156px;width:calc(var(--travel) + var(--handle))}
+#tray{position:absolute;right:var(--travel);top:0;display:flex;align-items:center;filter:drop-shadow(3px 8px 6px #35271132);will-change:transform}
+.card{display:block;background:#fff7dd;width:200px;height:154px;padding:6px 6px 7px;box-shadow:inset 0 -3px 1px #d2cab6}
+#pull{touch-action:none;user-select:none;cursor:grab;width:var(--handle);height:156px;display:grid;place-items:center;position:relative;background:linear-gradient(90deg,#b24221,#e96432 12%,#ef7538 26%,#ed6b31 79%,#d04d24 97%);border:1px solid #903b1b;border-radius:3px 9px 9px 3px;box-shadow:inset 0 2px #ff9b68,inset 0 -4px #a63c1c}
+#pull:active{cursor:grabbing}
+#pull::before{content:"";width:15px;height:66px;border-radius:10px;box-shadow:inset 0 1px 3px #83351b,0 1px #fe9751;background:repeating-linear-gradient(90deg,#a94220 0 1px,#f98846 2px 3px);pointer-events:none}
+#pull:focus-visible{outline-offset:-6px;outline-color:white}
+.sleeve{position:absolute;inset:26px auto auto 0;height:168px;width:var(--origin);background:linear-gradient(90deg,#123d37,#225148 90%,#103b34 99%,#0c241e);border-radius:0 5px 5px 0;box-shadow:inset 0 2px #41655b,inset 0 -5px #0f2823,0 9px 12px #312d2233;pointer-events:none}
+.sleeve::after{content:"";position:absolute;inset:9px 10px 12px -2px;border:1px dashed #b8cdc078;border-radius:3px}
+.sleeve svg{display:block;position:absolute;right:25px;top:50%;transform:translateY(-50%);width:min(54px,54%);color:#edc994}
+.ruler{position:absolute;left:calc(var(--origin) + var(--handle)/2);width:var(--travel);height:8px;top:213px;border-top:1px solid #898777;background:repeating-linear-gradient(90deg,#898777 0 1px,transparent 1px 10%);border-right:1px solid #898777}
+.ruler span{position:absolute;top:10px;font:11px ui-monospace,monospace;white-space:nowrap;transform:translateX(-50%)}
+.ruler span:nth-child(2){left:50%;font-weight:bold}
+.ruler span:nth-child(3){left:100%}
+#dot{position:absolute;left:-5px;top:-6px;width:11px;height:11px;background:var(--rust);border-radius:100%;box-shadow:0 0 0 2px #e7e3d7}
+.reading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:7px 0 19px;border-bottom:1px solid var(--line)}
+#decision{font:normal 34px/1.1 Georgia,serif;letter-spacing:-.04em}
+.reading div{text-align:right;font-variant-numeric:tabular-nums}
+#math{font-weight:600}
+#detail{color:#505f59;font-size:14px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:17px 0}
+nav button{border:1px solid var(--line);border-radius:5px;text-align:left;padding:11px 14px;transition:background .16s ease,color .16s ease}
+nav b{font-size:15px}
+nav span{display:block;font-size:13px;font-variant-numeric:tabular-nums;color:#526359}
+nav button:hover{background:#ede9da}
+nav button[aria-pressed=true]{background:#173530;color:var(--paper)}
+nav button[aria-pressed=true] span{color:#dbe3da}
+footer{font-size:14px}
+@media(max-width:575px){
+ main{padding:22px 16px}header{padding-bottom:7px}h1{margin-top:18px}
+ small,.mono{font-size:10px;letter-spacing:.7px}
+ .stage{margin:18px 0 8px}.sleeve svg{right:20%;width:min(36px,55%)}
+ .reading{gap:8px;padding-bottom:14px}#decision{font-size:27px}
+ #detail{font-size:12px}#math{font-size:14px}
+ nav{display:flex;flex-direction:column;gap:5px;margin:12px 0}
+ nav button{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:11px 10px}
+ nav b{font-size:14px} nav span{font-size:12px}
+}
+@media(max-width:355px){.sleeve svg{display:none}.reading{flex-wrap:wrap}.reading div{text-align:left}}
+@media(max-height:740px),(max-width:355px){
+ main{padding:16px}header{display:none}
+ h1{font-size:clamp(27px,8.7vw,40px);margin:0 0 7px}
+ main>p{font-size:14px}
+ .stage{margin:12px 0 6px;height:234px}
+ #track{top:16px}.sleeve{top:10px}.ruler{top:196px}
+ .reading{padding:6px 0 10px;flex-wrap:nowrap}
+ .reading div{text-align:right}
+ nav{margin:10px 0}
+ nav button{padding:9px}
+ footer{font-size:13px}
+}
+@media(max-height:585px){
+ main{padding:10px 12px}
+ .stage{margin:7px 0 4px;height:188px}
+ .sleeve{top:5px;height:142px}#track{top:11px;height:130px}.ruler{top:154px}
+ #pull,.card{height:130px}
+ .reading{border:0;padding:4px 0}
+ nav{margin:6px 0 0}
+ nav button{padding:8px 9px;min-height:38px}
+ footer{display:none}
+}
+@media(max-height:460px) and (min-width:440px){
+ main{display:grid;grid-template-columns:minmax(262px,1.35fr) minmax(142px,1fr);gap:3px 12px;align-items:center;padding:4px 10px}
+ h1,main>p,nav{grid-column:2}
+ h1{margin:0;font-size:clamp(23px,4vw,30px)}
+ main>p{font-size:13px}
+ .stage{grid-area:1/1/4/2;margin:0}
+ .reading{grid-area:4/1;gap:4px}
+ #decision{font-size:26px}#detail{font-size:12px}#math{font-size:14px}
+ nav{display:grid;gap:4px;margin:0;grid-template-columns:1fr}
+ nav button{display:flex;justify-content:space-between;align-items:center;gap:4px}
+ nav b{font-size:14px}nav span{font-size:12px}
+ footer{grid-area:4/2;font-size:12px}
+ @media(min-height:297px) and (min-width:565px){footer{display:block}}
+ @media(max-width:543px){
+  h1{font-size:21px}
+  main>p{display:none}nav{grid-row:2/4}
+  nav button{flex-direction:column;align-items:flex-start;gap:0;padding:3px 8px}
+ }
+}
+@media(prefers-reduced-motion:reduce){nav button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><small><mark></mark>Interaction study</small><span class="mono">01 &nbsp; / &nbsp; Release</span></header>
+<h1>The postcard drawer</h1>
+<p>Drag the orange tab. Compare a quick flick with a pull that ends in a pause.</p>
+<div class="stage">
+  <div id="track">
+    <div id="tray">
+      <svg id="postcard" class="card" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A red sun over a blue mountain lake with a white sailboat">
+        <rect width="200" height="150" fill="#f5d3a4"/>
+        <circle cx="141" cy="48" r="30" fill="#df4b28"/>
+        <path d="M0 18L28 31L42 47L65 52L88 66L116 80L200 80V101H0Z" fill="#879d8b"/>
+        <path d="M200 39L176 56L148 65L133 76L106 81L92 91H200Z" fill="#315d54"/>
+        <path d="M0 79H200V150H0Z" fill="#4a9291"/>
+        <path d="M0 89H105L81 93H0M126 85H200V89H150M0 108H66L34 111H0M86 122L160 120H200V127L118 125M9 138L98 134L169 139L34 141Z" fill="#2d7779"/>
+        <path d="M118 81H165M128 84H149M138 88H163M122 92H153M140 97H158M132 102H147M116 115H151M140 128H144" stroke="#ffdf9a" stroke-width="2"/>
+        <path d="M0 47L18 58L39 60L56 81L79 88L0 87Z" fill="#21554f"/>
+        <path d="M98 111H135L129 116H104Z" fill="#153a35"/>
+        <path d="M116 78V109H100ZM119 84L131 108H119Z" fill="#fff6db"/>
+        <path d="M0 150V129L18 120L39 130L53 134L80 150M200 150V122L169 130L151 150Z" fill="#153e3b"/>
+        <path d="M26 78L19 97H23L14 111H18L9 126H43L34 111H38L29 97H33ZM53 105L45 126H49L39 139H67L57 126H61ZM189 96L178 117H184L173 135H200V126H196L191 117H197Z" fill="#153e3b"/>
+        <path d="M70 30Q77 29 80 34Q84 28 91 29M83 17Q87 16 89 19Q93 15 96 16" stroke="#193e36" stroke-width="1.6" fill="none"/>
+      </svg>
+      <button id="pull" type="button" aria-label="Postcard drawer" aria-controls="postcard" aria-expanded="true" title="Drag, tap or use the arrow keys"></button>
+    </div>
+  </div>
+  <div class="sleeve" aria-hidden="true">
+    <svg viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="27" cy="27" r="25"/><circle cx="34" cy="17" r="6"/><path d="M7 33L19 18L27 28L31 24L44 34H7M16 39H38M23 44H31"/></svg>
+  </div>
+  <div class="ruler" aria-hidden="true"><span>0</span><span id="half">100</span><span id="end">200 px</span><i id="dot"></i></div>
+</div>
+<section class="reading" aria-live="polite" aria-atomic="true">
+  <strong id="decision"></strong>
+  <div><p id="math"></p><p id="detail"></p></div>
+</section>
+<nav aria-label="Replay a release">
+  <button><b>Short flick</b><span>26 px &nbsp; +200 px/s</span></button>
+  <button><b>Just slower</b><span>26 px &nbsp; +190 px/s</span></button>
+  <button><b>Pull back</b><span>147 px &nbsp; −400 px/s</span></button>
+</nav>
+<footer>The drawer looks 120 ms ahead. If the projected position reaches halfway, it opens. Tap the tab or use the arrow keys to move it directly.</footer>
+</main>
+<script src="drawer.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const tray = $('tray'), pull = $('pull'), dot = $('dot');
+const buttons = [...document.querySelectorAll('nav button')];
+const smallMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const cases = [[100,26,200],[100,26,190],[200,147,-400]];
+let width = 200, x = 200, open = true, gesture, animation;
+function draw(position) {
+  x = Math.max(0, Math.min(width, position));
+  tray.style.transform = 'translateX(' + x + 'px)';
+  dot.style.transform = 'translateX(' + x + 'px)';
+}
+function move(to, time, done, accelerating = false) {
+  cancelAnimationFrame(animation);
+  const from = x, start = performance.now();
+  if (smallMotion.matches) { draw(to); done?.(); return; }
+  const tick = now => {
+    const t = Math.max(0,Math.min(1,(now-start)/time));
+    draw(from+(to-from)*(accelerating ? t*t : 1-(1-t)**3));
+    if (t < 1) animation = requestAnimationFrame(tick);
+    else done?.();
+  };
+  animation = requestAnimationFrame(tick);
+}
+function number(n) {return Number(n.toFixed(2)).toString().replace('-','−')}
+function show(result) {
+  $('decision').textContent = result.open ? 'Opens' : 'Closes';
+  const sign = result.velocity < 0 ? ' − ' : ' + ';
+  $('math').textContent = number(result.x) + ' px' + sign + number(Math.abs(result.velocity*.12)) + ' px = ' + number(result.projected) + ' px';
+  $('detail').textContent = number(result.velocity) + ' px/s · halfway at ' + width/2 + ' px';
+}
+function settle(next) {
+  open = next;
+  pull.setAttribute('aria-expanded', String(open));
+  $('postcard').setAttribute('aria-hidden', String(!open));
+  move(open ? width : 0, 260);
+}
+function drop(speed) {
+  const result = release(width, x, speed);
+  show(result);
+  settle(result.open);
+}
+function select(i) {
+  buttons.forEach((button,j) => button.setAttribute('aria-pressed',String(i===j)));
+}
+function preset(i) {
+  if (gesture) return;
+  select(i);
+  const [w,pos,v] = cases[i];
+  width = w;
+  document.documentElement.style.setProperty('--travel',width+'px');
+  $('half').textContent = width / 2;
+  $('end').textContent = width + ' px';
+  draw(v < 0 ? width : 0);
+  show(release(width,pos,v));
+  move(pos, 2000*Math.abs((pos-x)/v), ()=>drop(v), true);
+}
+buttons.forEach((b,i) => b.onclick=()=>preset(i));
+function direct(next) {
+  select(-1);
+  settle(next);
+  $('decision').textContent = next ? 'Open' : 'Closed';
+  $('math').textContent = 'Direct control';
+  $('detail').textContent = 'Drag the tab to test a release';
+}
+pull.addEventListener('pointerdown',e=>{
+  if (gesture || !e.isPrimary || e.button !== 0) return;
+  cancelAnimationFrame(animation);
+  pull.setPointerCapture(e.pointerId);
+  gesture = {id:e.pointerId, start:e.clientX, origin:x, moved:false, samples:[{x:e.clientX,t:e.timeStamp}]};
+  select(-1);
+});
+function track(e) {
+  if (gesture?.id !== e.pointerId) return;
+  const delta = e.clientX-gesture.start;
+  gesture.moved ||= Math.abs(delta)>3;
+  const samples = gesture.samples;
+  samples.push({x:e.clientX,t:e.timeStamp});
+  while(samples.length>1 && samples[0].t < e.timeStamp-70) samples.shift();
+  if (gesture.moved) draw(gesture.origin+delta);
+}
+pull.addEventListener('pointermove',track);
+pull.addEventListener('pointerup',e=>{
+  if (gesture?.id !== e.pointerId) return;
+  track(e);
+  const g = gesture;
+  gesture = undefined;
+  if (!g.moved) direct(!open);
+  else drop(signedSpeed(g.samples));
+});
+function cancel(e) {
+  if (!gesture || (e.pointerId !== undefined && gesture.id !== e.pointerId)) return;
+  const id = gesture.id;
+  gesture = undefined;
+  if (pull.hasPointerCapture(id)) pull.releasePointerCapture(id);
+  direct(open);
+}
+pull.addEventListener('pointercancel',cancel);
+pull.addEventListener('lostpointercapture',cancel);
+window.addEventListener('blur',cancel);
+window.addEventListener('keydown',e=>{ if(e.key==='Escape') cancel(e); });
+pull.addEventListener('click',e=>{if (!e.detail && !gesture) direct(!open);});
+pull.addEventListener('keydown',e=>{
+  if (gesture || !['ArrowLeft','ArrowRight'].includes(e.key)) return;
+  e.preventDefault();
+  direct(e.key==='ArrowRight');
+});
+draw(width);
+show(release(width,148,-400));
+</script>
+</body>
+</html>

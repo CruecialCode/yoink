@@ -1,0 +1,92 @@
+@font-face {
+  font-family: UI;
+  src: url(../assets/dm-sans.woff2);
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root[data-skill="Dream"] {
+  --paper: #080d1e;
+  --ink: #fff9e9;
+  --muted: #c2c7d0;
+  --accent: #ffdc98;
+  --line: #35394b;
+}
+:root {
+  color-scheme: dark;
+  --paper: #100d0b;
+  --ink: #fff9f1;
+  --muted: #c6bcb5;
+  --accent: #ff864f;
+  --line: #413934;
+  font: 420 100%/1.55 UI, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { width: min(1150px, 90%); margin: 0 auto; overflow-wrap: anywhere }
+header, footer, header a, form, .buttons { display: flex; gap: .7rem; align-items: center }
+header, footer { justify-content: space-between; padding: 1.4rem 0; color: var(--muted); font-size: .9rem }
+header { border-bottom: 1px solid var(--line) }
+footer { flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 4rem }
+a { color: inherit; text-underline-offset: .22em }
+header a { text-decoration: none }
+header a:first-child { font-size: 1.2rem; font-weight: 640; color: var(--ink); letter-spacing: -.04em }
+a:hover, summary:hover { color: var(--accent) }
+h1, #choice { font: 400 clamp(2.75rem,6.6vw,5.6rem)/1 Georgia, serif; letter-spacing: -.055em; text-wrap: balance; margin: clamp(2rem,5vw,4.5rem) 0 .9rem }
+p { margin: .75rem 0 }
+.intro { max-width: 59ch; color: var(--muted); font-size: clamp(1rem,1.6vw,1.2rem) }
+form { flex-wrap: wrap; gap: 1rem; margin: 2rem 0 }
+label, .fine, #ballot p, #status { color: var(--muted); font-size: .9rem }
+button, select { font: inherit; color: var(--ink); padding: .65rem .9rem; background: var(--paper); border: 1px solid var(--line); border-radius: .5rem; min-height: 44px; cursor: pointer }
+label { display: grid; gap: .35rem; min-width: 0 }
+select { font-size: 1rem; padding-right: 1.3rem; max-width: 100% }
+select:hover, button:hover { border-color: var(--accent) }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+h2, h3 { letter-spacing: -.035em; margin: 0 }
+.request { max-width: 83ch; margin: 2.5rem 0 }
+.request h2, #ballot h2 { font-size: .85rem; letter-spacing: .075em; text-transform: uppercase; color: var(--accent) }
+#brief { font: 400 clamp(1.25rem,2vw,1.5rem)/1.43 Georgia, serif; letter-spacing: -.013em; text-wrap: pretty }
+details { margin: 1rem 0; font-size: .95rem }
+summary { color: var(--muted); cursor: pointer; padding: .35rem 0; text-decoration: underline; text-underline-offset: .2em }
+dt { margin-top: 1.2em; font-weight: 650 }
+dd { color: var(--muted); margin: .25rem 0 0 }
+#answers { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1.5rem,5vw,5rem) }
+article { border-top: 1px solid var(--line); padding-top: 1.2rem; min-width: 0 }
+article h2 { font: 400 2.5rem Georgia, serif; color: var(--accent) }
+article details { margin: .5rem 0 1.3rem }
+article ol { padding-left: 1.45rem }
+.answer { white-space: pre-wrap; font-size: 1rem; line-height: 1.58 }
+.answer strong { font-weight: 660 }
+.answer code, .answer pre { font: .88em/1.55 ui-monospace, monospace; white-space: pre-wrap }
+.answer pre { padding: .75rem; border: 1px solid var(--line); border-radius: .3rem; margin: 0 }
+#ballot, #result { border-top: 1px solid var(--line); margin-top: 2.4rem; padding-top: 1.5rem }
+.buttons { margin-top: 1rem; flex-wrap: wrap }
+button { font-weight: 580; min-width: 6.25rem; border-radius: 2rem; padding-inline: 1.4rem }
+button:hover, #next { color: var(--paper); background: var(--accent) }
+#next { margin-top: 1.3rem; border: 0 }
+#result { max-width: 75ch }
+#choice { font-size: clamp(2.1rem,5vw,3.35rem); margin: 1rem 0; scroll-margin-top: 2rem }
+#key { color: var(--accent); font-size: 1.12rem }
+#critics { margin: 2.25rem 0 1.5rem }
+#critics details { padding-bottom: .6rem; border-bottom: 1px solid var(--line) }
+#critics summary { font-size: 1.1rem; color: var(--ink) }
+#critics b { color: var(--accent); font-size: .9rem }
+#correction { padding-left: 1rem; border-left: 2px solid var(--accent); margin: 1.5rem 0 }
+@media (max-width: 760px) {
+  #answers { grid-template-columns: minmax(0,1fr) }
+  form { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,auto); gap: .75rem }
+  #comparison { grid-column: 1 / -1 }
+  .buttons { gap: .5rem }
+  .buttons button { min-width: 0; padding-inline: .7rem; flex: 1 }
+  header { font-size: .82rem }
+  h1 { margin-top: 2rem }
+}
+.columns { max-width: 100%; overflow: auto; white-space: normal; margin: .6em 0 }
+table { width: 100%; border-collapse: collapse; line-height: 1.45; font-size: .93rem; font-variant-numeric: tabular-nums }
+td, th { min-width: 4.5em; padding: .65em .5em; vertical-align: top; text-align: left; border-bottom: 1px solid var(--line) }
+th { font-weight: 610; color: var(--accent) }
+td:first-child, th:first-child { padding-left: 0 }
+td:last-child, th:last-child { padding-right: 0 }
+article > details:last-child { margin: 1.1rem 0 0 }
+.raw { white-space: pre-wrap; font: .9rem/1.5 ui-monospace, monospace; color: var(--muted) }

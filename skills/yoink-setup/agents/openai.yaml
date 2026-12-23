@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Setup"
+  short_description: "Get Yoink ready for your first real reference"
+  default_prompt: "Use $yoink-setup to check access, configure only what this project needs and try one example."
+  brand_color: "#FF4E13"

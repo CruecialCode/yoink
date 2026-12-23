@@ -1,0 +1,11 @@
+{"judge": "claude-opus-5-5",
+ "answers": [
+  {"id": "q-d2d1ff5d", "class": "human-signal", "confidence": 0.55,
+   "saw": "No toast appears in either shot; the buttons that would fire one (Render a toast, Default/Description/Success/…, top-left…bottom-right) exist only to show the toast, and each row sits above a code block that changes to match, so a toast here is the demo itself, not a repeat of what the screen already says."},
+  {"id": "q-777c3ce2", "class": "human-signal", "confidence": 0.6,
+   "saw": "The hero has one primary button (solid near-black 'Render a toast') paired with a light 'GitHub' button of the same width, height and radius, plus a plain underlined 'Documentation' link, so there is one recipe with a dark and a light variant, not several near-duplicates."},
+  {"id": "q-6e0264c2", "class": "human-signal", "confidence": 0.7,
+   "saw": "The only visual is three faint white rounded rectangles with soft shadows stacked behind the 'Sonner' title; they are primitive shapes, but they copy the product's own stacked-toast look, so they tie to the product rather than filling space."},
+  {"id": "q-5f847e1c", "class": "human-signal", "confidence": 0.6,
+   "saw": "At 1440x900 the stacked-card visual, 'Sonner' headline, one-line description, both buttons and the Documentation link all end by about y=360, and the Installation block with npm install sonner starts by about y=480 with no empty band; the 1280x800 view was not captured, but a hero this short would fit there too."}
+ ]}

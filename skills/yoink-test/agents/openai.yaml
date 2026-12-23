@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Test"
+  short_description: "Check what matches and what transfers"
+  default_prompt: "Use $yoink-test to compare these two attempts and find a realistic case that breaks the copy."
+  brand_color: "#FF4E13"

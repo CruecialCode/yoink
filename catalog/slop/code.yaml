@@ -1,0 +1,180 @@
+# Slop catalog: component and framework defaults left untouched.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+# Default values in `collapses_to` were checked against the shadcn/ui and Tailwind repositories.
+entries:
+  - id: code-shadcn-untouched
+    name: shadcn/ui starter theme left as shipped
+    looks_like: "Buttons, cards, inputs and dialogs look exactly like the shadcn/ui documentation: neutral greys, a near-black primary, the stock radius and the same thin card shadow"
+    collapses_to: "The starter theme: --radius 0.625rem (0.5rem in older versions), --primary oklch(0.205 0 0) (240 5.9% 10% in the older zinc theme), --border oklch(0.922 0 0), Card as rounded-xl border shadow-sm"
+    severity: 2
+    intentional_when: "An internal tool or early product where the team chose not to spend on brand, or a deliberate monochrome identity whose type, spacing and density were still tuned"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: '(?<![\s\S])(?=[\s\S]*--radius:\s*0?\.(?:5|625)rem)(?=[\s\S]*--primary:\s*(?:oklch\((?:0?\.205|20\.5%) 0 0\)|240 5\.9% 10%))'
+        min: 1
+      - kind: judge
+        question: "Were any theme variables (radius, neutrals, primary) changed from the starter values, and is anything beyond colour tuned?"
+    sources:
+      - https://uxskill.laithjunaidy.com/blog/shadcn-ui-looks-generic.html
+      - https://www.developersdigest.tech/blog/ai-design-slop-and-how-to-spot-it
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+
+  - id: code-tailwind-stock-neutrals
+    name: Stock Tailwind greys for every neutral
+    looks_like: "Text, borders and backgrounds are all exact steps of one default grey scale (slate, gray or zinc), with no tint of the brand"
+    collapses_to: "Tailwind's default palette used as-is: slate-900 #0f172a text, slate-500 #64748b muted, slate-200 #e2e8f0 borders, slate-50 #f8fafc ground, or the gray and zinc equivalents"
+    severity: 1
+    intentional_when: "The team adopted a Tailwind scale as its documented neutral ramp on purpose and the brand shows elsewhere (type, accent, imagery); a neutral interface is a fair choice for a tool"
+    detect:
+      - kind: css
+        in: colors
+        pattern: '#(?:0f172a|1e293b|334155|475569|64748b|94a3b8|cbd5e1|e2e8f0|f1f5f9|f8fafc|111827|1f2937|374151|4b5563|6b7280|9ca3af|d1d5db|e5e7eb|f3f4f6|f9fafb|18181b|27272a|3f3f46|52525b|71717a|a1a1aa|d4d4d8|e4e4e7|f4f4f5)\b'
+        share_gte: 0.6
+      - kind: judge
+        question: "Are the greys tuned toward the brand, or the framework's stock steps?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://unslop-me.vercel.app/
+
+  - id: code-transition-all
+    name: transition-all on everything
+    looks_like: "In the inspector, buttons, cards and links all carry transition: all, so every property change eases, including size and position"
+    collapses_to: "Tailwind transition-all duration-300 (transition-property: all); shadcn/ui's Button itself ships transition-all"
+    severity: 1
+    intentional_when: "A few components animate several properties at once by design and none of them are layout properties; one utility on a small control is harmless"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: 'transition(?:-property)?:\s*all\b'
+        min: 3
+      - kind: dom
+        selector: '[class*="transition-all"]'
+        min: 12
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/emilkowalski/skills/main/skills/remove-animations/SKILL.md
+
+  - id: code-div-soup
+    name: Div soup
+    looks_like: "The page source is nested divs: no main, nav, section or article elements, and clickable things are divs"
+    collapses_to: "Generated markup that wraps everything in a div and puts click handlers on divs"
+    severity: 1
+    intentional_when: "Rare. A canvas or WebGL app whose interface is drawn, with an accessibility tree provided another way"
+    detect:
+      - kind: dom
+        selector: 'main, [role="main"]'
+        max: 0
+      - kind: dom
+        selector: 'div[onclick], span[onclick], div[role="button"]:not([tabindex])'
+        min: 3
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+
+  - id: code-no-focus-visible
+    name: Focus ring removed and never replaced
+    looks_like: "Tabbing through the page shows no visible focus on buttons and links"
+    collapses_to: "outline: none with hover styles only, and no :focus-visible rule anywhere in the stylesheet"
+    severity: 2
+    intentional_when: "Never as an absence. Older codebases that draw a visible ring on :focus rather than :focus-visible will match the pattern and are fine; the tell is no visible focus at all"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: '(?<![\s\S])(?![\s\S]*:focus-visible)[\s\S]*?outline:\s*(?:none|0)\s*(?:;|\}|!)'
+        min: 1
+      - kind: judge
+        question: "Tab through the first screen: is the focused element always obvious?"
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: code-no-reduced-motion
+    name: Animation with no reduced-motion guard
+    looks_like: "With the system set to reduce motion, the page still fades, slides and loops exactly as before"
+    collapses_to: "Generated animation code copied from snippets that carry no prefers-reduced-motion query"
+    severity: 1
+    intentional_when: "Never as a choice. A product with almost no motion (a colour change on hover) has nothing to guard"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: '(?<![\s\S])(?![\s\S]*prefers-reduced-motion)[\s\S]*?@keyframes\s'
+        min: 1
+    sources:
+      - https://motionspec.dev/blog/what-is-motion-slop
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: code-builder-leftovers
+    name: Builder badge and runtime left in
+    looks_like: "An 'Edit with Lovable' tab, a 'Made in Bolt' mark or a 'Built with v0' line is still on the page, or the source loads the builder's own scripts"
+    collapses_to: "Free-tier defaults of AI app builders: the floating badge, a runtime script from cdn.gpteng.co, /lovable-uploads/ asset paths, a lovable-tagger meta tag"
+    severity: 2
+    intentional_when: "The team is on a plan that requires the badge and chose to launch with it, or the page is a public demo of the builder itself"
+    detect:
+      - kind: text
+        pattern: '\b(?:edit with lovable|made (?:in|with) bolt|built with v0)\b'
+        flags: i
+        scope: all
+        min: 1
+      - kind: dom
+        selector: 'script[src*="cdn.gpteng.co"], meta[name="lovable-tagger"], img[src*="/lovable-uploads/"]'
+        min: 1
+    sources:
+      - https://www.vibe0.com.au/blog/how-to-tell-if-a-website-is-vibe-coded
+      - https://unslop-me.vercel.app/
+
+  - id: code-section-banner-comments
+    name: Section banner comments
+    looks_like: "View source shows section-label comments (Hero, Features, Testimonials) and decorative divider comments left in the shipped markup and styles"
+    collapses_to: "The explanatory comments a model writes for the person it is talking to, left in production output"
+    severity: 1
+    intentional_when: "A hand-maintained stylesheet with a long-standing sectioning convention that matches the repository's history"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: '/\*[\s=─━*-]*(?:[Hh]ero|[Ff]eatures?|[Tt]estimonials?|[Pp]ricing|FAQ|[Ff]ooter|[Nn]avbar|[Nn]avigation|CTA)(?: [Ss]ection| [Ss]tyles)?[\s=─━*-]*\*/'
+        min: 3
+    sources:
+      - https://www.vibe0.com.au/blog/how-to-tell-if-a-website-is-vibe-coded
+
+  - id: code-chatbot-utm-links
+    name: Links tagged by the chatbot that found them
+    looks_like: "Outbound links carry ?utm_source=chatgpt.com (or openai, copilot.com): the model's citation URLs pasted into the page unedited"
+    collapses_to: "ChatGPT appends utm_source=chatgpt.com or utm_source=openai to URLs it cites; Copilot adds utm_source=copilot.com; Grok uses referrer=grok.com"
+    severity: 3
+    intentional_when: "Only when the page is about these parameters (analytics documentation, an article on referrals from chatbots) and shows them as examples; a site does not add a chatbot's tag to its own outbound links"
+    detect:
+      - kind: dom
+        selector: 'a[href*="utm_source=chatgpt.com"], a[href*="utm_source=openai"], a[href*="utm_source=copilot.com"], a[href*="referrer=grok.com"]'
+        min: 1
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+
+  - id: code-hallucinated-easing
+    name: Animation values that do not exist
+    looks_like: "Some animations never play: the stylesheet names easings the browser does not know and silently drops the declaration"
+    collapses_to: "Plausible but invalid CSS from a model: ease-out-expo or ease-in-out-back written as bare keywords"
+    severity: 2
+    intentional_when: "The names are custom properties or preprocessor variables that resolve to real curves, such as var(--ease-out-expo)"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: '(?:transition(?:-timing-function)?|animation-timing-function):[^;{}]*[\s,](?:ease-(?:in|out|in-out)-(?:back|expo|circ|quart|quint|quad|cubic|sine))\s*[;,}!]'
+        min: 1
+    sources:
+      - https://motionspec.dev/blog/what-is-motion-slop
+
+  - id: code-component-drift
+    name: The same button in five stylings
+    looks_like: "One control (the primary button, a card, an input) appears in several slightly different sizes, radii and colours across screens"
+    collapses_to: "Each screen generated in its own session, each session inventing the component again, with no shared component to reuse"
+    severity: 2
+    intentional_when: "The variants are named in a design system (primary, secondary, destructive, compact) and each is used for its role"
+    detect:
+      - kind: judge
+        question: "Collect every primary button across the captured screens: is it one recipe, or several near-duplicates?"
+    sources:
+      - https://bizofdev.com/vibe-coding-risk
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md

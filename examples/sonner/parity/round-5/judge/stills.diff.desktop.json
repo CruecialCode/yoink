@@ -1,0 +1,306 @@
+[
+ {
+  "name": "hero-default",
+  "n0": 72,
+  "max": 58,
+  "over2": 69,
+  "over16": 47,
+  "bands": "711+8:71 827+1:1",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-default",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "846+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-description",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "825+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-success",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "846+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-info",
+  "n0": 30,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "846+7:30",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-warning",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "845+9:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-error",
+  "n0": 16,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "846+8:16",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-action",
+  "n0": 92,
+  "max": 36,
+  "over2": 69,
+  "over16": 41,
+  "bands": "609+12:75 843+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-custom",
+  "n0": 30,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "845+12:30",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-promise-loading",
+  "n0": 1,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "849+1:1",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "type-promise-success",
+  "n0": 36,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "845+9:36",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-top-left",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "47+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-top-center",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "47+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-top-right",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "47+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-bottom-left",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "825+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-bottom-center",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "825+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "pos-bottom-right",
+  "n0": 17,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "825+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "rich-success",
+  "n0": 138,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "823+7:16 845+10:106 869+7:16",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "rich-error",
+  "n0": 513,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "823+7:14 841+16:485 869+7:14",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "rich-info",
+  "n0": 456,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "823+1:2 828+1:2 844+11:446 870+6:6",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "rich-warning",
+  "n0": 398,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "823+7:14 844+11:372 869+7:12",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "close-button",
+  "n0": 24,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "796+2:3 801+3:2 808+1:1 814+1:1 825+8:17",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "headless",
+  "n0": 301,
+  "max": 58,
+  "over2": 36,
+  "over16": 22,
+  "bands": "567+8:41 806+6:9 827+2:3 834+1:1 847+12:239 870+6:8",
+  "geometryEqual": true,
+  "toasts": 1
+ },
+ {
+  "name": "stack-collapsed",
+  "n0": 85,
+  "max": 58,
+  "over2": 69,
+  "over16": 47,
+  "bands": "711+8:71 777+2:3 797+5:10 827+1:1",
+  "geometryEqual": true,
+  "toasts": 3
+ },
+ {
+  "name": "stack-expanded",
+  "n0": 90,
+  "max": 58,
+  "over2": 69,
+  "over16": 47,
+  "bands": "632+2:4 652+1:1 693+1:2 700+1:2 711+10:77 739+1:1",
+  "geometryEqual": true,
+  "toasts": 3
+ },
+ {
+  "name": "expand-prop",
+  "n0": 67,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "632+2:4 650+8:17 693+1:2 700+1:2 715+6:6 737+8:17",
+  "geometryEqual": true,
+  "toasts": 3
+ },
+ {
+  "name": "home-cta-hover",
+  "n0": 0,
+  "max": 0,
+  "over2": 0,
+  "over16": 0,
+  "bands": "",
+  "geometryEqual": null,
+  "toasts": null
+ },
+ {
+  "name": "home-github-hover",
+  "n0": 30,
+  "max": 1,
+  "over2": 0,
+  "over16": 0,
+  "bands": "50+10:30",
+  "geometryEqual": null,
+  "toasts": null
+ },
+ {
+  "name": "home-first-focus",
+  "n0": 0,
+  "max": 0,
+  "over2": 0,
+  "over16": 0,
+  "bands": "",
+  "geometryEqual": null,
+  "toasts": null,
+  "focused": [
+   "GitHub",
+   "GitHub"
+  ]
+ },
+ {
+  "name": "home-install-copied",
+  "n0": 0,
+  "max": 0,
+  "over2": 0,
+  "over16": 0,
+  "bands": "",
+  "geometryEqual": null,
+  "toasts": null
+ }
+]

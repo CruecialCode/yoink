@@ -1,0 +1,167 @@
+[
+  {
+    "text": "Enrollment for AI for UI is open",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "!",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Sonner",
+    "tag": "h1",
+    "role": "heading"
+  },
+  {
+    "text": "An opinionated toast component for React.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "Render a toast",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "GitHub",
+    "tag": "a",
+    "role": "link"
+  },
+  {
+    "text": "Documentation",
+    "tag": "a",
+    "role": "link"
+  },
+  {
+    "text": "Installation",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "npm install sonner",
+    "tag": "code",
+    "role": null
+  },
+  {
+    "text": "Usage",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Render the toaster in the root of your app.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "import",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "toast",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "from",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'sonner'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "// ...",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "function",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "App",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "return",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "div",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ">",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  }
+]

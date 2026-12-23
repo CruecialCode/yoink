@@ -1,0 +1,6 @@
+# A Yoink target package: how the reference does it. Format: references/ghost.md.
+# Replace "example" with the run's slug. Validate with:
+#   npx -y @design-intelligence/ghost@0.37.0 validate --package <run>/.ghost
+schema: ghost.package/v1
+id: example-reference
+cover: brand

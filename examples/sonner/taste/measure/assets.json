@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "kind": "font",
+      "url": "https://sonner.emilkowal.ski/_next/static/media/8be09eaeca21f2bf-s.p.woff2",
+      "bytes": 24154,
+      "used_by": "Mono normal normal"
+    },
+    {
+      "kind": "font",
+      "url": "https://sonner.emilkowal.ski/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "bytes": 48684,
+      "used_by": "font"
+    },
+    {
+      "kind": "image",
+      "url": "https://sonner.emilkowal.ski/favicon.ico",
+      "bytes": 36004,
+      "used_by": null
+    },
+    {
+      "kind": "image",
+      "url": "https://sonner.emilkowal.ski/_next/image",
+      "bytes": 368,
+      "used_by": "img \"Emil's profile picture\""
+    }
+  ]
+}

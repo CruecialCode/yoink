@@ -1,0 +1,456 @@
+# Slop catalog: words, cadence, claims.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+# Word tells are frequency signals: one use proves nothing, clusters do.
+entries:
+  - id: copy-ai-vocabulary
+    name: The model's essay vocabulary
+    looks_like: "The copy leans on delve, tapestry, testament, pivotal, intricate, multifaceted, myriad and their kin, several to a paragraph"
+    collapses_to: "The words language models over-produce relative to edited prose (Wikipedia's 'AI vocabulary' list); they stand in for a specific fact"
+    severity: 2
+    intentional_when: "The word is literal for the subject (a tapestry maker, a will and testament, a game's realm) or sits in a quotation, and the surrounding copy is dense with names, dates and figures"
+    detect:
+      - kind: test
+        name: word-list
+        words: [delve, delves, tapestry, testament, realm, multifaceted, myriad, plethora, meticulous, meticulously, intricate, intricacies, interplay, pivotal, paramount, underscores, fostering, garner, bolstered, showcasing, enduring, vibrant]
+        per_1000_words: 5
+      - kind: judge
+        question: "Do these words carry a fact here, or could each be replaced by a number, a name or a date?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://dashremover.com/blog/ai-words-and-punctuation-to-avoid/
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-launch-buzzwords
+    name: Launch-page buzzwords
+    looks_like: "Headlines and feature blurbs run on seamless, effortless, supercharge, unlock, elevate, empower, streamline and next-generation"
+    collapses_to: "The average SaaS sentence: verbs and adjectives that fit any product because they describe none"
+    severity: 3
+    intentional_when: "The word is the product's name or a literal description (a seamless garment, an elevator company), or one such word appears once beside a concrete claim with a number"
+    detect:
+      - kind: test
+        name: word-list
+        words: [seamless, seamlessly, effortless, effortlessly, supercharge, supercharged, unlock, unleash, elevate, empower, empowers, streamline, revolutionize, revolutionary, cutting-edge, next-generation, next-level, world-class, best-in-class, game-changing, all-in-one]
+        per_1000_words: 6
+      - kind: judge
+        question: "Could this sentence sit unchanged on a page for a different product?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+
+  - id: copy-em-dash-cadence
+    name: Em dashes as the all-purpose connector
+    looks_like: "Em dashes appear several times a paragraph, usually with a space each side, where a comma, colon or full stop would do"
+    collapses_to: "A model habit from 2022 to late 2026: the spaced em dash used to punch up clauses in sales-like prose"
+    severity: 1
+    intentional_when: "The publication's house style uses em dashes, the writer's earlier work (before 2022) shows the same habit, or the page quotes or discusses punctuation"
+    detect:
+      - kind: test
+        name: em-dash-rate
+        per_1000_words: 15
+      - kind: judge
+        question: "Do the dashes mark real asides, or do they sit where a comma or full stop belongs?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://dashremover.com/blog/ai-words-and-punctuation-to-avoid/
+      - https://impeccable.style/slop/
+
+  - id: copy-rule-of-three
+    name: Everything in threes
+    looks_like: "Adjectives, benefits and examples keep arriving as 'A, B, and C', sentence after sentence"
+    collapses_to: "The model's rule-of-three reflex: three adjectives, three short phrases, three bullets, used to make thin analysis look complete"
+    severity: 1
+    intentional_when: "There are in fact three things (three plans, three steps the product has), or a triad is used once as a deliberate rhetorical line"
+    detect:
+      - kind: test
+        name: triplet-rate
+        per_1000_words: 8
+      - kind: judge
+        question: "Are there really three items each time, or is three the rhythm the writer falls into?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://dashremover.com/blog/signs-of-ai-writing/
+
+  - id: copy-not-x-but-y
+    name: "The 'not X, but Y' frame"
+    looks_like: "Claims are set up by denying something nobody said: 'It's not just a dashboard, it's your command center', 'Not a feature. A platform.'"
+    collapses_to: "Negative parallelism: the contrast a model manufactures by correcting a view the reader never held"
+    severity: 2
+    intentional_when: "The page corrects a real, named misconception buyers hold about the category, once, and backs the correction with evidence"
+    detect:
+      - kind: test
+        name: not-x-but-y
+        min: 2
+      - kind: judge
+        question: "Did anyone actually believe the thing being denied?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://impeccable.style/slop/
+
+  - id: copy-negation-run
+    name: "'No X. No Y. Just Z.'"
+    looks_like: "A run of short denials ending on the payoff: 'No forms, no back-and-forth, just answers'"
+    collapses_to: "The 'no ..., no ..., just ...' construction listed among Wikipedia's negative parallelisms"
+    severity: 2
+    intentional_when: "Each item is a refusal the buyer can check (no card required, no contract) and the line appears once"
+    detect:
+      - kind: text
+        pattern: '\bno [\w-]+(?: [\w-]+){0,2}[,.;] no [\w-]+(?: [\w-]+){0,2}[,.;] (?:and )?(?:no|just|only) '
+        flags: i
+        scope: all
+        min: 2
+      - kind: judge
+        question: "Is each 'no' a commitment the company keeps and a buyer could verify?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-two-fragment-headings
+    name: "Two-fragment headings: 'X. Y.'"
+    looks_like: "Headings are two or three clipped fragments with full stops: 'Twelve rooms. Three ways to stay.', 'One campus. One app.', 'Your pace. Your progress.'"
+    collapses_to: "The punchy-heading reflex: a claim split into two short sentences for cadence"
+    severity: 2
+    intentional_when: "It is an established brand voice used for years across campaigns, or it appears once on the page as the main line"
+    detect:
+      - kind: text
+        pattern: '^\s*[A-Z][^.!?\n]{2,36}\.\s+[A-Z][^.!?\n]{2,36}\.(?:\s+[A-Z][^.!?\n]{2,36}\.)?\s*$'
+        flags: m
+        scope: headings
+        min: 2
+      - kind: judge
+        question: "Would one plain sentence say what these fragment pairs say?"
+    sources:
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+  - id: copy-stock-heading-frames
+    name: Stock headline frames
+    looks_like: "Headings are built on frames that fit any company: 'Everything you need to...', 'Built for modern teams', 'The future of X', 'X, simplified'"
+    collapses_to: "The averaged landing-page headline: an aspirational frame with the product noun dropped in"
+    severity: 2
+    intentional_when: "The frame is completed with something only this product can claim (a named audience of a known size, a concrete capability), or it is a long-running tagline the brand owns"
+    detect:
+      - kind: text
+        pattern: '\beverything you need to\b|\bbuilt for (?:the )?modern\b|\bbuilt for (?:teams|developers|builders|founders)\b|\bthe future of\b|\bmade (?:simple|easy)\b|, simplified\.?\s*$|\bthe all-in-one\b|\bto the next level\b|\bsay goodbye to\b|\bready to (?:transform|supercharge|get started)\b|^\s*welcome to (?:our|the)\b'
+        flags: im
+        scope: headings
+        min: 2
+      - kind: judge
+        question: "Read only the headings: could they belong to any product in this category?"
+    sources:
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+      - https://sailop.com/blog/banned-phrases-40-words-mark-copy-ai-generated
+      - https://www.925studios.co/blog/ai-slop-web-design-guide
+
+  - id: copy-filler-signposts
+    name: Throat-clearing openers and signposts
+    looks_like: "Paragraphs open with 'In today's fast-paced world', 'It's worth noting that', 'Let's dive in' or 'Whether you're a X or a Y'"
+    collapses_to: "Stock sentence openers from the model's essay register, written before the point arrives"
+    severity: 2
+    intentional_when: "Almost never in product copy; acceptable inside a quotation, or in a deliberately chatty personal blog whose older posts read the same way"
+    detect:
+      - kind: text
+        pattern: '\bin today''s (?:fast-paced|digital|ever-evolving|competitive|modern) (?:world|age|landscape|era|market)\b|\bit''s worth noting that\b|\bit is (?:important|worth) (?:to note|noting) that\b|\blet''s dive in\b|\bwithout further ado\b|\bat the end of the day\b|\blook no further\b|\bwhether you''re an? [\w -]{2,40} or an? '
+        flags: i
+        scope: all
+        min: 2
+      - kind: judge
+        question: "Does each opening clause add information, or could the sentence start after it?"
+    sources:
+      - https://dashremover.com/blog/ai-words-and-punctuation-to-avoid/
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: copy-puffery-frames
+    name: "'Serves as', 'stands as a testament', 'plays a key role'"
+    looks_like: "Plain facts are inflated: things 'serve as' or 'stand as' instead of being, and everything 'plays a pivotal role' or is 'a testament to' something"
+    collapses_to: "The model's significance register: copula avoidance plus claims of importance that could apply to any subject"
+    severity: 2
+    intentional_when: "The role is literal and specified (a server that serves as the primary, a will that is a testament), or the sentence then names who says so and why"
+    detect:
+      - kind: text
+        pattern: '\b(?:serves|stands|functions) as an? \b|\ba testament to\b|\bplays? an? (?:crucial|pivotal|vital|key|significant) role\b|\b(?:ever-)?evolving landscape\b|\bmarks? a (?:pivotal|significant) (?:moment|shift)\b|\bindelible mark\b|\bsetting the stage for\b|\bboasts an? \b'
+        flags: i
+        scope: all
+        per_1000_words: 4
+      - kind: judge
+        question: "Would 'is' or 'has' say the same thing, and is the claimed importance backed by a fact?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://dashremover.com/blog/ai-writing-tells.md
+
+  - id: copy-ing-rider
+    name: The '-ing' rider on the end of a sentence
+    looks_like: "Sentences end with a comma and a participle that adds a vague benefit: ', ensuring a smooth start', ', highlighting its commitment to quality'"
+    collapses_to: "The trailing present-participle phrase models attach to make a fact sound analysed"
+    severity: 2
+    intentional_when: "The participle states a concrete, checkable consequence (', cutting build time from nine minutes to two') rather than a general virtue"
+    detect:
+      - kind: text
+        pattern: ', (?:ensuring|highlighting|underscoring|emphasizing|reflecting|symbolizing|showcasing|fostering|cultivating|enhancing|contributing to|encompassing) [^.!?\n]{3,90}[.!?]'
+        flags: i
+        scope: all
+        per_1000_words: 4
+      - kind: judge
+        question: "Does the trailing '-ing' phrase state something that could be checked?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-generic-cta
+    name: "'Get started' beside 'Learn more'"
+    looks_like: "Buttons say 'Get started', 'Learn more', 'Start free' or 'Book a demo' and never name what happens next"
+    collapses_to: "The default button pair of generated heroes: a filled 'Get started' and a ghost 'Learn more'"
+    severity: 1
+    intentional_when: "The label is literally true (a wizard does start), the team tested it against specific labels, or platform or legal wording constrains it"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:get started(?: (?:for )?free| now| today)?|learn more|start (?:for )?free|try (?:it )?(?:for )?free|sign up free|book a demo)\s*$'
+        flags: im
+        scope: buttons
+        min: 3
+      - kind: judge
+        question: "Does each button say exactly what happens when it is pressed?"
+    sources:
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://sailop.com/blog/banned-phrases-40-words-mark-copy-ai-generated
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: copy-template-punctuation
+    name: "Template punctuation: 'A · B · C' and 'Learn more →'"
+    looks_like: "Meta lines are strings joined with middle dots, and links and buttons all end in an arrow"
+    collapses_to: "Template chrome named in Anthropic's design skill: meta strings joined with middle dots and a '→' appended to link and button text"
+    severity: 2
+    intentional_when: "One dot separates a byline or caption, or the arrow is a consistent convention for one kind of link only (external, or forward navigation) and is drawn as an icon in the system"
+    detect:
+      - kind: text
+        pattern: '\S ?[·•] ?\S[^·•\n]{0,40} ?[·•] ?\S'
+        scope: all
+        min: 3
+      - kind: text
+        pattern: '\S\s?(?:→|->|›|»)\s*$'
+        flags: m
+        scope: buttons
+        min: 3
+      - kind: judge
+        question: "Do the dots and arrows carry meaning, or are they the separator and suffix of every line?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://khalidbuilds.com/guides/deslop-ai-website
+
+  - id: copy-chatbot-residue
+    name: Chatbot conversation left in the copy
+    looks_like: "Assistant talk sits in the page text: 'Certainly!', 'I hope this helps', 'Would you like me to...', 'Here is the revised version'"
+    collapses_to: "A chat reply pasted into the page without removing the model's messages to the user"
+    severity: 3
+    intentional_when: "The page shows a sample conversation with an assistant on purpose (a chat product's demo, a tutorial transcript) and frames it as one"
+    detect:
+      - kind: text
+        pattern: '\bi hope this helps\b|\bcertainly!|\byou''re absolutely right\b|\bis there anything else i can\b|\bwould you like me to\b|\bas an ai (?:language model|assistant)\b|\bas of my last (?:knowledge|training) update\b|\bhere(?: is|''s) (?:the|a|your) (?:revised|updated|rewritten|polished) '
+        flags: i
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Is this assistant-style line part of a demo conversation, or stray output in real copy?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-markdown-residue
+    name: Raw Markdown on the rendered page
+    looks_like: "Literal asterisks around a phrase, or lines starting with ## , show up in visible text"
+    collapses_to: "Model output written as Markdown and pasted into a field that does not render it"
+    severity: 3
+    intentional_when: "The page teaches or documents Markdown, or shows raw source in a code sample"
+    detect:
+      - kind: text
+        pattern: '\*\*[^*\n]{2,80}\*\*|^#{2,4} \S'
+        flags: m
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Is the Markdown syntax shown on purpose as an example, or did formatting fail to render?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-placeholder-content
+    name: Unfilled placeholders
+    looks_like: "Template text is still on the page: lorem ipsum, '[Company Name]', '{{name}}', John Doe"
+    collapses_to: "Scaffold copy a generator leaves where real content was never supplied"
+    severity: 3
+    intentional_when: "The page is itself a template, a component gallery or documentation of placeholders, and says so"
+    detect:
+      - kind: text
+        pattern: '\blorem ipsum\b|\[(?:your|company|insert|client|product)[^\]\n]{0,40}\]|\{\{\s*[\w.]+\s*\}\}|\b(?:john|jane) doe\b|\breplace this text\b'
+        flags: i
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Is this placeholder shown as an example of a template, or is it unfinished content?"
+    sources:
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://dev.to/polydraft/your-vibe-coded-footer-still-links-privacy-to-i-wrote-a-checker-4do0
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: copy-default-cast
+    name: The default cast of invented people and companies
+    looks_like: "Testimonials and sample data name the same stock characters: 'Sarah Johnson, CEO at Acme', Priya, Marcus, Northwind, Nimbus"
+    collapses_to: "The names a model reaches for when it must invent a customer: three polished quotes from people who do not exist"
+    severity: 3
+    intentional_when: "The people and companies are real, named with permission and linkable, or the names sit in clearly labelled demo data inside the product"
+    detect:
+      - kind: text
+        pattern: '\b(?:Sarah Johnson|Sarah J\.|Priya (?:Raman|Shah|Nair)|(?:Daniel|Amara) Okafor)|\b(?:CEO|CTO|COO|Founder|Head of \w+)(?: at|,) (?:Acme|Northwind|Halcyon|Brightloop|Fieldnote|Kestrel|Nimbus|Lumen|Apex|Zenith|Vertex)\b'
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Can each quoted person and each named customer be found outside this page?"
+    sources:
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: copy-context-leak
+    name: The build talking about itself
+    looks_like: "User-facing text describes the stack, the prompt or the page: 'Built with Next.js', '100% client-side processing', 'Real services, no mocks', 'This section shows'"
+    collapses_to: "Context leakage: the model cannot separate the instructions it was given from what the user needs to read"
+    severity: 3
+    intentional_when: "The architecture is the selling point for this audience (a privacy tool whose files never leave the browser, a developer product naming its stack), or it is a colophon the author wrote on a personal site"
+    detect:
+      - kind: text
+        pattern: '\bbuilt with (?:next\.?js|react|tailwind(?: ?css)?|vite|hugo|astro|shadcn)\b|\b100% client-side\b|\bprocessed (?:locally|entirely) in (?:your|the) browser\b|\bno mocks\b|\bsingle-file html\b|\bthis (?:section|page) (?:shows|showcases|demonstrates)\b|\bbelow,? you(?:''ll| will) find\b'
+        flags: i
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Does the person using this care about the build detail the copy mentions?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-self-explaining-ui
+    name: Captions that explain self-explanatory controls
+    looks_like: "Every panel title and button has a helper sentence that restates it: a 'Settings' heading over 'Manage your settings and preferences'"
+    collapses_to: "The model filling space with description when it does not know what the screen is for; in shadcn/ui builds, a CardDescription under every CardTitle"
+    severity: 2
+    intentional_when: "The helper line adds a consequence, a limit or an example the label cannot carry ('Changes apply at the next billing date')"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:manage|view|track|monitor|configure|customize|update)(?: and (?:manage|track|edit|update))? (?:your|all your|all of your) [\w ,&-]{3,60}\.?\s*$'
+        flags: im
+        scope: body
+        min: 4
+      - kind: judge
+        question: "Do the small descriptions under titles and controls say anything the label does not?"
+    sources:
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+  - id: copy-bold-lead-in-lists
+    name: Bullets that open with a bold label
+    looks_like: "List items all start with a bold phrase, then a colon or dash and an explanation"
+    collapses_to: "The model's inline-header list: a bullet, a bold header, a colon, a sentence, repeated down the list"
+    severity: 1
+    intentional_when: "The bold term is a real key the reader looks up (an API parameter, a glossary term, a changelog component)"
+    detect:
+      - kind: dom
+        selector: 'li > strong:first-child, li > b:first-child, li > p:first-child > strong:first-child'
+        min: 8
+      - kind: judge
+        question: "Are the bold lead-ins terms a reader would scan for, or headings stuck onto ordinary sentences?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style
+      - https://dashremover.com/blog/signs-of-ai-writing/
+
+  - id: copy-unattributed-proof
+    name: Round, unsourced proof
+    looks_like: "Claims of scale with no name, date or source: 'Trusted by 10,000+ teams', 'Join thousands of developers', '3x faster', '98% satisfied'"
+    collapses_to: "Invented social proof and proof figures a model adds because finished pages have them"
+    severity: 3
+    intentional_when: "The figure is the company's own, current and checkable (a status page, an audited count, a public repository), and named customers stand behind 'trusted by'"
+    detect:
+      - kind: text
+        pattern: '\b(?:trusted|loved|used|chosen) by (?:thousands|hundreds|millions|leading|top|teams worldwide|over \d|\d[\d,.]*[kKmM]?\+)|\bjoin (?:thousands|hundreds|millions|over \d|\d[\d,.]*[kKmM]?\+)|\b\d+x (?:faster|more|better)\b'
+        flags: i
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Is each number or 'trusted by' claim attributed to something a visitor could check?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://sailop.com/blog/banned-phrases-40-words-mark-copy-ai-generated
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: copy-virtue-words
+    name: Calm virtue words about ourselves
+    looks_like: "The page calls itself honest, calm, quiet, thoughtful or intentional: 'quietly trusted by', 'a calmer way to work', 'thoughtfully designed'"
+    collapses_to: "The over-corrected voice of newer models: hype words swapped for modest ones, in the same warm register for every client"
+    severity: 1
+    intentional_when: "Calm or quiet is the product's actual, demonstrated claim (no notifications, a slow product by design), or the founders have written in this voice for years"
+    detect:
+      - kind: test
+        name: word-list
+        words: [quietly, thoughtful, thoughtfully, intentional, intentionally, honest, honestly, calm, calmer, steady, dependable, genuinely]
+        per_1000_words: 8
+      - kind: judge
+        question: "Does the page show the virtue with a fact or an admission, or only name it?"
+    sources:
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: copy-generic-feature-titles
+    name: Two-word feature names over one vague line
+    looks_like: "Feature cards are titled with a phrase any product could claim, above a single line of benefit: 'Seamless Integration', 'Lightning Fast', 'Built for Scale'"
+    collapses_to: "The minimal generated feature card: a stock glyph, a short generic title and exactly one line of vague copy"
+    severity: 2
+    intentional_when: "The title is a real, documented capability in the product's own vocabulary (a named feature with a docs page) and the line under it says what it does"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:lightning[- ]fast(?: performance)?|blazing(?:ly)? fast|seamless integrations?|built for scale|enterprise[- ]grade security|secure by default|real[- ]time (?:analytics|collaboration|sync|insights)|powerful (?:analytics|insights|features)|easy to use|fully customizable|smart (?:automation|workflows|insights))\s*$'
+        flags: im
+        scope: headings
+        min: 2
+      - kind: judge
+        question: "Does each feature title name something this product has that a competitor's page could not claim word for word?"
+    sources:
+      - https://codemyspec.com/blog/vibe-coded-websites-look-the-same
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+
+  - id: copy-title-case-headings
+    name: Title Case On Every Heading
+    looks_like: "Section headings capitalise every main word, including long sentence-like ones"
+    collapses_to: "The model's default heading style: all main words capitalised"
+    severity: 1
+    intentional_when: "Title case is the house style (many US publications and brands use it) and is applied consistently to navigation, buttons and headings alike"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:[A-Z][a-z0-9-]+\s+(?:(?:a|an|and|the|of|for|to|in|on|with|or|&)\s+)?){3,}[A-Z][a-z0-9-]+[.!?]?\s*$'
+        flags: m
+        scope: headings
+        min: 6
+      - kind: judge
+        question: "Is title case applied everywhere as a house style, or only where generated headings landed?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style
+      - https://dashremover.com/blog/signs-of-ai-writing/
+
+  - id: copy-scattered-bold
+    name: Bold scattered through running text
+    looks_like: "Paragraphs are peppered with bold phrases, often every mention of a key term, like a 'key takeaways' slide"
+    collapses_to: "The model's emphasis habit, inherited from readmes, how-tos and slide decks: bold on each chosen phrase"
+    severity: 1
+    intentional_when: "Documentation or legal text where bold marks defined terms or warnings by a stated convention, used sparingly"
+    detect:
+      - kind: dom
+        selector: 'p strong, p b'
+        min: 12
+      - kind: judge
+        question: "Is bold kept for the few things a reader must not miss, or spread across ordinary phrases?"
+    sources:
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style
+      - https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing

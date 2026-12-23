@@ -1,0 +1,56 @@
+{
+  "slots": [
+    {
+      "id": "font-mono",
+      "kind": "font",
+      "role": "Monospace face for installation command, inline code, and syntax-highlighted snippets",
+      "source_url": "https://sonner.emilkowal.ski/_next/static/media/8be09eaeca21f2bf-s.p.woff2",
+      "reference": "reference/mono.woff2",
+      "license": "unknown",
+      "match": {
+        "name": "JetBrains Mono",
+        "license": "open:OFL-1.1",
+        "note": "match: closest open monospace face for public distribution"
+      },
+      "upgrade": "Verify or license the original Mono font and place it in ours/",
+      "ours": null,
+      "made_by": null
+    },
+    {
+      "id": "font-sans",
+      "kind": "font",
+      "role": "Variable Inter interface typeface (100-900)",
+      "source_url": "https://sonner.emilkowal.ski/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "reference": "reference/inter-latin.woff2",
+      "license": "open:OFL-1.1",
+      "match": null,
+      "upgrade": null,
+      "ours": null,
+      "made_by": null
+    },
+    {
+      "id": "image-favicon",
+      "kind": "image",
+      "role": "Site favicon",
+      "source_url": "https://sonner.emilkowal.ski/favicon.ico",
+      "reference": "reference/favicon.ico",
+      "license": "unknown",
+      "match": null,
+      "upgrade": null,
+      "ours": null,
+      "made_by": null
+    },
+    {
+      "id": "image-avatar",
+      "kind": "image",
+      "role": "Footer circular author avatar (24x24)",
+      "source_url": "https://sonner.emilkowal.ski/emil.jpeg",
+      "reference": "reference/author-avatar.jpeg",
+      "license": "unknown",
+      "match": null,
+      "upgrade": null,
+      "ours": null,
+      "made_by": null
+    }
+  ]
+}

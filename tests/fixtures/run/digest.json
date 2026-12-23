@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "url": "http://127.0.0.1:47311/",
+    "title": "Toast fixture",
+    "at": "2026-12-10T07:40:49Z",
+    "scheme": "light",
+    "viewport": {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    },
+    "perf": {
+      "ttfb_ms": 9,
+      "fcp_ms": 80,
+      "lcp_ms": 80,
+      "load_ms": 34,
+      "requests": 4,
+      "transfer_bytes": 5234,
+      "script_bytes": 0
+    }
+  },
+  "fonts": {
+    "families": [
+      {
+        "family": "system-ui",
+        "generic": "sans-serif",
+        "share": 1,
+        "count": 6
+      }
+    ],
+    "faces": []
+  },
+  "type": [
+    {
+      "family": "system-ui",
+      "size_px": 13,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#6f6f6f",
+      "count": 1,
+      "sample": "No toasts yet.",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 13,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#171717",
+      "count": 1,
+      "sample": "About this page",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Render a toast",
+      "tags": [
+        "button"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#171717",
+      "count": 1,
+      "sample": "Clear",
+      "tags": [
+        "button"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#171717",
+      "count": 1,
+      "sample": "A small page with one action. Press the ",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 32,
+      "line_px": 40,
+      "weight": 600,
+      "tracking_em": -0.02,
+      "transform": "none",
+      "color": "#171717",
+      "count": 1,
+      "sample": "Toasts, on time",
+      "tags": [
+        "h1"
+      ]
+    }
+  ],
+  "color": {
+    "text": [
+      {
+        "value": "#171717",
+        "count": 4
+      },
+      {
+        "value": "#6f6f6f",
+        "count": 1
+      },
+      {
+        "value": "#ffffff",
+        "count": 1
+      }
+    ],
+    "fill": [
+      {
+        "value": "#171717",
+        "count": 1
+      },
+      {
+        "value": "#fcfcfc",
+        "count": 1
+      },
+      {
+        "value": "#ffffff",
+        "count": 1
+      }
+    ],
+    "border": [
+      {
+        "value": "#171717",
+        "count": 1
+      },
+      {
+        "value": "#ededed",
+        "count": 1
+      }
+    ],
+    "ground_shares": [
+      {
+        "value": "#fcfcfc",
+        "share": 0.991
+      },
+      {
+        "value": "#171717",
+        "share": 0.006
+      },
+      {
+        "value": "#eaeaea",
+        "share": 0
+      },
+      {
+        "value": "#b8b8b8",
+        "share": 0
+      },
+      {
+        "value": "#d7d7d7",
+        "share": 0
+      },
+      {
+        "value": "#878787",
+        "share": 0
+      },
+      {
+        "value": "#686868",
+        "share": 0
+      },
+      {
+        "value": "#c8c8c8",
+        "share": 0
+      }
+    ]
+  },
+  "border": [
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#171717",
+      "count": 1
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#ededed",
+      "count": 1
+    }
+  ],
+  "radius": [
+    {
+      "px": 6,
+      "count": 2
+    }
+  ],
+  "shadow": [],
+  "gradient": [],
+  "space": {
+    "unit": 8,
+    "values": [
+      {
+        "px": 16,
+        "kind": "padding",
+        "count": 4
+      },
+      {
+        "px": 24,
+        "kind": "margin",
+        "count": 4
+      },
+      {
+        "px": 8,
+        "kind": "padding",
+        "count": 4
+      },
+      {
+        "px": 24,
+        "kind": "padding",
+        "count": 2
+      },
+      {
+        "px": 384,
+        "kind": "margin",
+        "count": 2
+      },
+      {
+        "px": 64,
+        "kind": "padding",
+        "count": 2
+      },
+      {
+        "px": 16,
+        "kind": "margin",
+        "count": 1
+      },
+      {
+        "px": 8,
+        "kind": "gap",
+        "count": 1
+      }
+    ]
+  },
+  "width": [
+    {
+      "px": 672,
+      "what": "max-width",
+      "count": 1
+    }
+  ],
+  "transition": [
+    {
+      "property": "background-color",
+      "duration_ms": 150,
+      "delay_ms": 0,
+      "easing": "ease",
+      "sample": "button",
+      "count": 1
+    },
+    {
+      "property": "border-color",
+      "duration_ms": 150,
+      "delay_ms": 0,
+      "easing": "ease",
+      "sample": "button",
+      "count": 1
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "rise",
+      "duration_ms": 200,
+      "easing": "ease-out",
+      "iteration": "1",
+      "count": 1,
+      "rule": "@keyframes rise { \n  0% { opacity: 0; transform: translateY(8px); }\n  100% { opacity: 1; transform: none; }\n}"
+    }
+  ],
+  "vars": [
+    {
+      "name": "--ground",
+      "value": "#fcfcfc"
+    },
+    {
+      "name": "--ink",
+      "value": "#171717"
+    },
+    {
+      "name": "--line",
+      "value": "#ededed"
+    },
+    {
+      "name": "--muted",
+      "value": "#6f6f6f"
+    },
+    {
+      "name": "--radius",
+      "value": "6px"
+    }
+  ],
+  "classes": [
+    {
+      "name": "muted",
+      "count": 2
+    },
+    {
+      "name": "empty",
+      "count": 1
+    },
+    {
+      "name": "icon",
+      "count": 1
+    },
+    {
+      "name": "lucide-bell",
+      "count": 1
+    },
+    {
+      "name": "lucide",
+      "count": 1
+    },
+    {
+      "name": "primary",
+      "count": 1
+    },
+    {
+      "name": "row",
+      "count": 1
+    },
+    {
+      "name": "secondary",
+      "count": 1
+    }
+  ],
+  "breakpoints": [
+    640
+  ],
+  "icons": {
+    "svg_count": 1,
+    "sizes": [
+      {
+        "px": 16,
+        "count": 1
+      }
+    ],
+    "stroke_widths": [
+      {
+        "value": 2,
+        "count": 1
+      }
+    ],
+    "libraries": [
+      {
+        "name": "lucide",
+        "count": 1
+      }
+    ],
+    "icon_fonts": []
+  },
+  "counts": {
+    "elements": 11,
+    "text_nodes": 6,
+    "words": 27,
+    "bordered": 2,
+    "pills": 0,
+    "text_styles": 6,
+    "text_sizes": 4,
+    "min_text_px": 13,
+    "colors": 5,
+    "shadows": 0,
+    "animations": 3
+  },
+  "warnings": []
+}

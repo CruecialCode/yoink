@@ -1,0 +1,46 @@
+{
+ "selection": {
+  "source": {
+   "toast": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(23, 23, 23)"
+   },
+   "banner": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)"
+   },
+   "para": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(23, 23, 23)"
+   },
+   "code": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(24, 24, 27)"
+   },
+   "shotPara": "parity/round-5/judge/selection-para.source.desktop.png",
+   "shotToast": "parity/round-5/judge/selection-toast.source.desktop.png",
+   "shotBanner": "parity/round-5/judge/selection-banner.source.desktop.png"
+  },
+  "clone": {
+   "toast": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(23, 23, 23)"
+   },
+   "banner": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)"
+   },
+   "para": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(23, 23, 23)"
+   },
+   "code": {
+    "bg": "rgb(219, 219, 219)",
+    "color": "rgb(23, 23, 23)"
+   },
+   "shotPara": "parity/round-5/judge/selection-para.clone.desktop.png",
+   "shotToast": "parity/round-5/judge/selection-toast.clone.desktop.png",
+   "shotBanner": "parity/round-5/judge/selection-banner.clone.desktop.png"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "controls": [
+    {
+      "n": 1,
+      "selector": "#root > div > div:nth-of-type(1) > a",
+      "name": "Enrollment for AI for UI is open, 2 days left to enroll!!",
+      "role": "link",
+      "tag": "a",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        }
+      ],
+      "files": {
+        "rest": "01-enrollment-for-ai-for-ui.rest.png",
+        "hover": "01-enrollment-for-ai-for-ui.hover.png",
+        "focus": "01-enrollment-for-ai-for-ui.focus.png"
+      }
+    },
+    {
+      "n": 2,
+      "selector": "#root > div > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > button",
+      "name": "Render a toast",
+      "role": "button",
+      "tag": "button",
+      "transition": "box-shadow 0.2s, background 0.2s",
+      "changed": [
+        {
+          "property": "background-color",
+          "rest": "rgb(23, 23, 23)",
+          "hover": "rgb(40, 40, 40)"
+        }
+      ],
+      "focus_changed": [
+        {
+          "property": "box-shadow",
+          "rest": "rgb(23, 23, 23) 0px 0px 0px 1px",
+          "focus": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px"
+        }
+      ],
+      "files": {
+        "rest": "02-render-a-toast.rest.png",
+        "hover": "02-render-a-toast.hover.png",
+        "focus": "02-render-a-toast.focus.png"
+      }
+    },
+    {
+      "n": 3,
+      "selector": "#root > div > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > a",
+      "name": "GitHub",
+      "role": "link",
+      "tag": "a",
+      "transition": "box-shadow 0.2s, background 0.2s",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "box-shadow",
+          "rest": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px",
+          "focus": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px"
+        }
+      ],
+      "files": {
+        "rest": "03-github.rest.png",
+        "hover": "03-github.hover.png",
+        "focus": "03-github.focus.png"
+      }
+    },
+    {
+      "n": 4,
+      "selector": "#root > div > div:nth-of-type(2) > main > div:nth-of-type(1) > a",
+      "name": "Documentation",
+      "role": "link",
+      "tag": "a",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        }
+      ],
+      "files": {
+        "rest": "04-documentation.rest.png",
+        "hover": "04-documentation.hover.png",
+        "focus": "04-documentation.focus.png"
+      }
+    },
+    {
+      "n": 5,
+      "selector": "#root > div > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > code > button",
+      "name": "Copy code",
+      "role": "button",
+      "tag": "button",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        }
+      ],
+      "files": {
+        "rest": "05-copy-code.rest.png",
+        "hover": "05-copy-code.hover.png",
+        "focus": "05-copy-code.focus.png"
+      }
+    }
+  ]
+}

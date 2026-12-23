@@ -1,0 +1,325 @@
+{
+  "outside": {
+    "start": {
+      "x": 1238,
+      "y": 839.1484375,
+      "w": 356,
+      "h": 73.703125,
+      "left": 1060,
+      "top": 802.296875,
+      "right": 1416,
+      "bottom": 876
+    },
+    "locked": {
+      "present": true,
+      "count": 1,
+      "x": "10px",
+      "y": "0px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1070,
+      "top": 802.3,
+      "transition": "0s"
+    },
+    "pointer300pxAbove_x30": {
+      "present": true,
+      "count": 1,
+      "x": "30px",
+      "y": "0px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1090,
+      "top": 802.3,
+      "transition": "0s"
+    },
+    "pointer300pxAbove_x80": {
+      "present": true,
+      "count": 1,
+      "x": "80px",
+      "y": "0px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1140,
+      "top": 802.3,
+      "transition": "0s"
+    },
+    "capture": [
+      {
+        "call": "set",
+        "tag": "DIV",
+        "toast": false,
+        "inToast": true
+      },
+      {
+        "ev": "got",
+        "tag": "DIV"
+      }
+    ],
+    "afterRelease60ms": {
+      "present": true,
+      "count": 1,
+      "x": "80px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "true",
+      "swipeOut": "true",
+      "dir": "right",
+      "left": 1232.9,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "afterRelease460ms": {
+      "present": false,
+      "count": 0
+    },
+    "shot": "parity/round-4/judge/capture-outside-bounds.clone.desktop.png"
+  },
+  "cancelOutside": {
+    "held": {
+      "present": true,
+      "count": 1,
+      "x": "20px",
+      "y": "0px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1080,
+      "top": 802.3,
+      "transition": "0s"
+    },
+    "afterRelease60ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1075.6,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "afterRelease560ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "hoverAfter": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    }
+  },
+  "oppositeSlow": {
+    "damping": [
+      [
+        5,
+        "0px"
+      ],
+      [
+        10,
+        "-5px"
+      ],
+      [
+        15,
+        "-6.666666666666666px"
+      ],
+      [
+        20,
+        "-8px"
+      ],
+      [
+        25,
+        "-9.090909090909092px"
+      ],
+      [
+        30,
+        "-10px"
+      ],
+      [
+        35,
+        "-10.76923076923077px"
+      ],
+      [
+        40,
+        "-11.428571428571427px"
+      ],
+      [
+        45,
+        "-12px"
+      ],
+      [
+        50,
+        "-12.5px"
+      ],
+      [
+        55,
+        "-12.941176470588236px"
+      ],
+      [
+        60,
+        "-13.333333333333332px"
+      ]
+    ],
+    "held": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "-13.333333333333332px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 789,
+      "transition": "0s"
+    },
+    "afterRelease500ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    }
+  },
+  "oppositeFlick": {
+    "held": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "-11.428571428571427px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 790.9,
+      "transition": "0s"
+    },
+    "afterRelease50ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 792.4,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "afterRelease500ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    }
+  },
+  "leftFlick": {
+    "held": {
+      "present": true,
+      "count": 1,
+      "x": "-11.428571428571427px",
+      "y": "0px",
+      "swiping": "true",
+      "swiped": "true",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1048.6,
+      "top": 802.3,
+      "transition": "0s"
+    },
+    "afterRelease50ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1050.1,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "afterRelease500ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    }
+  },
+  "secondaryButton": {
+    "held": {
+      "present": true,
+      "count": 1,
+      "x": "",
+      "y": "",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    },
+    "afterRelease400ms": {
+      "present": true,
+      "count": 1,
+      "x": "0px",
+      "y": "0px",
+      "swiping": "false",
+      "swiped": "false",
+      "swipeOut": "false",
+      "dir": null,
+      "left": 1060,
+      "top": 802.3,
+      "transition": "0.4s, 0.4s, 0.4s, 0.2s"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "toast-swipe",
+  "start": "/",
+  "viewports": ["desktop", "phone"],
+  "aliases": {
+    "toast-front": {"source": "[data-sonner-toast][data-front='true']", "clone": "[data-toast-item][data-front='true']"},
+    "hero-cta": {"source": "role=button[name='Render a toast']", "clone": "role=button[name='Render a toast']"}
+  },
+  "steps": [
+    {"do": "wait", "for": "text=Render a toast"},
+    {"do": "wait", "ms": 1300},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for swipe-out trace"},
+    {"do": "wait", "for": "@toast-front"},
+    {"do": "wait", "ms": 480},
+    {"do": "trace", "name": "toast-swipe-out", "on": "@toast-front", "props": ["transform", "opacity"],
+     "trigger": {"do": "drag", "from": "@toast-front", "by": {"dx": 0, "dy": 55}, "ms": 100, "steps": 5, "pointer": "touch", "label": "swipe toast down past 45px threshold"},
+     "max_ms": 800},
+    {"do": "wait", "ms": 350},
+    {"do": "probe", "name": "swipe-down-dismissed", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for horizontal swipe-right"},
+    {"do": "wait", "for": "@toast-front"},
+    {"do": "wait", "ms": 480},
+    {"do": "drag", "from": "@toast-front", "by": {"dx": 100, "dy": 0}, "ms": 120, "steps": 6, "pointer": "touch", "label": "swipe toast right to dismiss"},
+    {"do": "wait", "ms": 350},
+    {"do": "probe", "name": "swipe-right-dismissed", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for velocity flick"},
+    {"do": "wait", "for": "@toast-front"},
+    {"do": "wait", "ms": 480},
+    {"do": "drag", "from": "@toast-front", "by": {"dx": 36, "dy": 0}, "ms": 40, "steps": 3, "pointer": "touch", "label": "fast short horizontal flick (<45px, >0.11px/ms)"},
+    {"do": "wait", "ms": 350},
+    {"do": "probe", "name": "swipe-flick-dismissed", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for slow short cancel"},
+    {"do": "wait", "for": "@toast-front"},
+    {"do": "wait", "ms": 480},
+    {"do": "drag", "from": "@toast-front", "by": {"dx": 0, "dy": 16}, "ms": 500, "steps": 10, "pointer": "touch", "label": "slow short drag should snap back"},
+    {"do": "wait", "ms": 200},
+    {"do": "probe", "name": "swipe-cancel-kept", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for opposite-direction friction", "only": ["desktop"]},
+    {"do": "wait", "for": "@toast-front", "only": ["desktop"]},
+    {"do": "wait", "ms": 480, "only": ["desktop"]},
+    {"do": "drag", "from": "@toast-front", "by": {"dx": 0, "dy": -60}, "ms": 180, "hold": true, "label": "drag upward to test rubber-band damping", "only": ["desktop"]},
+    {"do": "probe", "name": "toast-swipe-behaviors", "only": ["desktop"], "js": "(() => { const el = document.querySelector('[data-sonner-toast],[data-toast-item]'); const raw = el ? el.style.getPropertyValue('--swipe-amount-y') : ''; const val = parseFloat(raw) || 0; return { dampedUpY: Math.round(val * 10) / 10, isDamped: val < 0 && Math.abs(val) < 25 }; })()"},
+    {"do": "release", "on": "@toast-front", "only": ["desktop"]},
+    {"do": "wait", "ms": 4200, "only": ["desktop"]},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast 1 for hotkey", "only": ["desktop"]},
+    {"do": "wait", "ms": 150, "only": ["desktop"]},
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast 2 for hotkey", "only": ["desktop"]},
+    {"do": "wait", "ms": 500, "only": ["desktop"]},
+    {"do": "key", "keys": "Alt+t", "label": "press Alt+T to expand and focus toaster", "only": ["desktop"]},
+    {"do": "wait", "ms": 200, "only": ["desktop"]},
+    {"do": "probe", "name": "toast-hotkey", "only": ["desktop"], "js": "(() => { const items = Array.from(document.querySelectorAll('[data-sonner-toast],[data-toast-item]')); return { expandedOnAltT: items.every(el => el.getAttribute('data-expanded') === 'true') }; })()"},
+    {"do": "key", "keys": "Escape", "label": "press Escape to collapse toaster", "only": ["desktop"]},
+    {"do": "wait", "ms": 200, "only": ["desktop"]},
+    {"do": "probe", "name": "toast-hotkey-escape", "only": ["desktop"], "js": "(() => { const items = Array.from(document.querySelectorAll('[data-sonner-toast],[data-toast-item]')); return { collapsedOnEscape: items.every(el => el.getAttribute('data-expanded') === 'false') }; })()"}
+  ]
+}

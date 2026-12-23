@@ -1,0 +1,24 @@
+{
+  "rest": [
+    "A|Enrollment f|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|Enrollment f|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|, 3 days lef|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|!|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "svg||rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0.15s",
+    "path||rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s"
+  ],
+  "hov": [
+    "A|Enrollment f|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|Enrollment f|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|, 3 days lef|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "SPAN|!|rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s",
+    "svg||rgb(24, 24, 27)|none|rgb(24, 24, 27)|1|matrix(1, 0, 0, 1, 2, 0)|rgba(0, 0, 0, 0)|0.15s",
+    "path||rgb(24, 24, 27)|none|rgb(24, 24, 27)|1||rgba(0, 0, 0, 0)|0s"
+  ],
+  "foc": "A|solid|2px|rgb(24, 24, 27)|2px|none",
+  "shots": [
+    "parity/round-4/judge/banner-rest.clone.desktop.png",
+    "parity/round-4/judge/banner-hover.clone.desktop.png",
+    "parity/round-4/judge/banner-focus.clone.desktop.png"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "hidden": {
+  "source": {
+   "baselineLifeMs": 3996,
+   "hiddenAtMs": 1001,
+   "presentAfter6sHidden": true,
+   "msFromVisibleToDismiss": 3005,
+   "expectedRemainingMs": 2999,
+   "twoCycles": {
+    "presentAfterSecondHide": true,
+    "msFromSecondVisibleToDismiss": 2004,
+    "expectedRemainingMs": 1999
+   },
+   "shot": "parity/round-5/judge/hidden-after-6s.source.desktop.png"
+  },
+  "clone": {
+   "baselineLifeMs": 4015,
+   "hiddenAtMs": 1002,
+   "presentAfter6sHidden": true,
+   "msFromVisibleToDismiss": 2991,
+   "expectedRemainingMs": 2998,
+   "twoCycles": {
+    "presentAfterSecondHide": true,
+    "msFromSecondVisibleToDismiss": 2003,
+    "expectedRemainingMs": 1999
+   },
+   "shot": "parity/round-5/judge/hidden-after-6s.clone.desktop.png"
+  }
+ }
+}

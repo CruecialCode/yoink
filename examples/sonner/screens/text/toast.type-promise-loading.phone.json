@@ -1,0 +1,492 @@
+[
+  {
+    "text": "Enrollment for AI for UI is open",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "!",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Types",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "You can customize the type of toast you want to render, and pass an options object as the second argument.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "Default",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Description",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Success",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Info",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Warning",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Error",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Action",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Promise",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Custom",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "const",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "promise",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "new",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Promise",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "resolve",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "setTimeout",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "resolve",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "name",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ":",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'Sonner'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "2000",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ";",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "toast",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ".",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "promise",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "promise",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "loading",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ":",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'Loading...'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "success",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ":",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "data",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "return",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "`",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "${",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "data",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ".",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "name",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "toast has been added",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "`",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ";",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "error",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ":",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'Error'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ",",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ";",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Position",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Swipe direction changes depending on the position.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "top-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "position",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "bottom-right",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Loading...",
+    "tag": "div",
+    "role": null
+  }
+]

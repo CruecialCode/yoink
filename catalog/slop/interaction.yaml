@@ -1,0 +1,136 @@
+# Slop catalog: behaviour, feedback, fake affordances.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+entries:
+  - id: interaction-dead-links
+    name: Links that go nowhere
+    looks_like: "Footer and nav links (Privacy, Terms, Docs, social icons) point to '#' and leave you on the same page"
+    collapses_to: "href='#' placeholders an agent writes because a finished site has those words in its footer"
+    severity: 3
+    intentional_when: "Never on a shipped page. In-page anchors with a real target ('#pricing') are not this tell"
+    detect:
+      - kind: dom
+        selector: 'a[href="#"], a[href=""], a[href^="javascript:"]'
+        min: 3
+      - kind: test
+        name: dead-control
+        min: 3
+    sources:
+      - https://dev.to/polydraft/your-vibe-coded-footer-still-links-privacy-to-i-wrote-a-checker-4do0
+
+  - id: interaction-fake-send
+    name: The form that says thanks to nobody
+    looks_like: "Submitting a contact, waitlist or newsletter form shows 'Thanks!' or 'You're on the list' although no request was sent"
+    collapses_to: "A local success state with no endpoint behind it: the generated form validates, posts nowhere and confirms"
+    severity: 3
+    intentional_when: "Never as shipped behaviour. A labelled prototype that says nothing is sent is honest; a silent success is not"
+    detect:
+      - kind: dom
+        selector: 'form[action="#"], form[action=""]'
+        min: 1
+      - kind: judge
+        question: "Submit each form while watching the network: does a request leave the page before the success message appears?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://build.mithril.money/build/vibe-coding
+
+  - id: interaction-celebratory-toast
+    name: A toast for what you can already see
+    looks_like: "Small actions pop a 'Success!' toast or confetti, including ones whose result is already visible on screen"
+    collapses_to: "A success toast after every handler: the default feedback a model adds to show the code ran"
+    severity: 1
+    intentional_when: "The effect is invisible or remote (an email sent, a background job queued, a copy to the clipboard), or the action failed and the toast carries the recovery"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:success!?|saved successfully!?|(?:successfully|changes) (?:saved|updated|created|deleted|added)!?)\s*$'
+        flags: im
+        scope: all
+        min: 2
+      - kind: judge
+        question: "After each action, does a toast confirm something the screen already shows?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: interaction-floating-labels
+    name: Floating labels and animated inputs
+    looks_like: "Field labels sit inside the input like placeholders and shrink upward on focus; underlines animate under the field"
+    collapses_to: "The placeholder-shown floating-label recipe and animated-underline inputs from component demos"
+    severity: 1
+    intentional_when: "The platform's own design system specifies it (Material text fields in a Google-style product) and labels stay readable once the field is filled"
+    detect:
+      - kind: css
+        in: stylesheet
+        pattern: ':placeholder-shown\s*[~+]\s*label|:not\(:placeholder-shown\)\s*[~+]\s*label'
+        min: 1
+      - kind: dom
+        selector: 'label[class*="peer-placeholder-shown"], label[class*="peer-focus:-translate-y"]'
+        min: 1
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/microinteractions.md
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+
+  - id: interaction-fake-status
+    name: Status badges that report nothing
+    looks_like: "Labels such as LIVE, SYNCED, SYSTEM READY or 'All systems operational', with a coloured dot, on things whose state never changes"
+    collapses_to: "Simulated-dashboard furniture from SaaS landing pages: a green dot before a label, a status pill on a static element"
+    severity: 2
+    intentional_when: "The badge is bound to state that really changes and appears only when it is not the normal case (disconnected, error, syncing with a count), or it links to a real status page"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:live|synced|system (?:ready|online|status: \w+)|all systems (?:operational|normal|go))\s*$'
+        flags: im
+        scope: all
+        min: 2
+      - kind: judge
+        question: "Is each status label wired to something that can change, and would anyone miss it when the state is normal?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://falia.co/en/insights/web-design/spot-ai-built-website/
+
+  - id: interaction-no-form-states
+    name: Forms with no states
+    looks_like: "A form that looks finished but has no required markers, no validation, no error messages, and loses what was typed when something fails"
+    collapses_to: "Static form markup generated from examples: inputs and a button, the happy path only"
+    severity: 2
+    intentional_when: "A single optional field (a search box, one newsletter input) where there is nothing to validate beyond the browser's own checks"
+    detect:
+      - kind: dom
+        selector: 'form:has(textarea):not(:has([required], [aria-required="true"], [aria-invalid], [aria-describedby]))'
+        min: 1
+      - kind: judge
+        question: "Submit each form empty and with bad input: does it say what is wrong, keep what was typed and mark what is required?"
+    sources:
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+      - https://www.digitraly.com/vibe-coded-app-ux-why-users-can-tell-and-what-to-fix/
+
+  - id: interaction-stock-empty-error
+    name: Stock empty and error screens
+    looks_like: "Off the demo path the app shows the model's defaults: a blank area saying 'No data yet', or 'Something went wrong' with a Try again button"
+    collapses_to: "The states nobody prompted for: generic fallback strings in place of a cause or a next step"
+    severity: 2
+    intentional_when: "The message is a last-resort catch-all behind specific errors, or the empty state also offers the one action that fills it"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:something went wrong\.?|an (?:unexpected )?error (?:has )?occurred\.?|no data (?:yet|available|found)\.?|no (?:results|items) (?:found|yet)\.?|nothing (?:here|to see here) yet\.?)\s*$'
+        flags: im
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Step off the happy path (a new account, bad input, offline): do empty and error screens say what happened and what to do next?"
+    sources:
+      - https://www.digitraly.com/vibe-coded-app-ux-why-users-can-tell-and-what-to-fix/
+
+  - id: interaction-hover-on-inert
+    name: Hover effects on things that do nothing
+    looks_like: "Cards, images or rows react to the pointer (a lift, a glow, a zoom) but clicking them does nothing"
+    collapses_to: "Hover utilities applied to every container for liveliness, with no link or handler behind them"
+    severity: 2
+    intentional_when: "The hover reveals information (a tooltip, a chart value) rather than promising a click, or the whole surface is a link whose handler is attached in script"
+    detect:
+      - kind: dom
+        selector: 'div[class*="hover:"]:not(:has(a, button, input, [role], [tabindex])):not([role]):not([tabindex]):not(a *):not(button *)'
+        min: 6
+      - kind: judge
+        question: "Hover each card and image: does anything that reacts to the pointer fail to respond to a click?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md

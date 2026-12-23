@@ -1,0 +1,226 @@
+{
+  "dom": "<div data-icon=\"\"><div class=\"toast-loader\" data-visible=\"true\"><div class=\"toast-loading-wrapper\" data-visible=\"true\"><div class=\"toast-spinner\"><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/></div></div></div></div>",
+  "after": "<div data-icon=\"\"><div class=\"toast-loader\" data-visible=\"false\"><div class=\"toast-loading-wrapper\" data-visible=\"false\"><div class=\"toast-spinner\"><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/><bar/></div></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 20 20\" fill=\"currentColor\" height=\"20\" width=\"20\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.0",
+  "rows": [
+    {
+      "t": -34,
+      "vis": "true",
+      "wo": 1,
+      "ws": 1,
+      "wx": 1074,
+      "wy": 841.3,
+      "ww": 16,
+      "io": null,
+      "is": 1
+    },
+    {
+      "t": -17,
+      "vis": "true",
+      "wo": 1,
+      "ws": 1,
+      "wx": 1074,
+      "wy": 841.3,
+      "ww": 16,
+      "io": null,
+      "is": 1
+    },
+    {
+      "t": 0,
+      "vis": "false",
+      "wo": 1,
+      "ws": 1,
+      "wx": 1074,
+      "wy": 841.3,
+      "ww": 16,
+      "io": 0,
+      "is": 0.8
+    },
+    {
+      "t": 16,
+      "vis": "false",
+      "wo": 0.929,
+      "ws": 0.986,
+      "wx": 1074.3,
+      "wy": 841.6,
+      "ww": 15.5,
+      "io": 0.039,
+      "is": 0.808
+    },
+    {
+      "t": 31,
+      "vis": "false",
+      "wo": 0.779,
+      "ws": 0.956,
+      "wx": 1075,
+      "wy": 842.3,
+      "ww": 14.6,
+      "io": 0.113,
+      "is": 0.823
+    },
+    {
+      "t": 49,
+      "vis": "false",
+      "wo": 0.591,
+      "ws": 0.918,
+      "wx": 1075.9,
+      "wy": 843.2,
+      "ww": 13.5,
+      "io": 0.221,
+      "is": 0.844
+    },
+    {
+      "t": 65,
+      "vis": "false",
+      "wo": 0.424,
+      "ws": 0.885,
+      "wx": 1076.7,
+      "wy": 843.9,
+      "ww": 12.5,
+      "io": 0.346,
+      "is": 0.869
+    },
+    {
+      "t": 81,
+      "vis": "false",
+      "wo": 0.295,
+      "ws": 0.859,
+      "wx": 1077.2,
+      "wy": 844.5,
+      "ww": 11.8,
+      "io": 0.468,
+      "is": 0.894
+    },
+    {
+      "t": 99,
+      "vis": "false",
+      "wo": 0.197,
+      "ws": 0.839,
+      "wx": 1077.6,
+      "wy": 844.9,
+      "ww": 11.3,
+      "io": 0.576,
+      "is": 0.915
+    },
+    {
+      "t": 116,
+      "vis": "false",
+      "wo": 0.127,
+      "ws": 0.825,
+      "wx": 1077.9,
+      "wy": 845.2,
+      "ww": 10.9,
+      "io": 0.666,
+      "is": 0.933
+    },
+    {
+      "t": 132,
+      "vis": "false",
+      "wo": 0.075,
+      "ws": 0.815,
+      "wx": 1078.2,
+      "wy": 845.4,
+      "ww": 10.6,
+      "io": 0.741,
+      "is": 0.948
+    },
+    {
+      "t": 149,
+      "vis": "false",
+      "wo": 0.04,
+      "ws": 0.808,
+      "wx": 1078.3,
+      "wy": 845.6,
+      "ww": 10.4,
+      "io": 0.802,
+      "is": 0.96
+    },
+    {
+      "t": 166,
+      "vis": "false",
+      "wo": 0.017,
+      "ws": 0.803,
+      "wx": 1078.4,
+      "wy": 845.7,
+      "ww": 10.3,
+      "io": 0.852,
+      "is": 0.97
+    },
+    {
+      "t": 182,
+      "vis": "false",
+      "wo": 0.004,
+      "ws": 0.801,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.3,
+      "io": 0.892,
+      "is": 0.978
+    },
+    {
+      "t": 199,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.925,
+      "is": 0.985
+    },
+    {
+      "t": 214,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.95,
+      "is": 0.99
+    },
+    {
+      "t": 232,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.969,
+      "is": 0.994
+    },
+    {
+      "t": 250,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.983,
+      "is": 0.997
+    },
+    {
+      "t": 265,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.993,
+      "is": 0.999
+    },
+    {
+      "t": 281,
+      "vis": "false",
+      "wo": 0,
+      "ws": 0.8,
+      "wx": 1078.5,
+      "wy": 845.7,
+      "ww": 10.2,
+      "io": 0.998,
+      "is": 1
+    }
+  ]
+}

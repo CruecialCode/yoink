@@ -1,0 +1,58 @@
+<section class="piece" id="toast-rise" data-kind="signature" data-name="The toast rising into a still page" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: grid; place-items: center; padding: var(--space-step-3); background: var(--color-ground); }
+      .toast { font-family: var(--font-sans); color: var(--color-ink); background: var(--color-surface-2); border: 1px solid var(--color-line);
+               border-radius: var(--radius-control); padding: var(--space-step-1) var(--space-step-2);
+               animation: rise 400ms ease infinite alternate; }
+      @keyframes rise { from { opacity: 0; transform: translateY(60px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .toast { animation: none; } }
+    </style>
+    <div class="toast">Toast number 1</div>
+  </template>
+</section>
+<section class="piece" id="action-primary" data-kind="element" data-name="Primary action: rest, hover, focus" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: flex; gap: var(--space-step-1); padding: var(--space-step-3); background: var(--color-ground); }
+      button { font-family: var(--font-sans); font-size: var(--type-body-size); color: var(--color-surface-2); background: var(--color-surface);
+               border: 1px solid var(--color-surface); border-radius: var(--radius-control); padding: var(--space-step-1) var(--space-step-2);
+               transition: background-color var(--motion-base-duration) var(--motion-base-easing); }
+      button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+      @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+    </style>
+    <button type="button">Render a toast</button>
+  </template>
+</section>
+<section class="piece" id="action-secondary" data-kind="element" data-name="Secondary action: rest, hover, focus" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: flex; padding: var(--space-step-3); background: var(--color-ground); }
+      button { font-family: var(--font-sans); font-size: var(--type-body-size); color: var(--color-ink); background: var(--color-surface-2);
+               border: 1px solid var(--color-line); border-radius: var(--radius-control); padding: var(--space-step-1) var(--space-step-2); }
+      button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+    </style>
+    <button type="button">Clear</button>
+  </template>
+</section>
+<section class="piece" id="title-settle" data-kind="motion" data-name="The title settles in 200 ms" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: block; padding: var(--space-step-3); background: var(--color-ground); }
+      h1 { font-family: var(--font-sans); font-size: var(--type-title-size); line-height: var(--type-title-line); color: var(--color-ink);
+           margin: 0; animation: settle 200ms ease-out infinite alternate; }
+      @keyframes settle { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { h1 { animation: none; } }
+    </style>
+    <h1>Toasts, on time</h1>
+  </template>
+</section>
+<section class="piece" id="receipt" data-kind="application" data-name="A receipt, in the same taste" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: block; padding: var(--space-step-3); background: var(--color-ground); font-family: var(--font-sans); color: var(--color-ink); }
+      p { font-size: var(--type-small-size); line-height: var(--type-small-line); color: var(--color-ink-soft); margin: 0; }
+    </style>
+    <p>Order 42 is on its way.</p>
+  </template>
+</section>

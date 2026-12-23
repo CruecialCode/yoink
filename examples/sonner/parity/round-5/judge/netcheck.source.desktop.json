@@ -1,0 +1,12 @@
+{
+  "GET sonner.emilkowal.ski/": 1,
+  "GET sonner.emilkowal.ski/_next/static/media/….p.woff2": 2,
+  "GET sonner.emilkowal.ski/_next/static/css/….css": 2,
+  "GET sonner.emilkowal.ski/_next/static/chunks/….js": 11,
+  "GET sonner.emilkowal.ski/_next/static/chunks/app/%5B...slug%5D/….js": 2,
+  "GET sonner.emilkowal.ski/_next/static/chunks/app/….js": 2,
+  "GET sonner.emilkowal.ski/favicon.ico": 1,
+  "GET sonner.emilkowal.ski/_vercel/insights/script.js": 1,
+  "GET sonner.emilkowal.ski/getting-started": 1,
+  "GET sonner.emilkowal.ski/_next/image": 1
+}

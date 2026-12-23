@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "id": "q-d2d1ff5d",
+      "question": "After each action, does a toast confirm something the screen already shows?",
+      "shots": [
+        "taste/measure/shots/desktop-01.png",
+        "taste/measure/shots/desktop-02.png"
+      ],
+      "options": [
+        "human-signal",
+        "convention",
+        "slop"
+      ]
+    },
+    {
+      "id": "q-777c3ce2",
+      "question": "Collect every primary button across the captured screens: is it one recipe, or several near-duplicates?",
+      "shots": [
+        "taste/measure/shots/desktop-01.png"
+      ],
+      "options": [
+        "human-signal",
+        "convention",
+        "slop"
+      ]
+    },
+    {
+      "id": "q-6e0264c2",
+      "question": "Is any illustration built from a handful of primitive SVG shapes, rather than drawn by an illustrator or captured from the product?",
+      "shots": [
+        "taste/measure/shots/desktop-01.png"
+      ],
+      "options": [
+        "human-signal",
+        "convention",
+        "slop"
+      ]
+    },
+    {
+      "id": "q-5f847e1c",
+      "question": "At 1280 by 800 and 1440 by 900, are the headline, the supporting line, the primary action and the visual all inside the first screen, with no dead band below them?",
+      "shots": [
+        "taste/measure/shots/desktop-01.png"
+      ],
+      "options": [
+        "human-signal",
+        "convention",
+        "slop"
+      ]
+    }
+  ]
+}

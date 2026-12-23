@@ -1,0 +1,13 @@
+{
+  "baselineLifeMs": 3996,
+  "hiddenAtMs": 1001,
+  "presentAfter6sHidden": true,
+  "msFromVisibleToDismiss": 3005,
+  "expectedRemainingMs": 2999,
+  "twoCycles": {
+    "presentAfterSecondHide": true,
+    "msFromSecondVisibleToDismiss": 2004,
+    "expectedRemainingMs": 1999
+  },
+  "shot": "parity/round-5/judge/hidden-after-6s.source.desktop.png"
+}

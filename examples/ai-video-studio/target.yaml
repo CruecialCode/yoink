@@ -1,0 +1,57 @@
+# Yoink target: what we are cloning, and what we may do to it. Filled at stage 0.
+name: AI Video Studio (Lovable Template)
+slug: ai-video-studio
+kind: web                   # web | electron | native-mac | mobile
+urls:
+  - https://ai-video-studio-landing-page.lovable.app
+app:
+  path: null                # /Applications/Example.app
+  bundle_id: null
+repos: []                   # public source, if any
+# names_forbidden: [example] # words no token, component or key may contain. Default: the slug, the
+#                           # words of the name and the host. Set it when the name holds ordinary
+#                           # words ("notes", "mail") that should stay usable.
+people: []                  # founders, designers: names and handles for stage 1
+accounts:
+  - id: none
+    kind: none              # none | scratch | real
+    note: ""
+safety:
+  mutations: deny           # deny | scratch-only | allow
+  allow: []                 # with allow: the classes permitted, e.g. [write, delete]
+  allow_accounts: []        # with allow: the account ids it applies to
+  network: observe          # observe | block-writes
+viewports:
+  - id: desktop
+    width: 1440
+    height: 900
+    dpr: 1
+  - id: phone
+    width: 390
+    height: 844
+    dpr: 2
+    mobile: true
+depth:                      # skip | light | full, per stage
+  team: skip
+  voice: skip
+  taste: light
+  intent: light
+  build: skip
+  capture: skip
+intent: []                  # what we will make ours later; each entry becomes a seam
+#  - id: brand
+#    change: our own name, logo and voice
+#    layers: [copy, assets]
+clone:
+  build: false              # false: this run stops at the spec and plan; no clone is built or required
+  path: clone               # relative to the run, or absolute
+  stack: null               # chosen in stage 7: web | react | zgx | other
+  url: http://127.0.0.1:4173
+  start: node serve.mjs     # run from clone.path
+  built_by: Gemini 4 Neon   # the model that builds the clone; the judge must be another family
+parity:
+  channel_threshold: 16
+  max_diff_pct: 1.0
+idealize:
+  max_changed_share: 0.15   # the most the cleanup may change; protected rows never change
+use: private                # private | public

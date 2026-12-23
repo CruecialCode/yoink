@@ -1,0 +1,74 @@
+/* Top announcement banner styles matching the live 40px full-width bar. */
+/* evidence: parity/round-3/judge/banner-live.source.desktop.png, taste/tokens.json */
+
+.site-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 50;
+  height: 40px; /* yoink-allow: source h-10 fixed announcement banner height */
+  background: var(--color-surface);
+  border-bottom: var(--border-banner);
+  border-color: var(--color-line-banner);
+  color: var(--color-ink-banner);
+}
+
+.site-banner-link {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0 var(--space-xl);
+  font-size: var(--type-banner-size);
+  line-height: var(--type-banner-line);
+  letter-spacing: var(--type-banner-tracking);
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-banner-headline {
+  font-weight: var(--type-banner-weight);
+}
+
+.site-banner-sub {
+  display: none;
+}
+
+.site-banner-bang {
+  display: inline;
+}
+
+.site-banner-arrow {
+  margin-left: var(--space-sm);
+  height: var(--space-stack-gap);
+  width: var(--space-stack-gap);
+  flex-shrink: 0;
+  transition: transform var(--motion-fast-duration) var(--motion-exit-swipe-easing);
+}
+
+.site-banner-link:hover .site-banner-arrow {
+  transform: translateX(var(--space-xxs));
+}
+
+/* Preserved token reference from Dec 10 banner close button state */
+.site-banner-close-legacy:hover {
+  background: var(--color-banner-close-hover);
+}
+
+@media (max-width: 359px) {
+  .site-banner-arrow {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .site-banner-sub {
+    display: inline;
+  }
+
+  .site-banner-bang {
+    display: none;
+  }
+}

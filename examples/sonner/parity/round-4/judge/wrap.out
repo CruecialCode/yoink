@@ -1,0 +1,70 @@
+{
+ "source": {
+  "html": "You can customize the type of toast you want to render,&nbsp;and pass an options object as the second argument.",
+  "codes": [
+   160
+  ],
+  "w": 448,
+  "textWrap": "wrap",
+  "wordBreak": "normal",
+  "ws": "normal",
+  "ls": "normal",
+  "kern": "auto",
+  "feat": "normal",
+  "vari": "normal",
+  "opt": "auto",
+  "hyph": "manual",
+  "lines": [
+   [
+    16,
+    1113,
+    364.3
+   ],
+   [
+    16,
+    1138,
+    372
+   ],
+   [
+    16,
+    1163,
+    76.7
+   ]
+  ],
+  "shot": "parity/round-4/judge/wrap-480.source.w480.png"
+ },
+ "clone": {
+  "html": "You can customize the type of toast you want to render,&nbsp;and pass an options object as the second argument.",
+  "codes": [
+   160
+  ],
+  "w": 448,
+  "textWrap": "wrap",
+  "wordBreak": "normal",
+  "ws": "normal",
+  "ls": "normal",
+  "kern": "auto",
+  "feat": "normal",
+  "vari": "normal",
+  "opt": "auto",
+  "hyph": "manual",
+  "lines": [
+   [
+    16,
+    1113,
+    364.3
+   ],
+   [
+    16,
+    1138,
+    372
+   ],
+   [
+    16,
+    1163,
+    76.7
+   ]
+  ],
+  "shot": "parity/round-4/judge/wrap-480.clone.w480.png"
+ }
+}

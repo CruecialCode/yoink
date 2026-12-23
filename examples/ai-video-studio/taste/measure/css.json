@@ -1,0 +1,2414 @@
+{
+  "sheets": [
+    {
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/index-CnVWTlFa.css",
+      "bytes": 85141
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2",
+      "bytes": 57677
+    },
+    {
+      "url": "https://ai-video-studio-landing-page.lovable.app/",
+      "bytes": 4125
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2",
+      "bytes": 57676
+    }
+  ],
+  "font_faces": [
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.0.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.2.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.3.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.4.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.5.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.6.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.7.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.8.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.9.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.10.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.11.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.12.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.13.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.14.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.15.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.16.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.17.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.18.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.19.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.20.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.21.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.22.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.23.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.24.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.25.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.26.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.27.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.28.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.29.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.30.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.31.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.32.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.33.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.34.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.35.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.36.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.37.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.38.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.39.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.40.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.41.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.42.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.43.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.44.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.45.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.46.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.47.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.48.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.49.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.50.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.51.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.52.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.53.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.54.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.55.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.56.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.57.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.58.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.59.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.60.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.61.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.62.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.63.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.64.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.65.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.94.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.95.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.96.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.98.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.99.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.100.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.101.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.102.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.103.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.104.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.105.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.106.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.107.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.108.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.109.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.110.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.111.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.112.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.113.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.114.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.115.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.116.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.117.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.118.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.119.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd4Bdsv98eWbK7cQ.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd4Blsv98eWbI.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.0.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.2.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.3.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.4.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.5.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.6.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.7.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.8.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.9.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.10.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.11.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.12.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.13.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.14.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.15.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.16.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.17.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.18.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.19.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.20.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.21.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.22.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.23.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.24.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.25.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.26.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.27.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.28.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.29.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.30.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.31.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.32.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.33.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.34.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.35.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.36.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.37.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.38.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.39.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.40.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.41.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.42.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.43.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.44.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.45.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.46.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.47.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.48.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.49.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.50.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.51.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.52.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.53.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.54.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.55.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.56.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.57.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.58.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.59.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.60.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.61.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.62.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.63.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.64.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.65.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.94.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.95.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.96.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.98.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.99.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.100.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.101.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.102.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.103.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.104.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.105.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.106.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.107.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.108.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.109.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.110.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.111.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.112.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.113.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.114.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.115.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.116.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.117.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.118.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd0BtmuP0cE6CJfhQF-T17iox7Xlt9VHYsw8g.119.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd4Bdsv98eWbK7cQ.woff2"
+      ],
+      "rendered": true
+    },
+    {
+      "family": "Bagel Fat One",
+      "weight": "400",
+      "style": "normal",
+      "src": [
+        "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd4Blsv98eWbI.woff2"
+      ],
+      "rendered": true
+    }
+  ],
+  "families": [
+    {
+      "family": "Bagel Fat One",
+      "count": 2
+    },
+    {
+      "family": "ui-monospace",
+      "count": 2
+    },
+    {
+      "family": "system-ui",
+      "count": 1
+    },
+    {
+      "family": "ui-sans-serif",
+      "count": 1
+    }
+  ],
+  "colors": [
+    {
+      "value": "rgba(0, 0, 0, 0.1)",
+      "count": 15
+    },
+    {
+      "value": "#ffffff",
+      "count": 14
+    },
+    {
+      "value": "#0a0a0a",
+      "count": 8
+    },
+    {
+      "value": "#fafafa",
+      "count": 8
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.102)",
+      "count": 7
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.2)",
+      "count": 7
+    },
+    {
+      "value": "#1a1a1a",
+      "count": 6
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.8)",
+      "count": 5
+    },
+    {
+      "value": "#cccccc",
+      "count": 4
+    },
+    {
+      "value": "#f4f4f5",
+      "count": 4
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.08)",
+      "count": 4
+    },
+    {
+      "value": "#000000",
+      "count": 3
+    },
+    {
+      "value": "#111827",
+      "count": 3
+    },
+    {
+      "value": "#ef4444",
+      "count": 3
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.302)",
+      "count": 3
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.7)",
+      "count": 3
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.04)",
+      "count": 3
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.102)",
+      "count": 3
+    },
+    {
+      "value": "#030712",
+      "count": 2
+    },
+    {
+      "value": "#1f2937",
+      "count": 2
+    },
+    {
+      "value": "#6b7280",
+      "count": 2
+    },
+    {
+      "value": "#71717a",
+      "count": 2
+    },
+    {
+      "value": "#9ca3af",
+      "count": 2
+    },
+    {
+      "value": "#a1a1aa",
+      "count": 2
+    },
+    {
+      "value": "#dc2626",
+      "count": 2
+    },
+    {
+      "value": "#e4e4e7",
+      "count": 2
+    },
+    {
+      "value": "#f9fafb",
+      "count": 2
+    },
+    {
+      "value": "#fed7aa",
+      "count": 2
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.05)",
+      "count": 2
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.4)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.078)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.122)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.15)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.251)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.302)",
+      "count": 2
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.8)",
+      "count": 2
+    },
+    {
+      "value": "rgba(59, 130, 246, 0.5)",
+      "count": 2
+    },
+    {
+      "value": "#059669",
+      "count": 1
+    },
+    {
+      "value": "#1b1b1b",
+      "count": 1
+    },
+    {
+      "value": "#2563eb",
+      "count": 1
+    },
+    {
+      "value": "#27272a",
+      "count": 1
+    },
+    {
+      "value": "#422006",
+      "count": 1
+    },
+    {
+      "value": "#575ecf",
+      "count": 1
+    },
+    {
+      "value": "#713f12",
+      "count": 1
+    },
+    {
+      "value": "#78350f",
+      "count": 1
+    },
+    {
+      "value": "#7c3aed",
+      "count": 1
+    },
+    {
+      "value": "#854d0e",
+      "count": 1
+    },
+    {
+      "value": "#a16207",
+      "count": 1
+    },
+    {
+      "value": "#c5c1b9",
+      "count": 1
+    },
+    {
+      "value": "#d1d5db",
+      "count": 1
+    },
+    {
+      "value": "#dcdad5",
+      "count": 1
+    },
+    {
+      "value": "#e2e8f0",
+      "count": 1
+    },
+    {
+      "value": "#e5e7eb",
+      "count": 1
+    },
+    {
+      "value": "#f1f5f9",
+      "count": 1
+    },
+    {
+      "value": "#fdba74",
+      "count": 1
+    },
+    {
+      "value": "#fef08a",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.04)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.06)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.149)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.25)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.251)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.502)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.6)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.88)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.9)",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.902)",
+      "count": 1
+    },
+    {
+      "value": "rgba(120, 53, 15, 0.149)",
+      "count": 1
+    },
+    {
+      "value": "rgba(127, 29, 29, 0.051)",
+      "count": 1
+    },
+    {
+      "value": "rgba(127, 29, 29, 0.2)",
+      "count": 1
+    },
+    {
+      "value": "rgba(203, 213, 225, 0.502)",
+      "count": 1
+    },
+    {
+      "value": "rgba(209, 213, 219, 0.2)",
+      "count": 1
+    },
+    {
+      "value": "rgba(209, 213, 219, 0.302)",
+      "count": 1
+    },
+    {
+      "value": "rgba(226, 232, 240, 0.4)",
+      "count": 1
+    },
+    {
+      "value": "rgba(241, 245, 249, 0.1)",
+      "count": 1
+    },
+    {
+      "value": "rgba(243, 244, 246, 0.2)",
+      "count": 1
+    },
+    {
+      "value": "rgba(248, 250, 252, 0.3)",
+      "count": 1
+    },
+    {
+      "value": "rgba(249, 250, 251, 0.502)",
+      "count": 1
+    },
+    {
+      "value": "rgba(253, 186, 116, 0.302)",
+      "count": 1
+    },
+    {
+      "value": "rgba(253, 230, 138, 0.702)",
+      "count": 1
+    },
+    {
+      "value": "rgba(253, 230, 138, 0.8)",
+      "count": 1
+    },
+    {
+      "value": "rgba(253, 230, 138, 0.902)",
+      "count": 1
+    },
+    {
+      "value": "rgba(254, 249, 195, 0.2)",
+      "count": 1
+    },
+    {
+      "value": "rgba(254, 249, 195, 0.302)",
+      "count": 1
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.1)",
+      "count": 1
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.149)",
+      "count": 1
+    },
+    {
+      "value": "rgba(31, 41, 55, 0.502)",
+      "count": 1
+    }
+  ],
+  "vars": {
+    "count": 404,
+    "prefixes": [
+      {
+        "prefix": "--color-",
+        "count": 20,
+        "examples": [
+          "--color-background",
+          "--color-foreground",
+          "--color-card"
+        ]
+      },
+      {
+        "prefix": "--badge-",
+        "count": 9,
+        "examples": [
+          "--badge-bg",
+          "--badge-text",
+          "--badge-text-hover"
+        ]
+      },
+      {
+        "prefix": "--accent-",
+        "count": 4,
+        "examples": [
+          "--accent-foreground",
+          "--accent-blue",
+          "--accent-emerald"
+        ]
+      },
+      {
+        "prefix": "--color-accent-",
+        "count": 4,
+        "examples": [
+          "--color-accent-foreground",
+          "--color-accent-blue",
+          "--color-accent-emerald"
+        ]
+      },
+      {
+        "prefix": "--radius-",
+        "count": 4,
+        "examples": [
+          "--radius-sm",
+          "--radius-md",
+          "--radius-lg"
+        ]
+      },
+      {
+        "prefix": "--focus-",
+        "count": 3,
+        "examples": [
+          "--focus-color",
+          "--focus-offset",
+          "--focus-width"
+        ]
+      },
+      {
+        "prefix": "--font-",
+        "count": 3,
+        "examples": [
+          "--font-size",
+          "--font-weight-medium",
+          "--font-weight-normal"
+        ]
+      }
+    ],
+    "paired": [
+      {
+        "name": "--background",
+        "values": [
+          "#ffffff",
+          "#0a0a0a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--foreground",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--card",
+        "values": [
+          "#fafafa",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--card-foreground",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--popover",
+        "values": [
+          "#ffffff",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--popover-foreground",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--primary",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--primary-foreground",
+        "values": [
+          "#ffffff",
+          "#0a0a0a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--secondary",
+        "values": [
+          "#f4f4f5",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--secondary-foreground",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--muted",
+        "values": [
+          "#f4f4f5",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--muted-foreground",
+        "values": [
+          "#71717a",
+          "#a1a1aa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--accent",
+        "values": [
+          "#f4f4f5",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--accent-foreground",
+        "values": [
+          "#0a0a0a",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--destructive-foreground",
+        "values": [
+          "#ffffff",
+          "#fafafa"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--border",
+        "values": [
+          "#e4e4e7",
+          "#27272a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--input",
+        "values": [
+          "#f4f4f5",
+          "#1a1a1a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      },
+      {
+        "name": "--ring",
+        "values": [
+          "#a1a1aa",
+          "#71717a"
+        ],
+        "where": [
+          ":root",
+          ".dark"
+        ]
+      }
+    ]
+  },
+  "durations": [
+    {
+      "value": "150ms",
+      "count": 10
+    },
+    {
+      "value": "200ms",
+      "count": 5
+    },
+    {
+      "value": "8000ms",
+      "count": 5
+    },
+    {
+      "value": "28000ms",
+      "count": 4
+    },
+    {
+      "value": "7000ms",
+      "count": 4
+    },
+    {
+      "value": "300ms",
+      "count": 3
+    },
+    {
+      "value": "0.01ms",
+      "count": 2
+    },
+    {
+      "value": "1000ms",
+      "count": 2
+    },
+    {
+      "value": "100ms",
+      "count": 2
+    },
+    {
+      "value": "12000ms",
+      "count": 2
+    },
+    {
+      "value": "3000ms",
+      "count": 2
+    },
+    {
+      "value": "500ms",
+      "count": 2
+    },
+    {
+      "value": "6000ms",
+      "count": 2
+    },
+    {
+      "value": "700ms",
+      "count": 2
+    },
+    {
+      "value": "9000ms",
+      "count": 2
+    },
+    {
+      "value": "2000ms",
+      "count": 1
+    }
+  ],
+  "easings": [
+    {
+      "value": "cubic-bezier(.4,0,.2,1)",
+      "count": 12
+    },
+    {
+      "value": "ease-in-out",
+      "count": 8
+    },
+    {
+      "value": "ease",
+      "count": 6
+    },
+    {
+      "value": "linear",
+      "count": 4
+    },
+    {
+      "value": "cubic-bezier(0,0,.2,1)",
+      "count": 2
+    },
+    {
+      "value": "ease-out",
+      "count": 2
+    },
+    {
+      "value": "cubic-bezier(.4,0,.6,1)",
+      "count": 1
+    },
+    {
+      "value": "cubic-bezier(0.16,1,0.32,1)",
+      "count": 1
+    }
+  ],
+  "frameworks": [
+    "shadcn",
+    "tailwind"
+  ]
+}

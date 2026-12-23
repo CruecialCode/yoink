@@ -1,0 +1,1718 @@
+{
+ "viewport": "desktop",
+ "counts": {
+  "source": 240,
+  "clone": 245
+ },
+ "doc": {
+  "bodyFont": {
+   "source": "Inter, \"Inter Fallback\"",
+   "clone": "Inter, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif"
+  },
+  "bodyColor": {
+   "source": "rgb(24, 24, 27)",
+   "clone": "rgb(23, 23, 23)"
+  },
+  "selection": {
+   "source": "rgba(0, 0, 0, 0)",
+   "clone": "rgb(219, 219, 219)"
+  },
+  "favicon": {
+   "source": [
+    "/favicon.ico"
+   ],
+   "clone": [
+    "/reference/favicon.ico"
+   ]
+  },
+  "fontsLoaded": {
+   "source": [
+    "Inter 100 900",
+    "Mono normal"
+   ],
+   "clone": [
+    "Inter 100 900",
+    "Mono 400"
+   ]
+  }
+ },
+ "onlySource": [],
+ "onlyClone": [],
+ "diffs": [
+  {
+   "k": "SPAN|Enrollment for AI for UI is open#0",
+   "d": {
+    "y": [
+     9,
+     9.5
+    ],
+    "h": [
+     21,
+     20
+    ],
+    "font": [
+     "500 14px/21px Inter",
+     "500 14px/20px Inter"
+    ],
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(24, 24, 27)|rgb(24, 24, 27)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|, 3 days left to enroll!#0",
+   "d": {
+    "y": [
+     9,
+     9.5
+    ],
+    "h": [
+     21,
+     20
+    ],
+    "font": [
+     "400 14px/21px Inter",
+     "400 14px/20px Inter"
+    ],
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(24, 24, 27)|rgb(24, 24, 27)"
+    ]
+   }
+  },
+  {
+   "k": "H1|Sonner#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|An opinionated toast component for React.#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Render a toast#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "A|GitHub#0",
+   "d": {
+    "deco": [
+     "none rgb(133, 133, 133) auto 2px solid",
+     "none rgb(23, 23, 23) auto 2px solid"
+    ],
+    "rel": [
+     null,
+     "noreferrer"
+    ]
+   }
+  },
+  {
+   "k": "A|Documentation#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Installation#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Usage#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|Render the toaster in the root of your app.#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|import#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|{#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Toaster#0",
+   "d": {
+    "x": [
+     479.44,
+     487.25
+    ],
+    "w": [
+     62.41,
+     54.61
+    ],
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|,#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|toast#0",
+   "d": {
+    "x": [
+     549.66,
+     557.48
+    ],
+    "w": [
+     54.61,
+     39
+    ],
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|}#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|from#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|'sonner'#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|// ...#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|function#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|App#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|{#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|return#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|div#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|>#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Toaster#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|/>#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|button#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|onClick#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|=#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|{#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|=>#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|toast#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|'My first toast'#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|}#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|>#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Give me a toast#0",
+   "d": {
+    "x": [
+     417,
+     479.41
+    ],
+    "w": [
+     179.41,
+     117
+    ],
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|</#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|button#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|>#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|</#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|div#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|>#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|}#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Types#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|You can customize the type of toast you want to render, and #0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Default#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Description#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Success#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Info#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Warning#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Error#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Action#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Promise#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Custom#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|toast#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#4",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|'Event has been created'#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#4",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Position#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|Swipe direction changes depending on the position.#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|top-left#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|top-center#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|top-right#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|bottom-left#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|bottom-center#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|bottom-right#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Toaster#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|position#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|=#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|\"#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|bottom-right#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|\"#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|/>#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Expand#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|You can change the amount of toasts visible through the prop#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Expand#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Default#1",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#4",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Toaster#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|expand#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|=#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|{#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|false#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|}#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|/>#2",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Other#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Rich Colors Success#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Rich Colors Error#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Rich Colors Info#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Rich Colors Warning#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Close Button#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "BUTTON|Headless#0",
+   "d": {
+    "type": [
+     null,
+     "button"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|toast#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|.#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|success#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|(#5",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|'Event has been created'#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|)#5",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|// ...#1",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|<#5",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Toaster#4",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|richColors#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(111, 111, 111)|rgb(111, 111, 111)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|/>#3",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(143, 143, 143)|rgb(143, 143, 143)"
+    ]
+   }
+  },
+  {
+   "k": "H2|Want to learn how to make components like this one?#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "P|I created a course that teaches you how to create animations#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|Check out my animations course#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "SPAN|By#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ]
+   }
+  },
+  {
+   "k": "A|Emil Kowalski#0",
+   "d": {
+    "border": [
+     "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+     "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)"
+    ],
+    "deco": [
+     "none rgb(133, 133, 133) auto 2px solid",
+     "none rgb(23, 23, 23) auto 2px solid"
+    ],
+    "rel": [
+     null,
+     "noreferrer"
+    ]
+   }
+  }
+ ],
+ "boxes": {
+  "source": [
+   {
+    "tag": "A",
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 39,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 887.17,
+    "y": 12.5,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1007,
+    "y": 514,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "5px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1013,
+    "y": 520,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 700,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 706,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1277.63,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1283.63,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1548.31,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1554.31,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1822,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1828,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 2101.19,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 2107.19,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "A",
+    "x": 400,
+    "y": 2395.13,
+    "w": 272.05,
+    "h": 24,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 400,
+    "y": 2399.13,
+    "w": 16,
+    "h": 16,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "IMG",
+    "x": 400,
+    "y": 2606.63,
+    "w": 24,
+    "h": 24,
+    "aria": null,
+    "alt": "Emil's profile picture",
+    "src": {
+     "complete": true,
+     "nw": 32,
+     "loading": "lazy"
+    },
+    "radius": "50%",
+    "border": "0px 0px 0px 0px solid rgb(228, 228, 231)|rgb(228, 228, 231)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "cursor": "auto",
+    "title": null
+   }
+  ],
+  "clone": [
+   {
+    "tag": "A",
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 39,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(24, 24, 27)|rgb(24, 24, 27)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 887.17,
+    "y": 12.5,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(24, 24, 27)|rgb(24, 24, 27)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(24, 24, 27)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1007,
+    "y": 514,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "5px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1013,
+    "y": 520,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 700,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 706,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1277.63,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1283.63,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1548.31,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1554.31,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 1822,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 1828,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "BUTTON",
+    "x": 1002,
+    "y": 2101.19,
+    "w": 26,
+    "h": 26,
+    "aria": "Copy code",
+    "alt": null,
+    "radius": "6px",
+    "border": "1px 1px 1px 1px solid rgb(237, 237, 237)|rgb(237, 237, 237)",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 1008,
+    "y": 2107.19,
+    "w": 14,
+    "h": 14,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "A",
+    "x": 400,
+    "y": 2395.13,
+    "w": 272.05,
+    "h": 24,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "svg",
+    "x": 400,
+    "y": 2399.13,
+    "w": 16,
+    "h": 16,
+    "aria": null,
+    "alt": null,
+    "radius": "0px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "tag": "IMG",
+    "x": 400,
+    "y": 2606.63,
+    "w": 24,
+    "h": 24,
+    "aria": null,
+    "alt": "Emil's profile picture",
+    "src": {
+     "complete": true,
+     "nw": 400,
+     "loading": null
+    },
+    "radius": "9999px",
+    "border": "0px 0px 0px 0px none rgb(23, 23, 23)|rgb(23, 23, 23)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 23, 23)",
+    "cursor": "auto",
+    "title": null
+   }
+  ]
+ }
+}

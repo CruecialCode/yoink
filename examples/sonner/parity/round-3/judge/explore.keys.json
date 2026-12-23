@@ -1,0 +1,156 @@
+{
+ "keys": {
+  "source": {
+   "seq": [
+    {
+     "tag": "A",
+     "text": "GitHub",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 2px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "A",
+     "text": "Documentation",
+     "toast": false,
+     "fv": true,
+     "shadow": "none",
+     "outline": "solid 2px rgb(111, 111, 111) 2px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "toast": false,
+     "fv": true,
+     "shadow": "none",
+     "outline": "solid 2px rgb(23, 23, 23) 2px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgb(237, 237, 237) 0px 0px 0px 1px",
+     "outline": "solid 2px rgb(23, 23, 23) 2px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Default",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 0.99606px, rgba(0, 0, 0, 0.08) 0px 0.99606px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1.99212px 1.99212px 0px, rgba(0, 0, 0, 0.02) 0px 2.98818px 2.98818px 0px, rgba(0, 0, 0, 0.01) 0px 3.98424px 3.98424px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 1.99212px",
+     "outline": "none 3px rgb(23, 23, 23) 2px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Description",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 0.99608px, rgba(0, 0, 0, 0.08) 0px 0.99608px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1.99216px 1.99216px 0px, rgba(0, 0, 0, 0.02) 0px 2.98824px 2.98824px 0px, rgba(0, 0, 0, 0.01) 0px 3.98432px 3.98432px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 1.99216px",
+     "outline": "none 3px rgb(23, 23, 23) 2px",
+     "expanded": "false,false,false"
+    }
+   ],
+   "afterEsc": {
+    "focus": {
+     "tag": "BUTTON",
+     "text": "Description",
+     "aria": null,
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 2px",
+     "opacity": "1",
+     "x": 479,
+     "y": 1163,
+     "scrollY": 731
+    },
+    "expanded": "false,false,false",
+    "count": 3
+   },
+   "shot": "parity/round-3/judge/keys-after-tabs.source.desktop.png"
+  },
+  "clone": {
+   "seq": [
+    {
+     "tag": "A",
+     "text": "GitHub",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 1px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "A",
+     "text": "Documentation",
+     "toast": false,
+     "fv": true,
+     "shadow": "none",
+     "outline": "auto 1px rgb(0, 95, 204) 1px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "toast": false,
+     "fv": true,
+     "shadow": "none",
+     "outline": "auto 1px rgb(0, 95, 204) 0px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 0px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Default",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 0.996064px, rgba(0, 0, 0, 0.08) 0px 0.996064px 0px 0px, rgba(0, 0, 0, 0.04) 0px 1.99213px 1.99213px 0px, rgba(0, 0, 0, 0.02) 0px 2.98819px 2.98819px 0px, rgba(0, 0, 0, 0.01) 0px 3.98426px 3.98426px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 1.99213px",
+     "outline": "none 3px rgb(23, 23, 23) 0px",
+     "expanded": "false,false,false"
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Description",
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 0px",
+     "expanded": "false,false,false"
+    }
+   ],
+   "afterEsc": {
+    "focus": {
+     "tag": "BUTTON",
+     "text": "Description",
+     "aria": null,
+     "toast": false,
+     "fv": true,
+     "shadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px",
+     "outline": "none 3px rgb(23, 23, 23) 0px",
+     "opacity": "1",
+     "x": 479,
+     "y": 1163,
+     "scrollY": 732
+    },
+    "expanded": "false,false,false",
+    "count": 3
+   },
+   "shot": "parity/round-3/judge/keys-after-tabs.clone.desktop.png"
+  }
+ }
+}

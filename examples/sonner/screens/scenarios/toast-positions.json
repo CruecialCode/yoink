@@ -1,0 +1,80 @@
+{
+  "id": "toast-positions",
+  "start": "/",
+  "viewports": ["desktop", "phone"],
+  "aliases": {
+    "toast": {"source": "[data-sonner-toast]", "clone": "[data-toast-item]"},
+    "close-btn": {"source": "[data-sonner-toast] [data-close-button]", "clone": "[data-toast-item] [data-close-button]"},
+    "headless-close": {"source": "[data-sonner-toast] button", "clone": "[data-toast-item] button"}
+  },
+  "steps": [
+    {"do": "wait", "for": "text=Position"},
+    {"do": "wait", "ms": 400},
+    {"do": "scroll", "to": "text=Position"},
+
+    {"do": "click", "on": "role=button[name='top-left']", "label": "set position top-left"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-top-left"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='top-center']", "label": "set position top-center"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-top-center"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='top-right']", "label": "set position top-right"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-top-right"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='bottom-left']", "label": "set position bottom-left"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-bottom-left"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='bottom-center']", "label": "set position bottom-center"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-bottom-center"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='bottom-right']", "label": "set position bottom-right"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "pos-bottom-right"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "scroll", "to": "text=Other"},
+    {"do": "click", "on": "role=button[name='Rich Colors Success']", "label": "trigger Rich Colors Success"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "rich-success"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Rich Colors Error']", "label": "trigger Rich Colors Error"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "rich-error"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Rich Colors Info']", "label": "trigger Rich Colors Info"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "rich-info"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Rich Colors Warning']", "label": "trigger Rich Colors Warning"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "rich-warning"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Close Button']", "label": "trigger Close Button toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "close-button"},
+    {"do": "click", "on": "@close-btn", "label": "click toast close button"},
+    {"do": "wait", "ms": 450},
+    {"do": "probe", "name": "close-btn-dismiss", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+
+    {"do": "click", "on": "role=button[name='Headless']", "label": "trigger Headless custom toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "headless"},
+    {"do": "click", "on": "@headless-close", "label": "click Headless close button"},
+    {"do": "wait", "ms": 450},
+    {"do": "probe", "name": "headless-dismiss", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"}
+  ]
+}

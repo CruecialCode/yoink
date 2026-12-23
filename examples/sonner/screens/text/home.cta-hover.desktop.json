@@ -1,0 +1,17 @@
+[
+  {
+    "text": "Render a toast",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "GitHub",
+    "tag": "a",
+    "role": "link"
+  },
+  {
+    "text": "Documentation",
+    "tag": "a",
+    "role": "link"
+  }
+]

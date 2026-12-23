@@ -1,0 +1,12 @@
+
+#### swipe-diagonal (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 43 count≠ 0  l:0 t:0.51 w:0 h:0 o:0.01 ko:0
+    down                   n= 17 count≠ 0  l:0 t:1.15@21 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 47 count≠ 0  l:0 t:8.14@30 w:0 h:0 o:0.11 ko:0
+  source vs clone:
+    click Render a toast   n= 44 count≠ 0  l:0 t:0.57 w:0 h:0 o:0.01 ko:0
+    down                   n= 17 count≠ 0  l:0 t:4.47@155 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 46 count≠ 0  l:0 t:0.66@33 w:0 h:0 o:0.01 ko:0

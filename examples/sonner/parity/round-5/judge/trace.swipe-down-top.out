@@ -1,0 +1,12 @@
+
+#### swipe-down-top (desktop)
+  clone vs clone (noise):
+    click top-center       n= 44 count≠ 0  l:0 t:0.32 w:0 h:0 o:0 ko:0
+    down                   n= 11 count≠ 0  l:0 t:0.63@21 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 41 count≠ 0  l:0 t:0.11 w:0 h:0 o:0 ko:0
+  source vs clone:
+    click top-center       n= 44 count≠ 0  l:0 t:0.72@129 w:0 h:0 o:0.01 ko:0
+    down                   n= 11 count≠ 0  l:0 t:1.21@35 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 41 count≠ 0  l:0 t:0.14 w:0 h:0 o:0 ko:0

@@ -1,0 +1,7 @@
+{
+  "name": "toast-timer-pause",
+  "viewport": "desktop",
+  "value": {
+    "aliveWhileHoveredAt5s": true
+  }
+}

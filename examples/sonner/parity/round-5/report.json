@@ -1,0 +1,3608 @@
+{
+  "round": 5,
+  "at": "2026-12-16T08:15:40.716Z",
+  "thresholds": {
+    "channel": 16,
+    "max_diff_pct": 1,
+    "timing_ms": 17,
+    "timing_pct": 5,
+    "curve_dev": 0.05,
+    "loosened": false
+  },
+  "results": [
+    {
+      "id": "home.default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.default.desktop.png",
+      "clone": "clone-screens/shots/home.default.desktop.png",
+      "side": "parity/round-5/home.default.desktop.side.png",
+      "diff": "parity/round-5/home.default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "9c00a3c29dfa0b765abaa0e8d5c7b442134338c0fccd21fcd2f161ae510459e4"
+    },
+    {
+      "id": "home.full.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.01,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.full.desktop.png",
+      "clone": "clone-screens/shots/home.full.desktop.png",
+      "side": "parity/round-5/home.full.desktop.side.png",
+      "diff": "parity/round-5/home.full.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "7511af6581c5ffd6122cc9cc750dc97bea76d9ca24d2d0ce3e66c00264348c33"
+    },
+    {
+      "id": "home.cta-hover.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.cta-hover.desktop.png",
+      "clone": "clone-screens/shots/home.cta-hover.desktop.png",
+      "side": "parity/round-5/home.cta-hover.desktop.side.png",
+      "diff": "parity/round-5/home.cta-hover.desktop.diff.png",
+      "regions": [],
+      "source_sha256": "c5324b5fa4578d25be68aee4e20327bf1ad2821180a3126c0babc605eb47d789"
+    },
+    {
+      "id": "home.github-hover.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.github-hover.desktop.png",
+      "clone": "clone-screens/shots/home.github-hover.desktop.png",
+      "side": "parity/round-5/home.github-hover.desktop.side.png",
+      "diff": "parity/round-5/home.github-hover.desktop.diff.png",
+      "regions": [],
+      "source_sha256": "0e41d8fe72b9c7372dd5c4bbea38305d71f09099c80173e23e9cde35a095894a"
+    },
+    {
+      "id": "home.first-focus.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.first-focus.desktop.png",
+      "clone": "clone-screens/shots/home.first-focus.desktop.png",
+      "side": "parity/round-5/home.first-focus.desktop.side.png",
+      "diff": "parity/round-5/home.first-focus.desktop.diff.png",
+      "regions": [],
+      "source_sha256": "9a7b1ce7544ad17441f3c26842647c5e17884364ea111f1d3b2e547c2ea33f16"
+    },
+    {
+      "id": "home.install-copied.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.install-copied.desktop.png",
+      "clone": "clone-screens/shots/home.install-copied.desktop.png",
+      "side": "parity/round-5/home.install-copied.desktop.side.png",
+      "diff": "parity/round-5/home.install-copied.desktop.diff.png",
+      "regions": [],
+      "source_sha256": "1dc88accdb99b2a4d4d75a16e8223671de8a9519d978eb52ad3a891406b9ab9f"
+    },
+    {
+      "id": "home.reduced-motion.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.reduced-motion.desktop.png",
+      "clone": "clone-screens/shots/home.reduced-motion.desktop.png",
+      "side": "parity/round-5/home.reduced-motion.desktop.side.png",
+      "diff": "parity/round-5/home.reduced-motion.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "53416cc354e717079a48046995c3cf14582a662aec8edf0069aff0ae0376cf34"
+    },
+    {
+      "id": "home.default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.02,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.default.phone.png",
+      "clone": "clone-screens/shots/home.default.phone.png",
+      "side": "parity/round-5/home.default.phone.side.png",
+      "diff": "parity/round-5/home.default.phone.diff.png",
+      "regions": [
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ],
+      "source_sha256": "d44c20eec7319b4e257894360087b02e67601b850314a40afb23876bcc1c2e7c"
+    },
+    {
+      "id": "home.full.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.01,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.full.phone.png",
+      "clone": "clone-screens/shots/home.full.phone.png",
+      "side": "parity/round-5/home.full.phone.side.png",
+      "diff": "parity/round-5/home.full.phone.diff.png",
+      "regions": [
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ],
+      "source_sha256": "d0832bebbbf514be5c0770ea6e893fcb2f45da0b769167d1889cb7bf87bd753d"
+    },
+    {
+      "id": "toast.hero-default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.hero-default.desktop.png",
+      "clone": "clone-screens/shots/toast.hero-default.desktop.png",
+      "side": "parity/round-5/toast.hero-default.desktop.side.png",
+      "diff": "parity/round-5/toast.hero-default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "6f08d7994e22ae3fbbf1fc02b966f213fd265bf1fc0b6d128adf78bcf0d77024"
+    },
+    {
+      "id": "toast.type-default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-default.desktop.png",
+      "clone": "clone-screens/shots/toast.type-default.desktop.png",
+      "side": "parity/round-5/toast.type-default.desktop.side.png",
+      "diff": "parity/round-5/toast.type-default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "96dbcdf1cb7e8b5095c1c86d274577211ae23756b1597a694c2794278e4a7a74"
+    },
+    {
+      "id": "toast.type-description.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-description.desktop.png",
+      "clone": "clone-screens/shots/toast.type-description.desktop.png",
+      "side": "parity/round-5/toast.type-description.desktop.side.png",
+      "diff": "parity/round-5/toast.type-description.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "96225d2e6130599309bf2ccb89b55860e6330fb53cc5050c24a25548dfdd68be"
+    },
+    {
+      "id": "toast.type-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-success.desktop.png",
+      "clone": "clone-screens/shots/toast.type-success.desktop.png",
+      "side": "parity/round-5/toast.type-success.desktop.side.png",
+      "diff": "parity/round-5/toast.type-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "87aa6d4a9c23d10cbeedc4bc7851684e9a9ed5543bf5cb08e3b5f2fcc4fc193c"
+    },
+    {
+      "id": "toast.type-info.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-info.desktop.png",
+      "clone": "clone-screens/shots/toast.type-info.desktop.png",
+      "side": "parity/round-5/toast.type-info.desktop.side.png",
+      "diff": "parity/round-5/toast.type-info.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "3d1ed0c4551bbb40cb6650709e4d051ae40f77d5e04924b6e5724f5e8e444cf5"
+    },
+    {
+      "id": "toast.type-warning.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-warning.desktop.png",
+      "clone": "clone-screens/shots/toast.type-warning.desktop.png",
+      "side": "parity/round-5/toast.type-warning.desktop.side.png",
+      "diff": "parity/round-5/toast.type-warning.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "05ded2d5db7e3f69c0afdf2ece1c19bf71f1ce5b365c24d75f83564507240299"
+    },
+    {
+      "id": "toast.type-error.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-error.desktop.png",
+      "clone": "clone-screens/shots/toast.type-error.desktop.png",
+      "side": "parity/round-5/toast.type-error.desktop.side.png",
+      "diff": "parity/round-5/toast.type-error.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "33239f41c4d156a82ea3a105b013e92a6afa89e8c0ec43282dfd866ff1b32d14"
+    },
+    {
+      "id": "toast.type-action.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-action.desktop.png",
+      "clone": "clone-screens/shots/toast.type-action.desktop.png",
+      "side": "parity/round-5/toast.type-action.desktop.side.png",
+      "diff": "parity/round-5/toast.type-action.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 282,
+          "w": 6,
+          "h": 7,
+          "pixels": 24
+        },
+        {
+          "x": 653,
+          "y": 279,
+          "w": 5,
+          "h": 12,
+          "pixels": 17
+        }
+      ],
+      "source_sha256": "9040cdbf30a5c2abc326a5a4eafc6fa4b726b43a4f44f6d73c5bc95284edaa63"
+    },
+    {
+      "id": "toast.type-promise-loading.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-loading.desktop.png",
+      "clone": "clone-screens/shots/toast.type-promise-loading.desktop.png",
+      "side": "parity/round-5/toast.type-promise-loading.desktop.side.png",
+      "diff": "parity/round-5/toast.type-promise-loading.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "01e6ff10affd29394146832c9fcc2c28681423f03e6b601d730a7de212ea6fef"
+    },
+    {
+      "id": "toast.type-promise-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-success.desktop.png",
+      "clone": "clone-screens/shots/toast.type-promise-success.desktop.png",
+      "side": "parity/round-5/toast.type-promise-success.desktop.side.png",
+      "diff": "parity/round-5/toast.type-promise-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "6b6ad3d197447629a22e84e2c23d9c78640b8011752a2c859bd05b52cd7b072e"
+    },
+    {
+      "id": "toast.type-custom.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-custom.desktop.png",
+      "clone": "clone-screens/shots/toast.type-custom.desktop.png",
+      "side": "parity/round-5/toast.type-custom.desktop.side.png",
+      "diff": "parity/round-5/toast.type-custom.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "801472ec5bd9a38317dae058e095c5a6bbd8f2311a6386b216c1878bcab9b946"
+    },
+    {
+      "id": "toast.hero-default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.02,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.hero-default.phone.png",
+      "clone": "clone-screens/shots/toast.hero-default.phone.png",
+      "side": "parity/round-5/toast.hero-default.phone.side.png",
+      "diff": "parity/round-5/toast.hero-default.phone.diff.png",
+      "regions": [
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ],
+      "source_sha256": "a6e4364b4fb46b3a9c6418e1987c87d140a959660452e62ff1c9a582dd9be67f"
+    },
+    {
+      "id": "toast.type-default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-default.phone.png",
+      "clone": "clone-screens/shots/toast.type-default.phone.png",
+      "side": "parity/round-5/toast.type-default.phone.side.png",
+      "diff": "parity/round-5/toast.type-default.phone.diff.png",
+      "regions": [],
+      "source_sha256": "1b98acb54f6f42470b9e9f1310fb4094ceebca55d90030c9f9936fcf0c1eb502"
+    },
+    {
+      "id": "toast.type-description.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-description.phone.png",
+      "clone": "clone-screens/shots/toast.type-description.phone.png",
+      "side": "parity/round-5/toast.type-description.phone.side.png",
+      "diff": "parity/round-5/toast.type-description.phone.diff.png",
+      "regions": [],
+      "source_sha256": "9714b6623bc54b58fe6f2dec7194737bff22066e1de804f1d8aa211ff09c47db"
+    },
+    {
+      "id": "toast.type-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-success.phone.png",
+      "clone": "clone-screens/shots/toast.type-success.phone.png",
+      "side": "parity/round-5/toast.type-success.phone.side.png",
+      "diff": "parity/round-5/toast.type-success.phone.diff.png",
+      "regions": [],
+      "source_sha256": "c827bd9b747a41499d9d62ea21fded44b5d0a322798405abdf80f56735056d32"
+    },
+    {
+      "id": "toast.type-info.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-info.phone.png",
+      "clone": "clone-screens/shots/toast.type-info.phone.png",
+      "side": "parity/round-5/toast.type-info.phone.side.png",
+      "diff": "parity/round-5/toast.type-info.phone.diff.png",
+      "regions": [],
+      "source_sha256": "9b988b2a17f21cac8081d362d7f44e72538e5966239435e9a58ef827bd8cbb99"
+    },
+    {
+      "id": "toast.type-warning.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-warning.phone.png",
+      "clone": "clone-screens/shots/toast.type-warning.phone.png",
+      "side": "parity/round-5/toast.type-warning.phone.side.png",
+      "diff": "parity/round-5/toast.type-warning.phone.diff.png",
+      "regions": [],
+      "source_sha256": "15620a9f5a9326b31b5c8a913c13a90624cc9e6ff462bebe467d8ced96a2f711"
+    },
+    {
+      "id": "toast.type-error.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-error.phone.png",
+      "clone": "clone-screens/shots/toast.type-error.phone.png",
+      "side": "parity/round-5/toast.type-error.phone.side.png",
+      "diff": "parity/round-5/toast.type-error.phone.diff.png",
+      "regions": [],
+      "source_sha256": "625603e7bef533f18631e2b033ff248240707b6e61a0ec787998d22fb57fad20"
+    },
+    {
+      "id": "toast.type-action.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.01,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-action.phone.png",
+      "clone": "clone-screens/shots/toast.type-action.phone.png",
+      "side": "parity/round-5/toast.type-action.phone.side.png",
+      "diff": "parity/round-5/toast.type-action.phone.diff.png",
+      "regions": [
+        {
+          "x": 520,
+          "y": 701,
+          "w": 39,
+          "h": 25,
+          "pixels": 116
+        },
+        {
+          "x": 411,
+          "y": 706,
+          "w": 12,
+          "h": 14,
+          "pixels": 43
+        }
+      ],
+      "source_sha256": "42458832c02dd093e60bc892989aab69b8fa00abe5db8ce665d8a7438229ca69"
+    },
+    {
+      "id": "toast.type-promise-loading.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-loading.phone.png",
+      "clone": "clone-screens/shots/toast.type-promise-loading.phone.png",
+      "side": "parity/round-5/toast.type-promise-loading.phone.side.png",
+      "diff": "parity/round-5/toast.type-promise-loading.phone.diff.png",
+      "regions": [],
+      "source_sha256": "9ebc8169c3e65481463781c8fabb40d90839dd8177a8831448cb51c25eac893f"
+    },
+    {
+      "id": "toast.type-promise-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-success.phone.png",
+      "clone": "clone-screens/shots/toast.type-promise-success.phone.png",
+      "side": "parity/round-5/toast.type-promise-success.phone.side.png",
+      "diff": "parity/round-5/toast.type-promise-success.phone.diff.png",
+      "regions": [],
+      "source_sha256": "c77a7178a0c58913ec27372f536c9b4e3c35b043768d8e37b758a46af6800229"
+    },
+    {
+      "id": "toast.type-custom.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-custom.phone.png",
+      "clone": "clone-screens/shots/toast.type-custom.phone.png",
+      "side": "parity/round-5/toast.type-custom.phone.side.png",
+      "diff": "parity/round-5/toast.type-custom.phone.diff.png",
+      "regions": [],
+      "source_sha256": "a455e956b56f22072a91e75ae0adc8ccf10e50e1127887b2cc95ba8383f9569c"
+    },
+    {
+      "id": "toast.pos-top-left.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-left.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-left.desktop.png",
+      "side": "parity/round-5/toast.pos-top-left.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-top-left.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "9409af332327a8bdee5f456a3d9cdbfd3ba6823a7397a442b7af7f4a7ea52796"
+    },
+    {
+      "id": "toast.pos-top-center.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-center.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-center.desktop.png",
+      "side": "parity/round-5/toast.pos-top-center.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-top-center.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 9,
+          "pixels": 142
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 109
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 9,
+          "pixels": 58
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 9,
+          "pixels": 31
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 7,
+          "pixels": 31
+        }
+      ],
+      "source_sha256": "88e1fdf37095d082214600253e668001a7d622031d7260af4e0a7906f3ba0236"
+    },
+    {
+      "id": "toast.pos-top-right.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-right.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-right.desktop.png",
+      "side": "parity/round-5/toast.pos-top-right.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-top-right.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "b7668ca45bc6d1056b62633c83fd8773012c8073d1b9469971ddb0350aaf6312"
+    },
+    {
+      "id": "toast.pos-bottom-left.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-left.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-left.desktop.png",
+      "side": "parity/round-5/toast.pos-bottom-left.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-left.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "7f547165ea696a837eb8f9d757af2d288606113c12cc7e693cd2e27f6ddaaf26"
+    },
+    {
+      "id": "toast.pos-bottom-center.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-center.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-center.desktop.png",
+      "side": "parity/round-5/toast.pos-bottom-center.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-center.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "584a4f3f3e1ab9287a7dbb39dacd2c56a8ed08a14b215b7a4ee35966507abc6b"
+    },
+    {
+      "id": "toast.pos-bottom-right.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-right.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-right.desktop.png",
+      "side": "parity/round-5/toast.pos-bottom-right.desktop.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-right.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "4471c4c7ce13b89b16bc29244d4fb6b6a1b0150ccbdfb81036df3407e00bd466"
+    },
+    {
+      "id": "toast.rich-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-success.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-success.desktop.png",
+      "side": "parity/round-5/toast.rich-success.desktop.side.png",
+      "diff": "parity/round-5/toast.rich-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "30d5902c18c3834bdc3e912f3ac27776caca6db0e5e12c6b92aeb534ca90d794"
+    },
+    {
+      "id": "toast.rich-error.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-error.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-error.desktop.png",
+      "side": "parity/round-5/toast.rich-error.desktop.side.png",
+      "diff": "parity/round-5/toast.rich-error.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "120c6bf73d7c696d526f64e8dc210764ac4bc140471d9b6b2ffdf9b88f34a0f3"
+    },
+    {
+      "id": "toast.rich-info.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-info.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-info.desktop.png",
+      "side": "parity/round-5/toast.rich-info.desktop.side.png",
+      "diff": "parity/round-5/toast.rich-info.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "83717609f52a2df4ac8320740113f8752dc950a1caaaa8a166acbb24e5d70088"
+    },
+    {
+      "id": "toast.rich-warning.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-warning.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-warning.desktop.png",
+      "side": "parity/round-5/toast.rich-warning.desktop.side.png",
+      "diff": "parity/round-5/toast.rich-warning.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "f9b47e0803d95779c01c0e33ce052f45ff76306df7a48b862daae74d3064e40f"
+    },
+    {
+      "id": "toast.close-button.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.close-button.desktop.png",
+      "clone": "clone-screens/shots/toast.close-button.desktop.png",
+      "side": "parity/round-5/toast.close-button.desktop.side.png",
+      "diff": "parity/round-5/toast.close-button.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "daeab756177eb8d47fae5a820828dde0d4514cb549cd2ebb0f4c1ce3f26e45ca"
+    },
+    {
+      "id": "toast.headless.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.headless.desktop.png",
+      "clone": "clone-screens/shots/toast.headless.desktop.png",
+      "side": "parity/round-5/toast.headless.desktop.side.png",
+      "diff": "parity/round-5/toast.headless.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 652,
+          "y": 416,
+          "w": 6,
+          "h": 7,
+          "pixels": 22
+        }
+      ],
+      "source_sha256": "9f0d7561ecd0f2cd17ec621cfd34f17a597ce1ff6704b26010639c3eead5c25c"
+    },
+    {
+      "id": "toast.pos-top-left.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-left.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-left.phone.png",
+      "side": "parity/round-5/toast.pos-top-left.phone.side.png",
+      "diff": "parity/round-5/toast.pos-top-left.phone.diff.png",
+      "regions": [],
+      "source_sha256": "95dda8ca932351f076fea17b64bcb7d7e5ba6ba855f907b536287618ad1a02e4"
+    },
+    {
+      "id": "toast.pos-top-center.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-center.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-center.phone.png",
+      "side": "parity/round-5/toast.pos-top-center.phone.side.png",
+      "diff": "parity/round-5/toast.pos-top-center.phone.diff.png",
+      "regions": [],
+      "source_sha256": "86d5f73ae9b8d4b3e76a4c06b86726debc9140fe83875dfe5ad834f6ac3708d3"
+    },
+    {
+      "id": "toast.pos-top-right.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-right.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-right.phone.png",
+      "side": "parity/round-5/toast.pos-top-right.phone.side.png",
+      "diff": "parity/round-5/toast.pos-top-right.phone.diff.png",
+      "regions": [],
+      "source_sha256": "0bf6684c08d8e1be3e5602a1278c69ea2a310e3dc2281880f62d8276ca4f255f"
+    },
+    {
+      "id": "toast.pos-bottom-left.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-left.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-left.phone.png",
+      "side": "parity/round-5/toast.pos-bottom-left.phone.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-left.phone.diff.png",
+      "regions": [],
+      "source_sha256": "35f2e5ffb76bb9a4923cddb77652cb12bd230d4d6aac615eae4cfa2b8a176245"
+    },
+    {
+      "id": "toast.pos-bottom-center.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-center.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-center.phone.png",
+      "side": "parity/round-5/toast.pos-bottom-center.phone.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-center.phone.diff.png",
+      "regions": [],
+      "source_sha256": "ea106378b47295a5d2d6ec827d1e8f5c6c8bf3983a50b9297dd03a525aa976de"
+    },
+    {
+      "id": "toast.pos-bottom-right.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-right.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-right.phone.png",
+      "side": "parity/round-5/toast.pos-bottom-right.phone.side.png",
+      "diff": "parity/round-5/toast.pos-bottom-right.phone.diff.png",
+      "regions": [],
+      "source_sha256": "dd9a0d274ee7e1e40954fd3a24514f39f5afacb07cb9c9ac78489405e8ea5613"
+    },
+    {
+      "id": "toast.rich-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-success.phone.png",
+      "clone": "clone-screens/shots/toast.rich-success.phone.png",
+      "side": "parity/round-5/toast.rich-success.phone.side.png",
+      "diff": "parity/round-5/toast.rich-success.phone.diff.png",
+      "regions": [],
+      "source_sha256": "522469b2cec7e3569ed1ad4d2b52206c9a5c6410a678ac29c92e7c8fdc1255ab"
+    },
+    {
+      "id": "toast.rich-error.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-error.phone.png",
+      "clone": "clone-screens/shots/toast.rich-error.phone.png",
+      "side": "parity/round-5/toast.rich-error.phone.side.png",
+      "diff": "parity/round-5/toast.rich-error.phone.diff.png",
+      "regions": [],
+      "source_sha256": "5e46d842da9d9e8911685a9684e828c3b3bee4b81e78f67bc55469ee839d44a0"
+    },
+    {
+      "id": "toast.rich-info.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-info.phone.png",
+      "clone": "clone-screens/shots/toast.rich-info.phone.png",
+      "side": "parity/round-5/toast.rich-info.phone.side.png",
+      "diff": "parity/round-5/toast.rich-info.phone.diff.png",
+      "regions": [],
+      "source_sha256": "944edb0d6cc830d7c031fba2ab1113f9f65a7a96c7a5dab838e3226490fb3520"
+    },
+    {
+      "id": "toast.rich-warning.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-warning.phone.png",
+      "clone": "clone-screens/shots/toast.rich-warning.phone.png",
+      "side": "parity/round-5/toast.rich-warning.phone.side.png",
+      "diff": "parity/round-5/toast.rich-warning.phone.diff.png",
+      "regions": [],
+      "source_sha256": "d38d3b6890ba43e2fca31dbfa6bf27053d1d699f03de5b6564e3a92ea9c6da01"
+    },
+    {
+      "id": "toast.close-button.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.close-button.phone.png",
+      "clone": "clone-screens/shots/toast.close-button.phone.png",
+      "side": "parity/round-5/toast.close-button.phone.side.png",
+      "diff": "parity/round-5/toast.close-button.phone.diff.png",
+      "regions": [],
+      "source_sha256": "fe9013f2d755571bda0e5e99450c9988cdfe3ab84bd5646793f27bd80d9e7f32"
+    },
+    {
+      "id": "toast.headless.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.headless.phone.png",
+      "clone": "clone-screens/shots/toast.headless.phone.png",
+      "side": "parity/round-5/toast.headless.phone.side.png",
+      "diff": "parity/round-5/toast.headless.phone.diff.png",
+      "regions": [],
+      "source_sha256": "d557b51b5e3d5a3f1d52edafc818337dd2c3eee804430c9170f5bb860af9b194"
+    },
+    {
+      "id": "toast.stack-collapsed.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-collapsed.desktop.png",
+      "clone": "clone-screens/shots/toast.stack-collapsed.desktop.png",
+      "side": "parity/round-5/toast.stack-collapsed.desktop.side.png",
+      "diff": "parity/round-5/toast.stack-collapsed.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "9b0c9bbbdb3cefc33fe3d9f8c4bf34b925f43dfa02158b07e24fe6fb409a234f"
+    },
+    {
+      "id": "toast.stack-expanded.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-expanded.desktop.png",
+      "clone": "clone-screens/shots/toast.stack-expanded.desktop.png",
+      "side": "parity/round-5/toast.stack-expanded.desktop.side.png",
+      "diff": "parity/round-5/toast.stack-expanded.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ],
+      "source_sha256": "34037c1aaf51d1bd20a87f5a68b96e2a0de5ddcb6f83d73e629c08d7199dc05b"
+    },
+    {
+      "id": "toast.expand-prop.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.expand-prop.desktop.png",
+      "clone": "clone-screens/shots/toast.expand-prop.desktop.png",
+      "side": "parity/round-5/toast.expand-prop.desktop.side.png",
+      "diff": "parity/round-5/toast.expand-prop.desktop.diff.png",
+      "regions": [
+        {
+          "x": 799,
+          "y": 15,
+          "w": 81,
+          "h": 10,
+          "pixels": 159
+        },
+        {
+          "x": 539,
+          "y": 15,
+          "w": 49,
+          "h": 10,
+          "pixels": 119
+        },
+        {
+          "x": 659,
+          "y": 15,
+          "w": 31,
+          "h": 10,
+          "pixels": 65
+        },
+        {
+          "x": 752,
+          "y": 15,
+          "w": 7,
+          "h": 11,
+          "pixels": 37
+        },
+        {
+          "x": 619,
+          "y": 17,
+          "w": 8,
+          "h": 8,
+          "pixels": 35
+        }
+      ],
+      "source_sha256": "8fff786d018691792b60eed70fbde56243165497b068d847c2ef0d36a9937a22"
+    },
+    {
+      "id": "toast.stack-collapsed.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.02,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-collapsed.phone.png",
+      "clone": "clone-screens/shots/toast.stack-collapsed.phone.png",
+      "side": "parity/round-5/toast.stack-collapsed.phone.side.png",
+      "diff": "parity/round-5/toast.stack-collapsed.phone.diff.png",
+      "regions": [
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ],
+      "source_sha256": "1a0e7f274d1b9da2fe45bd315807801d7f4fa96214e61b442fa89824047a94d3"
+    },
+    {
+      "id": "toast.expand-prop.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.expand-prop.phone.png",
+      "clone": "clone-screens/shots/toast.expand-prop.phone.png",
+      "side": "parity/round-5/toast.expand-prop.phone.side.png",
+      "diff": "parity/round-5/toast.expand-prop.phone.diff.png",
+      "regions": [],
+      "source_sha256": "0a7fb4fc49dc86661243ed5e5a41c0b5f9d3f9c14dfa337343f1345fe2d0dc47"
+    },
+    {
+      "id": "toast-enter.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-enter.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter.desktop.trace.json",
+      "source_sha256": "eaa000420d45fbb3a73ecabb2e6dca3b1a2f090782ec332344c5d80bb8808a58"
+    },
+    {
+      "id": "toast-enter-interrupt-early.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "interrupt_jump_delta": 0,
+      "source": "screens/motion/toast-enter-interrupt-early.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter-interrupt-early.desktop.trace.json",
+      "source_sha256": "41c9b6dd16b77d792e810dec621f87394828f5be0d2ebfe2eafafeff479d1eb5"
+    },
+    {
+      "id": "toast-enter-interrupt-late.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.001,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "interrupt_jump_delta": 0,
+      "source": "screens/motion/toast-enter-interrupt-late.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter-interrupt-late.desktop.trace.json",
+      "source_sha256": "83ab60aa84b0b161b901f370da3f994bb8a6ea4a758535b13b42d24a897905e6"
+    },
+    {
+      "id": "toast-expand.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.001,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-expand.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-expand.desktop.trace.json",
+      "source_sha256": "3f4593dfcab95bdb70ceb42d0ac8aab02a378e008e968856e43cbf5213ba3e56"
+    },
+    {
+      "id": "toast-collapse.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-collapse.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-collapse.desktop.trace.json",
+      "source_sha256": "14525db745cb69260b9b23e6d6502d716bf1e4e8a72e5f327ca79933284de590"
+    },
+    {
+      "id": "toast-enter.phone",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.005,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-enter.phone.trace.json",
+      "clone": "clone-screens/motion/toast-enter.phone.trace.json",
+      "source_sha256": "10e715ab129acd0a067ff9463c6b82ce3c3e78ebe887081eefacc7044745dc57"
+    },
+    {
+      "id": "toast-swipe-out.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 200,
+      "clone_duration_ms": 200,
+      "source": "screens/motion/toast-swipe-out.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-swipe-out.desktop.trace.json",
+      "source_sha256": "0fadf5763b03cdf663ab8209986d391a1348680fbe0128e0c8ceebdee54198f1"
+    },
+    {
+      "id": "toast-swipe-out.phone",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.007,
+      "easing_equal": true,
+      "source_duration_ms": 200,
+      "clone_duration_ms": 200,
+      "source": "screens/motion/toast-swipe-out.phone.trace.json",
+      "clone": "clone-screens/motion/toast-swipe-out.phone.trace.json",
+      "source_sha256": "33e8bd92ec9c4af395680669916df4ad852c32662e52b63a75f28bcf9cce1878"
+    },
+    {
+      "id": "action-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "d12bcf3f72401c7070a96d89ea565f1ffb39b46e52192b7baf0e766b63ee9516"
+    },
+    {
+      "id": "action-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "2258e6a4af99db3f26c26f3d645f26178c1b658ac459cdacf1a9edc29965001a"
+    },
+    {
+      "id": "close-btn-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "3ea3df495c39d388b166a9ec1cc3ea39b9b82cd78030dc0cbe854f7bc137fb64"
+    },
+    {
+      "id": "headless-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "6bc8b1155bd58ee8e69f781fd3ac7b2f5c32ebf80674e221da8d0a0d74f38a93"
+    },
+    {
+      "id": "close-btn-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "783d2b0709f07c77723ee3bc61d822f43fe34f501e03f17d995d6a5a53be628b"
+    },
+    {
+      "id": "headless-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "b7aa88f08c5be8d5fae6a874a4356a646a66f4892aaa6121532acda95966d8ad"
+    },
+    {
+      "id": "toast-stack-metrics.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "1e35d349fcc919192a06507b3d7567042f1bf5d43e9de35e9d115bb828bf1dc8"
+    },
+    {
+      "id": "toast-timer-pause.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "f8a53417a8bdece3eee65307f5849e2212cb880a8a5f9adfce32b9c15cc4db1d"
+    },
+    {
+      "id": "toast-timer-resumed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "172a139702248c406bc886f05e2735f18aabb821779d847417a821691ccb749a"
+    },
+    {
+      "id": "toast-stack-metrics.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "dac9931c68fe471445266ed4da97fc004e2dd0a0bed54e20ec864ed5dd748c5c"
+    },
+    {
+      "id": "swipe-down-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "a83eb039bf2387ab5a642d0506649ada6f7b62ed406d1c469f26c7f5cecaf7f6"
+    },
+    {
+      "id": "swipe-right-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "d521150af0c8a88a93feee89137a7feb7d9afcaf47c30d116161d5a5b6bdab8b"
+    },
+    {
+      "id": "swipe-flick-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "bc12252f6bddd67ac5e5f3370b56334e9c18c687d611dfab402f4354cdb7694d"
+    },
+    {
+      "id": "swipe-cancel-kept.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "cf4826011213ea077d4467f4ccd9e9c2f7c473e8650aecc2495bb7a5a860b4f0"
+    },
+    {
+      "id": "toast-swipe-behaviors.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "718241cfa2971bff1fc386e4c5ea865246a0dc65d1e6a83adc915a02435d13b4"
+    },
+    {
+      "id": "toast-hotkey.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "af3ad374b0aef7dde222b1b38f55267aa9d0bbc716d429ce09e88f4d574bbd93"
+    },
+    {
+      "id": "toast-hotkey-escape.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "9986a8d59c66a32171efccf70ca14c18a292a2c3aedd0b99da6f6675df594e5f"
+    },
+    {
+      "id": "swipe-down-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "32420812d23d1a11c28929a096fe867ade83da9c612e8dbac6e2a1f133014e09"
+    },
+    {
+      "id": "swipe-right-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "a47b976013f60e814e1df524d0e7dedcf80705dbfd3469cc323a70edb46af6db"
+    },
+    {
+      "id": "swipe-flick-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "57df9dee4d7dc5a01437bdd65f0a6d42264db95cdf4e85ab8023e424e75f16c8"
+    },
+    {
+      "id": "swipe-cancel-kept.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": [],
+      "source_sha256": "628ec31c9a4ae402df651f37e4efa6ac1a65ca7b5f1e8666be8a87e78adf49bb"
+    },
+    {
+      "id": "home.enrollment-for-ai-for-ui-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "d5d7170949c4fe48e05c9a056c888f550aaf450cea81c1757641c2f0f1aeceb0"
+    },
+    {
+      "id": "home.3-days-left-to-enroll",
+      "type": "string",
+      "pass": false,
+      "reason": "not rendered in the clone's home.default.desktop, home.full.desktop, home.reduced-motion.desktop, toast.hero-default.desktop, toast.type-default.desktop, toast.type-description.desktop, toast.type-success.desktop, toast.type-info.desktop, toast.type-warning.desktop, toast.type-error.desktop, toast.type-action.desktop, toast.type-promise-loading.desktop, toast.type-promise-success.desktop, toast.type-custom.desktop, toast.pos-top-left.desktop, toast.pos-top-center.desktop, toast.pos-top-right.desktop, toast.pos-bottom-left.desktop, toast.pos-bottom-center.desktop, toast.pos-bottom-right.desktop, toast.rich-success.desktop, toast.rich-error.desktop, toast.rich-info.desktop, toast.rich-warning.desktop, toast.close-button.desktop, toast.headless.desktop, toast.stack-collapsed.desktop, toast.stack-expanded.desktop, toast.expand-prop.desktop"
+    },
+    {
+      "id": "home.product",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "22fe6af7d9ad2b78842e207a170badfc6b78e960c2356e6e02af62a7923b4540"
+    },
+    {
+      "id": "home.an-opinionated-toast-component-for",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "d5fa0c1deee0a078451226b39ddcbd2ef39d7d9d88c231b1e87dbe65be665ea8"
+    },
+    {
+      "id": "home.render-a-toast",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "cab43af5fa80c98b17024a2aabfcb7b652c981b301884ec8e7834f7d560be5c6"
+    },
+    {
+      "id": "home.github",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "6a55726e4242cff52451c101ae2e898e0a4add855f20cd65779cf69705da9ba0"
+    },
+    {
+      "id": "home.documentation",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "efc37cac61f95c77ff2b8ba23e9906036ae0ec0e0873b5396c6978eb4792cdda"
+    },
+    {
+      "id": "home.installation",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "9a59c908a5cac6c57d30053ba06d31564b6718e9cf7233d521f2a5ac45621cd6"
+    },
+    {
+      "id": "home.npm-install-product",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "af19462d831b6b829c17d8f1e7243c6ba8e917dec78f1b14d3e1170a7176ebb2"
+    },
+    {
+      "id": "home.usage",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "68bff5a31e05bb37fc4d11bd7db9beaeb54d8c08988b1b6d62c5a39c1c2b5cb9"
+    },
+    {
+      "id": "home.render-the-toaster-in-the",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "27a3cf2d4878207dc5fa6297f48ae978c099ca41a15f9855a213c881a397dea9"
+    },
+    {
+      "id": "home.import",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "60b9e79f865e0632685d726b2c4d1d4886a3e7921ea5737c72b0ede826398ee4"
+    },
+    {
+      "id": "home.text",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "091d933777aed0037de5a845530b2d326745e9ab4cd5fb7f95e5a4e4fb54faa7"
+    },
+    {
+      "id": "home.toaster",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "18a2ce51bd506c26da77a627c337a9256b7dae90035709a329cc9f8a4ad6248f"
+    },
+    {
+      "id": "home.text-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4ee7c31a2d937e82d66543a3faeecfdb4db0339bec6c9fec2d40849d0d15aeef"
+    },
+    {
+      "id": "home.toast",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "20ba1205ee7cfa6cb92623c57d7fa444ade4d57f5452de2547c5daa9814afda3"
+    },
+    {
+      "id": "home.text-3",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "31724b70cef6b82c5dee93d475e4f647f1f03518312a689fab6eec56d7d7ea34"
+    },
+    {
+      "id": "home.from",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "f85e63fd234b3910858ce4241216e278bc971dcb371f0f568b67fba942274c70"
+    },
+    {
+      "id": "home.product-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "48969b57b1f81d4e399d19c53233c7aa2b679a89cd638952b72be5877d495898"
+    },
+    {
+      "id": "home.text-4",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "fdb91802d9d14d8932d5eec3cdfa2376d8a3fe6652e22af4b1b8fe96f9be0e6c"
+    },
+    {
+      "id": "home.function",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "bf00bff3e0748a976fec6ee0ae604af80119bd5eece54d206a4923f7560ae154"
+    },
+    {
+      "id": "home.app",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "9f8034b62a4c5edd6ba065aca7602a252d0d01f194e5f8999cc890a03149dfb5"
+    },
+    {
+      "id": "home.text-5",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "c10d88214c62b0d40aa20606059449f862d93f53bd1e278817bc930eebd8f7b5"
+    },
+    {
+      "id": "home.text-6",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "af7140d17c9101ab629c97c1f3ca20df75b16b9034375fb299be78bdff4cc3dd"
+    },
+    {
+      "id": "home.return",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "8682f14a632c1a4d73c738c76529a5578040ced494a23c66d079618e7504c2f6"
+    },
+    {
+      "id": "home.text-7",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "d0c8337639de24818529c7f701d741257403ca67a08cc29ee2b62cf472611128"
+    },
+    {
+      "id": "home.div",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "ed9891dbb027fa912fd33a3441c82e6af0f1269e24271fd01a89d2bb09cab658"
+    },
+    {
+      "id": "home.text-8",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "865ebf8f2917925c2bf919f210ef9e294f61eedadc97d95bf067add021432eb7"
+    },
+    {
+      "id": "home.text-9",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1bb62c8e55a4758f7d42603bd21c9a8bac83603be0f7d65ffc3ce3fe605110f4"
+    },
+    {
+      "id": "home.button",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "da9392557429914a2706972eda70b3c0550a8f8afeea5778f0b6855480457ea4"
+    },
+    {
+      "id": "home.onclick",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "092c58457a05900440012f156fa24ebcbce5b8d6dd434457e79aa6f8598ce8d6"
+    },
+    {
+      "id": "home.text-10",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2e0bafe8328ca635db53e491c23237af31c9c300b5f3d7bc2b395631ad451515"
+    },
+    {
+      "id": "home.text-11",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "84f88d91d2f7179ec109ee873e6953eaf80001211d7197ab10b335d4856d62dc"
+    },
+    {
+      "id": "home.my-first-toast",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "835ff661addd3868dc8c597f65513dd7d36e6e2a5e50d76ac1b60178285f7273"
+    },
+    {
+      "id": "home.give-me-a-toast",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "0831d2790a4ffbf60fcbaf5ce849bef1442bc447604e1ff96ba3d0f3ec7bbdae"
+    },
+    {
+      "id": "home.text-12",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "0bf1e23098f38bdaefba54fa51044b4830fddaba5b0d5476fe4a7581d9885874"
+    },
+    {
+      "id": "home.types",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "20ca72a65a2dbb184719c336622d2ced11cfa2410fffdd7a4dd2e0cca42b59d8"
+    },
+    {
+      "id": "home.you-can-customize-the-type",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "9e400eec03294be35415ffa54d903422cd94f8fef21d6b7a9b44a588719a3f6d"
+    },
+    {
+      "id": "home.default",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "227c1eec53f387d80882acb5331b45d67b939c15ea700e316f92d8dd1b906cf3"
+    },
+    {
+      "id": "home.description",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "72c39e7105562891f930ad3c4823303e83462fa67eadd8b0883d202a16b6f0e6"
+    },
+    {
+      "id": "home.success",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "779018f84ff4b51f5b05ed137bcbea8b17d4c69d7149f6b5d5a3e4508a71de87"
+    },
+    {
+      "id": "home.info",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "13fa551217a54d57528f5b94439886f54ea94dde7c36041cc7c5f1c74e485029"
+    },
+    {
+      "id": "home.warning",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "ff4641d3cc191a7363224736767b9f068130b9aa1f4984876044c12bdcecc02b"
+    },
+    {
+      "id": "home.error",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "85ae1190a0362d59de64e37b960072cc06086e1f7d1ebea75a171a4f37e12680"
+    },
+    {
+      "id": "home.action",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "80a493a06abd856c8cdd6d012aa815c966997ee7512155e97462164bfb7a3af9"
+    },
+    {
+      "id": "home.promise",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "28ef8167f30e637296c89fb89ba4d911871853c8357c1ce82d3feb3f5312e706"
+    },
+    {
+      "id": "home.custom",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1faf5bee32c9dd546b0103b260c4f9d66220db8d12a419d7861ed2708bffa9d2"
+    },
+    {
+      "id": "home.event-has-been-created",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "cc4c057fd1f6c06f346c1bdd7ccfe7b428dd5be01a31e0b365b744a7275c91ed"
+    },
+    {
+      "id": "home.position",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "02c39544fb08211b54c948de437822e94d55fdd108d1fbbd20ca966af6f897b5"
+    },
+    {
+      "id": "home.swipe-direction-changes-depending-on",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "0be79b0f36e7cd22058dd6fe086840593b1497f25581fb7ed2734bd542a52923"
+    },
+    {
+      "id": "home.top-left",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "e6ce33cb2ec3e90bc876ed443772bd4125975c022c28244b367010f54ca14e9e"
+    },
+    {
+      "id": "home.top-center",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4beeac35818bd29183a161da07cf804318f04b39f2162c37299ba1681701fd3c"
+    },
+    {
+      "id": "home.top-right",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "490bc7c99f03506933bf720cdbb02c6a30c5c37f394714085dd7e3769ff1a28e"
+    },
+    {
+      "id": "home.bottom-left",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "795ca56816f5e38b07e61723d03e6cd549b09dccc6f0e37e3e7487a646fb98f8"
+    },
+    {
+      "id": "home.bottom-center",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1e90ea0d8f5f7ec4c57538aa897036346377c944c72d666df27a5b75a0895930"
+    },
+    {
+      "id": "home.bottom-right",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2e66a1e359744a62c40c241eb7b8413f99de3f9d61f30c64af805e72fbaa28f3"
+    },
+    {
+      "id": "home.position-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1c2b6c10a12b7946a05041bf09c773f7495bffdf085bb787b7980c16d0c404b6"
+    },
+    {
+      "id": "home.text-13",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "f361573ecabbedb6575c41deb639db11da400c84a6fd616943e2f5a88f3b4d33"
+    },
+    {
+      "id": "home.expand",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2ce09ed36d77d8ee332cf11c86591afcf6fcb05f7fad22cc5e44b15885c9463a"
+    },
+    {
+      "id": "home.you-can-change-the-amount",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4573878cdccb0c7c10ace88c984b8c4af33b15433a425a51fb117683b8eb1db9"
+    },
+    {
+      "id": "home.visibletoasts",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4742585b9869c9301c8ba42e738c7e2f1ffa460636e3115dab79127fdc86d43b"
+    },
+    {
+      "id": "home.expand-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "b6ef9379266c99d8cdab4f7da5227b65dd346c41744721edeedfdaec45c6166c"
+    },
+    {
+      "id": "home.false",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "c43f28342abe7a014eb973fcff95d32f1a7d983e5014bd7dc3bb8716fa3063b3"
+    },
+    {
+      "id": "home.other",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "cd79ba20a85df4317e4773dcc841db54237f2d8e16202a0ece0d6bf9860a369d"
+    },
+    {
+      "id": "home.rich-colors-success",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4676602771344226d0d80f07c2c20387a9cdfbf73ed90e19f5d953c26f2324e5"
+    },
+    {
+      "id": "home.rich-colors-error",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "ac13529326406acd5d3830b9e55571518dd00d19a9ba2ed04aa5a201422234b9"
+    },
+    {
+      "id": "home.rich-colors-info",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "bb029a6da77ef623a9105cb23aadeceb97623dde845c157e2f6ad34659b90414"
+    },
+    {
+      "id": "home.rich-colors-warning",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "35e409c5084e6bbc952bb362ad0bf4062b964fa31cf798afb3f69e5522e6e835"
+    },
+    {
+      "id": "home.close-button",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1e8e1591b6eb55fbe8ba6bced6dd5170dc4713774c8ffaa62161a6e4bb16f19e"
+    },
+    {
+      "id": "home.headless",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2204b283142bfc33ec56b1e18afaff71f5d260e5bbdaf110f0fe2afdbfa282db"
+    },
+    {
+      "id": "home.text-14",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "abb011434aa20ede59aabef7164e0f355e323abc73211bba0437ee9d286ec8bc"
+    },
+    {
+      "id": "home.success-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "043021f808ff97af42361eda10865abb67099f8c2aa2eb1aace6bf9942b54017"
+    },
+    {
+      "id": "home.richcolors",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "e3d4d59c593ed1ae6e746d5ebe9137e41a372fd3a8780c492b8e9827a5c4e469"
+    },
+    {
+      "id": "home.want-to-learn-how-to",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "00f08e919d92c96cb0c04b39ae9351ead7212d76433f50c8234b65f11869b56d"
+    },
+    {
+      "id": "home.i-created-a-course-that",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "218b42c0bcc9f50fc592910cb8652647323c33e1f75a82e8415f92efe19f7712"
+    },
+    {
+      "id": "home.check-out-my-animations-course",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "7f42ff6be9c334c664e01019ebd6092eeff1a920f38f8236f17ac19818183889"
+    },
+    {
+      "id": "home.by",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "d82ad37eaa40a36422128d546b29f60f2acafb3a574b3e4eeb0bc05af8ea9172"
+    },
+    {
+      "id": "home.emil-kowalski",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "b7fd3ffd05336c4807d33e98b0f74883658211ad6e4385aad159b08c8a22d454"
+    },
+    {
+      "id": "home.text-15",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "7a6538ba6df590abdd314d635977f41237e577d594f13006150130f5a7748997"
+    },
+    {
+      "id": "toast.event-has-been-created",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "bdad7aa6383852894d9324bcfca833ea0c586adfe5ddfa3c9d72eb2a778ee7f0"
+    },
+    {
+      "id": "toast.message",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "fd7c44c9049e395ae600e117b0ef61bc278356f4c5002d05945d938613afff3b"
+    },
+    {
+      "id": "toast.description",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "7c8996f55cff1aa63264ab4d0937f843b346453e604abb90493fdd5a49f1d163"
+    },
+    {
+      "id": "toast.text",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "20b0d43f19a47f9150b3640f16ea22d3a7f9d7476e329315babcfc24f607b967"
+    },
+    {
+      "id": "toast.monday-january-3rd-at-6",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "a7d4cd19e37e1da14bc7a73ae1ff008c8f2b8d701fda7adb54c278f5fc498821"
+    },
+    {
+      "id": "toast.monday-january-3rd-at-6-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "357578e1153220f542df98e888c72b7916fe80d8a9268d7438be9d3cfcbfa94b"
+    },
+    {
+      "id": "toast.info",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "535f0f0a652984faaffd9f5e576b75757488b9ed8bbc45bbb960acd3cda8c1f9"
+    },
+    {
+      "id": "toast.be-at-the-area-10",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "6c1f687d79b0546f4e25bb3c030244cfd05cad9080d0010341782c4704da2a24"
+    },
+    {
+      "id": "toast.be-at-the-area-10-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "8b8418c1c05ef82519a845b26757489e71aba0e401b45f90f308b72aa73d41a7"
+    },
+    {
+      "id": "toast.warning",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "20703c6c5191b9f34032b185a2b05a22a6800d3bc6de9e58cb9f9e2df1b1a420"
+    },
+    {
+      "id": "toast.event-start-time-cannot-be",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2ca5aff53afff97152cb5e2548c234e86e9b8d8f4e5553e1878178897044e89d"
+    },
+    {
+      "id": "toast.event-start-time-cannot-be-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "046232599275c0fd0a0cbe529737b700986490789c491613a63653c028c51e56"
+    },
+    {
+      "id": "toast.error",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "de42e3bd1dd9b7892583e1aa43b17188e1fb90493268c854f9ee9c0f5c86fdd4"
+    },
+    {
+      "id": "toast.event-has-not-been-created",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "ecdf926ea89f0bc7ad1a55e817a4538f74e3758c51b9f515e23cca060247e9cb"
+    },
+    {
+      "id": "toast.event-has-not-been-created-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "dbddfabe63e24c475094fc3a83fed2c8e4891446e4cc867fc3680893849e8ae7"
+    },
+    {
+      "id": "toast.action",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "0fc38759b02a2319fd935c560a20f6860ee232d7ddeba6f0c0a25e9df510fa76"
+    },
+    {
+      "id": "toast.label",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "38c182f14e461c7c57dd94190c98934ad571f828b702e201af1b399e5175c30b"
+    },
+    {
+      "id": "toast.undo",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4c5abc8321518b90cb5c070b499cd83c48825692b4bf8d3705d1107efe2d06db"
+    },
+    {
+      "id": "toast.console",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "fa4caa16dad22e2d016dc38023de46c390e9156d6892001bf8183687fcdd6536"
+    },
+    {
+      "id": "toast.log",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "2c37165cd66b09f10813bde9c810664b79015c895fa59ca21a7e32b39f629f07"
+    },
+    {
+      "id": "toast.undo-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "6e74f0e19cff6cb674de540b6f18893ee477e578e532fe11d9c1dffdbdbe1fb0"
+    },
+    {
+      "id": "toast.const",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "10ccfd297db4d7d46b4c40510242f7a21e91f42a23163aa192b1acf95403b5ce"
+    },
+    {
+      "id": "toast.promise",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "dca8c6f9d5669a6d1f229d58cfdf6238f64ba037753ca099c73880276b3065dc"
+    },
+    {
+      "id": "toast.new",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "edeed2d8c553f7eff6f0518af724aa2a797c1d6a42da80069467a60a0a6d6175"
+    },
+    {
+      "id": "toast.resolve",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "66dd6b11e73d42bb8fe7812351eb5592632a7b341478d1a7a25a37de8f7a7f6d"
+    },
+    {
+      "id": "toast.settimeout",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "cda33d588e23353160a78d46251e7b3dc12af67e73f28ebd7cbbdabd708018e5"
+    },
+    {
+      "id": "toast.name",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "87584eb5922309a24114ef18b3cd68880cbaa28970aea9b1434851c60de40738"
+    },
+    {
+      "id": "toast.product",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "1155937cfdb130681ccc06344594410ea2ce5b2dbc674220c0e7179c2bac4fcc"
+    },
+    {
+      "id": "toast.2000",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "63aa453f5f27e953a50562afd4303dae484d79349453655fc8d08675b884fa40"
+    },
+    {
+      "id": "toast.text-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "43312623ad7f33c6a4e491fd597683c372d1f3ed4e4c5fc9b206ab8173bfd91d"
+    },
+    {
+      "id": "toast.loading",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "3b1d41e294f09b9f3c1286bce41f6f1d92f4543da38d8e68c27d1dd76b73b02f"
+    },
+    {
+      "id": "toast.loading-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "6c4ebd46fd2ebbc1091ec67442f6c363dc4423d61bb61738d877c6f667afe5f5"
+    },
+    {
+      "id": "toast.data",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "06f762b55de626703bc728c2626658202913cc809a434518bc61591caf31af13"
+    },
+    {
+      "id": "toast.text-3",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4ec50a9f6aaa824c3311d14157cb308c7ccf441b052bf59833f5d9673b3438fa"
+    },
+    {
+      "id": "toast.text-4",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "92f02e3bc6e6187bf7e4f7a8899f3e44e49f9c18c42131a2970cb45b193e17d0"
+    },
+    {
+      "id": "toast.toast-has-been-added",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "10a9047404ca037620a30fd7a340181cfc9e593f8262efcf114133c3becb225e"
+    },
+    {
+      "id": "toast.error-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "f93517e477e715cd8355470a60329bba8980a1ef855643e1cbc2142d5662f1b7"
+    },
+    {
+      "id": "toast.loading-3",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4f37a0c359e0437f9a9c879f5a6528197aa89f02844f697ecce5d54a72c6f704"
+    },
+    {
+      "id": "toast.product-toast-has-been-added",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "c66d1f6a13a400e24fb801401ab62f3adac8bfa55f156701ada22373ea53dad9"
+    },
+    {
+      "id": "toast.a-custom-toast-with-default",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "a2488baffd8f54280718c17d6e1c740f9c264a53eca334297c6e9515175e6cd2"
+    },
+    {
+      "id": "toast.closebutton",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "d2f9bf658ab5f0e20b4c5f92b6f51181d7eaf25e7a739578d14a577de8e4e821"
+    },
+    {
+      "id": "toast.custom",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "3be3e61f11168f32d4ecd112755ff4ded22f05d0d824efaa171de52a3fb2361a"
+    },
+    {
+      "id": "toast.t",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "41e7a21a205997460505f8ffb28400ed568745d976c4384648d595e82e38b8b4"
+    },
+    {
+      "id": "toast.h1",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "456c3d70f63b4b900aa74a1a1b1972c833d9c2bb150318e35de810c2e9f50f1d"
+    },
+    {
+      "id": "toast.custom-toast",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "7fd25907f735947338a6bbbedc509dc6678599ecc55519e32cb2b9ff1335f6c4"
+    },
+    {
+      "id": "toast.dismiss",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "de375b82f8f880f5825ac8e1a431a103096c59fe03f52cae37bb285732cfbfe1"
+    },
+    {
+      "id": "toast.dismiss-2",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "9764a2141f7d6f346c7883684b0f35619f7579f5b9936361d7a1b1799cb56867"
+    },
+    {
+      "id": "toast.event-created",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "4822293bc24533228a9124a8f01e7c8aabef46d3182c8d9b36ee64ae9e6e0712"
+    },
+    {
+      "id": "toast.today-at-4-00pm-louvre",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "a2a104ccaa32bd1259d3997013704bb2c9d86a641fbcaee969052887560fe257"
+    },
+    {
+      "id": "toast.true",
+      "type": "string",
+      "pass": true,
+      "source_sha256": "7297edc6303631342d3a1ef94bba5f02b80ca16b7374d61655ba15f5e1115421"
+    },
+    {
+      "id": "color.ground",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "176b933cd48c166fbba8250f0afbb6ea6583cedb3cc30978fa7252fe92df8a29"
+    },
+    {
+      "id": "color.surface",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "140330b6bae9fd8fbf439bab94779aa7dd8fd45f2dd42a75120c9871ece3e140"
+    },
+    {
+      "id": "color.surface-hover",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "d96213e8be2d84b14b4a3634744497357e05eaad32e24804a8c9828dc0ca345b"
+    },
+    {
+      "id": "color.surface-active",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3c1d0899a572999ec7606c6af5fc8de39acf7468fdeaa139d133c68f5772b64d"
+    },
+    {
+      "id": "color.surface-code",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8ceaa35fc12ed2812c38aa5b11e6ebc462b7ee6bc5a070f65405cac6369e6e8b"
+    },
+    {
+      "id": "color.surface-sheen",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "c82d3e0cde3e0d31a75ba233fec5c722bbe65c79abe52e1733a2c9bcb6569bea"
+    },
+    {
+      "id": "color.surface-sheen-hover",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "132bbd38b1cf78db27d54b2c900893421f540362d0015f54466d7b90aabf696d"
+    },
+    {
+      "id": "color.ink",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3548ac90c80628600b7a26a26ae88edf53715674a03dd9960b319278e5f57173"
+    },
+    {
+      "id": "color.ink-banner",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8ba1becaadaac3b5de43674f166939bed5ce9526de68fa5edbda6b62482b8f67"
+    },
+    {
+      "id": "color.ink-hover",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "08b4b05587a2cf16867d47db4db371799ad349d4d8557ec42e7efea431801869"
+    },
+    {
+      "id": "color.ink-description",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "e12eadbce3ab3d1b07f655537d45f1d3dffe190c39495380548312bcc5100ac2"
+    },
+    {
+      "id": "color.ink-muted",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "4ffd1bea96f0a9caf0fcc6383a9a4ed0347941f6fc51bec6e3380a9460ca7ea1"
+    },
+    {
+      "id": "color.ink-subtle",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8d55dd7e8807f0a6f1c91b6982e9d06c34ee17b752ab5d0a8b76ec74b175a9db"
+    },
+    {
+      "id": "color.ink-underline",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "88b3e63d3a5a9fc0af3b5be18a513f9e1aeb14b4bf699d805f31891844bb739e"
+    },
+    {
+      "id": "color.ink-on-dark",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "140330b6bae9fd8fbf439bab94779aa7dd8fd45f2dd42a75120c9871ece3e140"
+    },
+    {
+      "id": "color.line",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3c1d0899a572999ec7606c6af5fc8de39acf7468fdeaa139d133c68f5772b64d"
+    },
+    {
+      "id": "color.line-control",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8ceaa35fc12ed2812c38aa5b11e6ebc462b7ee6bc5a070f65405cac6369e6e8b"
+    },
+    {
+      "id": "color.line-banner",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8c0e1278a934812bb132393fb066d4ed3b31d074daf572ceb38bd8555e3712f1"
+    },
+    {
+      "id": "color.line-active",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "32cd445914de5d118ed2a82908ebcf296a047d717b0af54523ccbf5bcda36332"
+    },
+    {
+      "id": "color.line-close-hover",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "132bbd38b1cf78db27d54b2c900893421f540362d0015f54466d7b90aabf696d"
+    },
+    {
+      "id": "color.cancel-bg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "40276d2d07acbb780e6a3f577b3f55928e2a8e78ea29e97fa8d25cb9f0475e66"
+    },
+    {
+      "id": "color.banner-close-hover",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "9bd9f68e22cd7570a85801950bddd2e83eff77609ac92cdc29cd87d285ab4a04"
+    },
+    {
+      "id": "color.success-bg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "a75ded4538da2b075718dce2e31c0d07f128a77f9b6131935a4fdd3da7673dc1"
+    },
+    {
+      "id": "color.success-border",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "ef795566191e796e3bc7f6e17d56f0f50c390149aa9e911059565f003884620b"
+    },
+    {
+      "id": "color.success-ink",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "35334d0423f2c9ff1d3de2ad094d4f6515ced45ddd4d10969d90be07c7f34f96"
+    },
+    {
+      "id": "color.info-bg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "6723e117b88cb888f52d7e897c52f890d2be265d736f8f9c1f756a26fc1287da"
+    },
+    {
+      "id": "color.info-border",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "9e03893e51e431f7e7084c2f0c3a4d75aa955cc187616b196ff77e9c7d6fc22b"
+    },
+    {
+      "id": "color.info-ink",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "1213fad1242c825d5de75c894319afc776702aa207072fc7bc507fa8386f21e2"
+    },
+    {
+      "id": "color.warning-bg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "aa9b54aebf1d8fee184e8106ec9aaf642beecef46a1bd9bbbd652bbc85fb8ef9"
+    },
+    {
+      "id": "color.warning-border",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "7b91c0d44fb7674c116a0b30b02f2c32cd4e1c569270bfaa20a18724716967d4"
+    },
+    {
+      "id": "color.warning-ink",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "57f54d7ab5321285258d647078a7f7693c7c68d2e78c1d6611fecea251bc73f7"
+    },
+    {
+      "id": "color.error-bg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "d4706e6503b63ced0aaff45333d3adba623951e9cd502124118607e75ee7bad0"
+    },
+    {
+      "id": "color.error-border",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "656f0f02144eabc9130583d80c37698db84b85a099c275493316c4716f35547f"
+    },
+    {
+      "id": "color.error-ink",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "70b1fa8e0239e19652b04c25f9a04ffa2c179ff4c268de6c16a21af02c49715e"
+    },
+    {
+      "id": "font.sans",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "6ed4a76f9d821f9bb2e12391f59f298a4cf12486fe205af654ea6439de9886b5"
+    },
+    {
+      "id": "font.mono",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "e55b0de435ef7d6382f325f1fa5798e27c107ad39f29538a285867ba73acce53"
+    },
+    {
+      "id": "type.display",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "97d958f65a4116507cae2afec1b8571ef811aff16867b1af6fa434d883ee8001"
+    },
+    {
+      "id": "type.lead",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "ccff0ddf3202b6a47ba975c0ad1fdf50f5cdbcc227023e67549c0dd22f83303a"
+    },
+    {
+      "id": "type.section-heading",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "f4ca767982a921d1744b89cf709c5359e22322246b119e9e9a8c9b591d09d781"
+    },
+    {
+      "id": "type.body",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "2a02d5f885e09b6e6a26e004e418496fbc73da696d4a68e6111276f39a5a4a34"
+    },
+    {
+      "id": "type.banner",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "bd8797bb38d4252faae881fbdf71034056f6b86b7e3b384eb754073d7a63cf9b"
+    },
+    {
+      "id": "type.cta",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "522cbf4d1ee0fda2f8fe37041ad25fe781f7bfc6de7417b8c6ecb6ce4a052a62"
+    },
+    {
+      "id": "type.control",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "594ed5fed0495b89000db05abbac907d95b535033aba80710a7f63b3b6c42223"
+    },
+    {
+      "id": "type.code",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "bd2302a14d596b7c57777fb16146baf039b9dabfefd383b79e918ce337db4072"
+    },
+    {
+      "id": "type.action",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "f066f522d841e3c70404e13608cbcefd27bfa7be835eb84a847cd2486effb1a8"
+    },
+    {
+      "id": "radius.action",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "904ae70dfd6497ad98252b0875637c104b8b38b732fd7b4e47520e9b0f54bab3"
+    },
+    {
+      "id": "radius.copy",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3e43bd6ec1d0a4ea9b035e4370165f2c78095e423f825ed82e2657e9934be702"
+    },
+    {
+      "id": "radius.control",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "763fb2cea16c654421798af37db8a99b70f1a84ad853ce3041c97e4254bad673"
+    },
+    {
+      "id": "radius.card",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8d91daac4d51a989722a425cce25717063bb4452516d0956c0d238dc000e4779"
+    },
+    {
+      "id": "radius.round",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "2dc31d5581741f83920721a454b0c1989a7e6554ac4dda25455686e4baa3b371"
+    },
+    {
+      "id": "space.unit",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "904ae70dfd6497ad98252b0875637c104b8b38b732fd7b4e47520e9b0f54bab3"
+    },
+    {
+      "id": "space.xxs",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "1c73ffaa7a3af6037da0898ccac7a888666710f68a03fee9a03fed2a74b5c095"
+    },
+    {
+      "id": "space.xs",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "904ae70dfd6497ad98252b0875637c104b8b38b732fd7b4e47520e9b0f54bab3"
+    },
+    {
+      "id": "space.sm",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "763fb2cea16c654421798af37db8a99b70f1a84ad853ce3041c97e4254bad673"
+    },
+    {
+      "id": "space.md",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8d91daac4d51a989722a425cce25717063bb4452516d0956c0d238dc000e4779"
+    },
+    {
+      "id": "space.lg",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "c109c670febbc194603b516caf3b31030b552d5875ee65b581288105c5e65452"
+    },
+    {
+      "id": "space.stack-gap",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "5baddb23c74dfeea3b86cd289cd42046e7432ef4f4eacfacd098dbb21bcdb2f3"
+    },
+    {
+      "id": "space.xl",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "283be87adc33c13cf3dc16dfe9067d83a087f9734ff8c16b7612f12f36346230"
+    },
+    {
+      "id": "space.2xl",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "261f98fae146657a7daf47a0f7f99313d346a1bf8b650513f755dda414c55fcf"
+    },
+    {
+      "id": "space.cta-x",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "4f1498dc5b2e130de43fad8ac9f2ee8d2f97cf5a84388e4108921c181bded1c7"
+    },
+    {
+      "id": "space.edge",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "7644abfa51600adf8f88c04a89bb28ff11b7ab8aeb458dc1ee89b8df438abeed"
+    },
+    {
+      "id": "space.section",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "cd6279f34d93a2ff3bb12045e20b96b874a6dafce4220644987676d549d41524"
+    },
+    {
+      "id": "space.hero-to-content",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3363b9703fa8c2643316d0e9d6e53039cf9295d90e8b03b4bbdd57882099b32a"
+    },
+    {
+      "id": "space.page-top",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "cd0700be0be166d9e70ea9b521947b6f4464c8ebc96e5fe2d5dfa492ca2031a0"
+    },
+    {
+      "id": "space.footer-top",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "8b0485ec5ccc8c21a5c185574cc503319cfdf43da6297b0d5d698f9140f85e8d"
+    },
+    {
+      "id": "border.hairline",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "e384aaa2063b4c20b8184565d0c87c0fea21c7d9a75b993fcba2664918589164"
+    },
+    {
+      "id": "border.control",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "6a77ce607ec26f3b1e859c068a61390a95fe6b24c60ff418e729437e61e1b6d1"
+    },
+    {
+      "id": "border.banner",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "923a205ae1263d0c8532a78eb9722fb596a520e16f02bfc39377fa6e17a082e9"
+    },
+    {
+      "id": "border.active",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "60c3da837120ba094696d2e3f9d25599fc9eba93afabd4d7352db63e13c78096"
+    },
+    {
+      "id": "shadow.card",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3fef52f787318ef109dd9a0eb58b4569c77c278324d8ab1f3439ee2f356d4d93"
+    },
+    {
+      "id": "shadow.primary-ring",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "6b371c9601672b0337adc975abdf88e839a6efadfb3fa53f544827355734ded0"
+    },
+    {
+      "id": "shadow.button",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "f3d59c95f135290507ad4cab9bff5af0a3101ea3602da251fa126c7165d9bbdc"
+    },
+    {
+      "id": "shadow.button-focus",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "5d6b1fdc131ae0dffda9d7fc75c6b4a0811f64e6ae4c9a403ab181602b960327"
+    },
+    {
+      "id": "shadow.card-focus",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "a12f96dac525ed85d9a9a1fda6c09b6034866e9dddf56a97f9e2306f7fe8b794"
+    },
+    {
+      "id": "shadow.action-focus",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "53f81beca48be26a291ea8e10df33167c5a09c6590a7c02179091dfd45603775"
+    },
+    {
+      "id": "motion.enter",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "00ed9622b778f2e29f5803ff8c2c97222d5ee583344fde022e7a8c8c8fa078e9"
+    },
+    {
+      "id": "motion.exit-swipe",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "2f8ae720e62e4d2ad9206e2578c18940dfbc9624317f1406f137ad4fff65e869"
+    },
+    {
+      "id": "motion.exit-back",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "b7b54b9be14ef26429c89b2d653e024b5d7dbb4128825175a005355b4c75eb56"
+    },
+    {
+      "id": "motion.control",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "baf970ce56ac1a686555d36149a73c14198807fe34eb7e5703906daaea5294c8"
+    },
+    {
+      "id": "motion.fast",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "49d0f980340bedb1f6b9ff76edfbb4ddae1eee06a7da8ef58b74252510c2cfea"
+    },
+    {
+      "id": "motion.icon-fade",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "3a3af978046c485aec87ade29079db61e1aa7da6f6ec0f2a371242ce1654a064"
+    },
+    {
+      "id": "motion.spinner",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "2cbfa7b667154642df8f33d0741ce351341822e2b922eaf63862533f383d5b2b"
+    },
+    {
+      "id": "motion.close-fade",
+      "type": "value",
+      "pass": true,
+      "source_sha256": "4f44564e0dbd625ab8b562c8625fa1c51393b5fa4e2a7b8b39c78e0e9c4ddbff"
+    }
+  ],
+  "missing": {
+    "clone": [],
+    "source": []
+  },
+  "summary": {
+    "pass": 300,
+    "fail": 1,
+    "missing": 0
+  }
+}

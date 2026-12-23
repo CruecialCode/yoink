@@ -1,0 +1,12 @@
+top-left {"pos":"top-left","rect":[24,24,356,73.69],"active":["Default","top-left","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-left.source.desktop.png"} 
+    {"pos":"top-left","rect":[24,24,356,73.69],"active":["Default","top-left","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-left.clone.desktop.png"}
+top-center {"pos":"top-center","rect":[542,24,356,73.69],"active":["Default","top-center","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-center.source.desktop.png"} 
+    {"pos":"top-center","rect":[542,24,356,73.69],"active":["Default","top-center","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-center.clone.desktop.png"}
+top-right {"pos":"top-right","rect":[1060,24,356,73.69],"active":["Default","top-right","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-right.source.desktop.png"} 
+    {"pos":"top-right","rect":[1060,24,356,73.69],"active":["Default","top-right","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-top-right.clone.desktop.png"}
+bottom-left {"pos":"bottom-left","rect":[24,802.31,356,73.69],"active":["Default","bottom-left","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-left.source.desktop.png"} 
+    {"pos":"bottom-left","rect":[24,802.31,356,73.69],"active":["Default","bottom-left","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-left.clone.desktop.png"}
+bottom-center {"pos":"bottom-center","rect":[542,802.31,356,73.69],"active":["Default","bottom-center","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-center.source.desktop.png"} 
+    {"pos":"bottom-center","rect":[542,802.31,356,73.69],"active":["Default","bottom-center","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-center.clone.desktop.png"}
+bottom-right {"pos":"bottom-right","rect":[1060,802.31,356,73.69],"active":["Default","bottom-right","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-right.source.desktop.png"} 
+    {"pos":"bottom-right","rect":[1060,802.31,356,73.69],"active":["Default","bottom-right","Default"],"scrollY":1048,"shot":"parity/round-5/judge/pos-bottom-right.clone.desktop.png"}

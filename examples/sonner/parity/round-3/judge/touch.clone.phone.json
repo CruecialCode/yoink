@@ -1,0 +1,84 @@
+{
+  "rect": [
+    16,
+    754.296875,
+    358,
+    73.703125
+  ],
+  "held": {
+    "present": true,
+    "x": "0px",
+    "y": "30px",
+    "swiping": "true",
+    "swiped": "true",
+    "out": "false",
+    "left": 16,
+    "top": 784.3
+  },
+  "cancel120": {
+    "present": true,
+    "x": "0px",
+    "y": "0px",
+    "swiping": "false",
+    "swiped": "false",
+    "out": "false",
+    "left": 16,
+    "top": 772
+  },
+  "cancel1000": {
+    "present": true,
+    "x": "0px",
+    "y": "0px",
+    "swiping": "false",
+    "swiped": "false",
+    "out": "false",
+    "left": 16,
+    "top": 754.3
+  },
+  "cancel5500": {
+    "present": true,
+    "x": "0px",
+    "y": "0px",
+    "swiping": "false",
+    "swiped": "false",
+    "out": "false",
+    "left": 16,
+    "top": 754.3
+  },
+  "swipeHeld": {
+    "present": true,
+    "x": "0px",
+    "y": "70px",
+    "swiping": "true",
+    "swiped": "true",
+    "out": "false",
+    "left": 16,
+    "top": 824.3
+  },
+  "swipe60": {
+    "present": true,
+    "x": "0px",
+    "y": "70px",
+    "swiping": "false",
+    "swiped": "true",
+    "out": "true",
+    "left": 16,
+    "top": 843.5
+  },
+  "swipe460": {
+    "present": false
+  },
+  "sideHeld": {
+    "present": true,
+    "x": "80px",
+    "y": "0px",
+    "swiping": "true",
+    "swiped": "true",
+    "out": "false",
+    "left": 96,
+    "top": 754.3
+  },
+  "sideAfter": {
+    "present": false
+  }
+}

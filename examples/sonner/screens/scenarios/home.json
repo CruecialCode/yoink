@@ -1,0 +1,36 @@
+{
+  "id": "home",
+  "start": "/",
+  "viewports": ["desktop", "phone"],
+  "aliases": {
+    "toast": {"source": "[data-sonner-toast]", "clone": "[data-toast-item]"},
+    "hero-cta": {"source": "role=button[name='Render a toast']", "clone": "role=button[name='Render a toast']"},
+    "hero-github": {"source": "role=link[name='GitHub']", "clone": "role=link[name='GitHub']"},
+    "install-copy": {"source": "css=code button[aria-label='Copy code']", "clone": "css=code button[aria-label='Copy code']"}
+  },
+  "steps": [
+    {"do": "wait", "for": "text=Render a toast"},
+    {"do": "wait", "ms": 400},
+    {"do": "wait", "idle": true},
+    {"do": "shot", "screen": "home", "state": "default"},
+    {"do": "shot", "screen": "home", "state": "full", "full": true},
+    {"do": "hover", "on": "@hero-cta", "only": ["desktop"], "label": "hover primary Render a toast button"},
+    {"do": "wait", "ms": 250, "only": ["desktop"]},
+    {"do": "shot", "screen": "home", "state": "cta-hover", "clip": "@hero-cta", "pad": 20, "only": ["desktop"]},
+    {"do": "hover", "on": "@hero-github", "only": ["desktop"], "label": "hover secondary GitHub button for sheen"},
+    {"do": "wait", "ms": 250, "only": ["desktop"]},
+    {"do": "shot", "screen": "home", "state": "github-hover", "clip": "@hero-github", "pad": 20, "only": ["desktop"]},
+    {"do": "focus", "on": "@hero-cta", "only": ["desktop"], "label": "focus primary CTA"},
+    {"do": "key", "keys": "Tab", "only": ["desktop"], "label": "tab to GitHub button to show keyboard focus-visible ring"},
+    {"do": "wait", "ms": 150, "only": ["desktop"]},
+    {"do": "shot", "screen": "home", "state": "first-focus", "clip": "@hero-github", "pad": 24, "only": ["desktop"]},
+    {"do": "click", "on": "@install-copy", "only": ["desktop"], "label": "copy npm install command"},
+    {"do": "wait", "ms": 250, "only": ["desktop"]},
+    {"do": "shot", "screen": "home", "state": "install-copied", "clip": "@install-copy", "pad": 20, "only": ["desktop"]},
+    {"do": "emulate", "media": {"prefers-reduced-motion": "reduce"}, "only": ["desktop"]},
+    {"do": "click", "on": "@hero-cta", "only": ["desktop"], "label": "trigger toast under prefers-reduced-motion reduce"},
+    {"do": "wait", "for": "@toast", "only": ["desktop"]},
+    {"do": "wait", "ms": 150, "only": ["desktop"]},
+    {"do": "shot", "screen": "home", "state": "reduced-motion", "only": ["desktop"]}
+  ]
+}

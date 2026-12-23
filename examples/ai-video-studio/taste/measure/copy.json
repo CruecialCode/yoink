@@ -1,0 +1,970 @@
+{
+  "strings": [
+    {
+      "text": "Your browser does not support the video tag.",
+      "tag": "video",
+      "role": null,
+      "selector": "#hero > div > video"
+    },
+    {
+      "text": "MOJJU",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(1) > span"
+    },
+    {
+      "text": "Work",
+      "tag": "a",
+      "role": "link",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(2) > a:nth-of-type(1)"
+    },
+    {
+      "text": "Process",
+      "tag": "a",
+      "role": "link",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(2) > a:nth-of-type(2)"
+    },
+    {
+      "text": "Capabilities",
+      "tag": "a",
+      "role": "link",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(2) > a:nth-of-type(3)"
+    },
+    {
+      "text": "Team",
+      "tag": "a",
+      "role": "link",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(2) > a:nth-of-type(4)"
+    },
+    {
+      "text": "Contact",
+      "tag": "a",
+      "role": "link",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(2) > a:nth-of-type(5)"
+    },
+    {
+      "text": "Sound On",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(3) > div > div > span:nth-of-type(1)"
+    },
+    {
+      "text": "↗",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(3) > div > div > span:nth-of-type(2)"
+    },
+    {
+      "text": "Book a Call",
+      "tag": "button",
+      "role": "button",
+      "selector": "#hero > div > nav > div > div > div:nth-of-type(3) > button:nth-of-type(1)"
+    },
+    {
+      "text": "AI FILM",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > div:nth-of-type(2) > div > h1 > span:nth-of-type(1)"
+    },
+    {
+      "text": "PRODUCTION",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > div:nth-of-type(2) > div > h1 > span:nth-of-type(2)"
+    },
+    {
+      "text": "WITHOUT LIMITS",
+      "tag": "span",
+      "role": null,
+      "selector": "#hero > div > div:nth-of-type(2) > div > h1 > span:nth-of-type(3)"
+    },
+    {
+      "text": "Featured Work",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "Creative Productions",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(1) > h2 > span"
+    },
+    {
+      "text": "Our latest commercial for Hampton - exploring the lonely journey of startup founders and the power of community.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#portfolio > div > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Latest Project",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > span"
+    },
+    {
+      "text": "Commercial",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Client: Hampton",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span:nth-of-type(2)"
+    },
+    {
+      "text": "The Lonely Journey",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > h3"
+    },
+    {
+      "text": "A powerful commercial exploring the isolation that startup founders face and how joining Hampton's community can transform that journey. This piece captures the emotional weight of entrepreneurship and the relief that comes with finding your tribe.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > p"
+    },
+    {
+      "text": "Industry",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Community Platform",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Style",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Narrative Drama",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Tone",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Emotional Journey",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Format",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Digital Commercial",
+      "tag": "span",
+      "role": null,
+      "selector": "#portfolio > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Recognition & Achievement",
+      "tag": "span",
+      "role": null,
+      "selector": "#awards > div:nth-of-type(2) > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "Awards & Recognition",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "#awards > div:nth-of-type(2) > div:nth-of-type(1) > h2"
+    },
+    {
+      "text": "Celebrated excellence in AI-powered film production",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#awards > div:nth-of-type(2) > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Behind the Scenes",
+      "tag": "span",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "How We Create Magic",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(1) > h2"
+    },
+    {
+      "text": "Watch our process unfold frame by frame",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "● START",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(1) > div"
+    },
+    {
+      "text": "01",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Concept & Script",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Scene‑by‑scene draft with dialogues and time‑codes",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "02",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Look & Storyboard",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "AI engine selection and visual testing",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "03",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(4) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "AI Production",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(4) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Motion tests and multi-variant generation",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(4) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "04",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(5) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Post‑production",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(5) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "VFX, color grading, and audio mixing",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(5) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "05",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Master Delivery",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Multi-format export and secure transfer",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "● END",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(7) > div"
+    },
+    {
+      "text": "● START",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(8) > div"
+    },
+    {
+      "text": "01",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(9) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Concept & Script",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(9) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Scene‑by‑scene draft with dialogues and time‑codes",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(9) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "02",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Look & Storyboard",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "AI engine selection and visual testing",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "03",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(11) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "AI Production",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(11) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Motion tests and multi-variant generation",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(11) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "04",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(12) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Post‑production",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(12) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "VFX, color grading, and audio mixing",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(12) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "05",
+      "tag": "div",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(13) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Master Delivery",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(13) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Multi-format export and secure transfer",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(13) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "24 FPS",
+      "tag": "span",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > span"
+    },
+    {
+      "text": "5-7 Days",
+      "tag": "span",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(3) > span"
+    },
+    {
+      "text": "Cinema Quality",
+      "tag": "span",
+      "role": null,
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(5) > span"
+    },
+    {
+      "text": "A glimpse into our storyboard development process",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "\"Diverse scenarios, characters, and styles — all generated through our AI pipeline\"",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#about > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "Fresh from the Darkroom",
+      "tag": "span",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "What We Develop",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(1) > h2"
+    },
+    {
+      "text": "Developed with precision, delivered with passion",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Campaign & Ad Content",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Multi-platform video campaigns ready for every channel—YouTube, TikTok, Instagram, and beyond.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Brand Films & Stories",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Cinematic brand videos that capture your essence and connect with audiences on an emotional level.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Trailers & Promos",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "High-impact teasers that hook viewers instantly—perfect for launches, events, and announcements.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Short-Form Films",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Festival-ready mini-movies up to 5 minutes—ideal for investors, events, and premium content.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Animation & Motion",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Stylized animated content that explains complex ideas without needing live actors.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Social Content",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > h3"
+    },
+    {
+      "text": "Thumb-stopping vertical videos delivered in batches to keep your feed consistently engaging.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "MOJJU LAB",
+      "tag": "div",
+      "role": null,
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(5)"
+    },
+    {
+      "text": "Each piece is carefully developed in our creative darkroom, ensuring every detail captures the essence of your vision with precision and artistic flair.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#services > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > p"
+    },
+    {
+      "text": "Meet the Outlaws",
+      "tag": "span",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "These people are",
+      "tag": "span",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(1) > h2 > span:nth-of-type(1)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "span",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(1) > h2 > span:nth-of-type(2)"
+    },
+    {
+      "text": "Highly skilled and creatively dangerous",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#team > div > div > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Marcus 'The Pixel Bandit'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $8,500",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Notorious for stealing ordinary footage and transforming it into extraordinary visual experiences. Approach with caution - carries dangerous levels of creative vision and technical expertise.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Sofia 'The Frame Thief'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $6,200",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Wanted for stealing impossible creative briefs and turning them into award-winning masterpieces. Armed with strategic thinking and dangerous levels of project management skills.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Jake 'The Render Rogue'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $11,800",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Ringleader of rendering crimes, orchestrating elaborate computational operations. Wanted for leading sophisticated processing schemes that push hardware beyond its limits.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Maya 'The Code Crusher'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $9,300",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Wanted for conjuring flawless code from chaotic requirements using forbidden programming magic. Known to transform complex problems into elegant solutions with mysterious technical powers.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Connor 'The Digital Desperado'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $13,700",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Mastermind behind revolutionary content creation operations. Wanted for disrupting traditional production methods and making competitors question their entire approach.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Zara 'The Motion Maverick'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $7,900",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "Notorious for crafting motion graphics so smooth they defy the laws of physics. Armed with After Effects mastery and a dangerous eye for kinetic perfection.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "WANTED",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Leo 'The Effect Enforcer'",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(1)"
+    },
+    {
+      "text": "BOUNTY: $10,400",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)"
+    },
+    {
+      "text": "A nomadic visual effects outlaw who drifts from project to project, leaving behind a trail of jaw-dropping composites and impossible cinematic magic. Master of the digital realm.",
+      "tag": "div",
+      "role": null,
+      "selector": "#team > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(3)"
+    },
+    {
+      "text": "Let's Create Together",
+      "tag": "span",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(1) > div > span"
+    },
+    {
+      "text": "Ready to Light Up the Screen?",
+      "tag": "span",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(1) > h2 > span"
+    },
+    {
+      "text": "Tell us about your project and we'll get back to you with a plan to bring your vision to cinematic reality",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#contact > div > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Get In Touch",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "#contact > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > h3"
+    },
+    {
+      "text": "Fill out the form and we'll respond within 24 hours",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#contact > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Available now",
+      "tag": "span",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > span"
+    },
+    {
+      "text": "Name",
+      "tag": "label",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(1) > label"
+    },
+    {
+      "text": "Email",
+      "tag": "label",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(2) > div > form > div:nth-of-type(1) > div:nth-of-type(2) > label"
+    },
+    {
+      "text": "Message",
+      "tag": "label",
+      "role": null,
+      "selector": "#contact > div > div:nth-of-type(2) > div > form > div:nth-of-type(2) > label"
+    },
+    {
+      "text": "Send Message",
+      "tag": "button",
+      "role": "button",
+      "selector": "#contact > div > div:nth-of-type(2) > div > form > button"
+    },
+    {
+      "text": "Project Discussion",
+      "tag": "h4",
+      "role": "heading",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(1) > h4"
+    },
+    {
+      "text": "Share your vision and requirements with our team",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Custom Strategy",
+      "tag": "h4",
+      "role": "heading",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(2) > h4"
+    },
+    {
+      "text": "Get a tailored approach for your unique project",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "Next Steps",
+      "tag": "h4",
+      "role": "heading",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(3) > h4"
+    },
+    {
+      "text": "Clear timeline and roadmap to bring your idea to life",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#contact > div > div:nth-of-type(3) > div > div:nth-of-type(3) > p"
+    },
+    {
+      "text": "MOJJU",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Revolutionizing video production with intelligent AI that understands creativity, storytelling, and human emotion.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > div > p"
+    },
+    {
+      "text": "TOOLS WE USE",
+      "tag": "h4",
+      "role": "heading",
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > h4"
+    },
+    {
+      "text": "We leverage the latest AI technology to deliver cutting-edge video production. Our toolkit combines the best generative AI models for video, audio, and visual content creation.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > p"
+    },
+    {
+      "text": "Runway Gen-4",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "Kling 2",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(2)"
+    },
+    {
+      "text": "Veo 3",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(3)"
+    },
+    {
+      "text": "Higgsfield AI",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(4)"
+    },
+    {
+      "text": "Hailuo Minimax 2",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(5)"
+    },
+    {
+      "text": "Midjourney",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(6)"
+    },
+    {
+      "text": "Leonardo AI",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(7)"
+    },
+    {
+      "text": "Krea AI",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(8)"
+    },
+    {
+      "text": "Runway",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(9)"
+    },
+    {
+      "text": "Suno AI",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(10)"
+    },
+    {
+      "text": "ElevenLabs",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(11)"
+    },
+    {
+      "text": "© 2025 MOJJU. All rights reserved.",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(2) > div > div:nth-of-type(1)"
+    },
+    {
+      "text": "2847 HIGHLAND AVE. SUITE 310 BIRMINGHAM 35205, AL, USA",
+      "tag": "div",
+      "role": null,
+      "selector": "#root > div > footer > div > div:nth-of-type(2) > div > div:nth-of-type(2)"
+    },
+    {
+      "text": "Edit with",
+      "tag": "span",
+      "role": null,
+      "selector": "#lovable-badge-text"
+    }
+  ]
+}

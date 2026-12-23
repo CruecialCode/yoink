@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste canvas</title>
+<link rel="icon" href="data:,">
+<style id="yoink-tokens">
+</style>
+<style id="yoink-board">
+:root {
+  --board-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
+  --board-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --board-ground: #f2f2f1;
+  --board-ground: color-mix(in srgb, var(--yoink-ground, #fafafa) 95%, #000);
+  --board-ink: #1b1b1b;
+  --board-soft: #6c6c6c;
+  --board-faint: #9d9d9d;
+  --board-line: rgba(0, 0, 0, 0.09);
+  --yoink-play: running;
+  color-scheme: light;
+}
+:root[data-ground="dark"] {
+  --board-ground: #161616;
+  --board-ground: color-mix(in srgb, var(--yoink-ground, #111) 94%, #fff);
+  --board-ink: #ececec;
+  --board-soft: #a3a3a3;
+  --board-faint: #6f6f6f;
+  --board-line: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
+}
+html, body { margin: 0; background: var(--board-ground); color: var(--board-ink); }
+body { font: 13px/1.5 var(--board-ui); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+p, ol, figure { margin: 0; }
+.board-head, .board { max-width: 1488px; margin: 0 auto; box-sizing: border-box; padding-left: 64px; padding-right: 64px; }
+.board-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 48px; align-items: start; padding-top: 72px; padding-bottom: 56px; }
+.board-name { font-size: 12px; font-weight: 600; letter-spacing: 0.01em; margin-bottom: 18px; }
+.board-feels { font-size: 24px; line-height: 1.3; letter-spacing: -0.015em; max-width: 30em; margin-bottom: 32px; text-wrap: balance; }
+.board-rules { list-style: none; padding: 0; display: grid; gap: 7px; max-width: 46em; counter-reset: rule; }
+.board-rules li { counter-increment: rule; display: grid; grid-template-columns: 32px minmax(0, 1fr); color: var(--board-soft); }
+.board-rules li::before { content: counter(rule, decimal-leading-zero); font: 11px/19.5px var(--board-mono); color: var(--board-faint); }
+.board-line { display: grid; grid-template-columns: 64px minmax(0, 1fr); margin-top: 22px; max-width: 46em; color: var(--board-soft); }
+.board-line + .board-line { margin-top: 6px; }
+.board-line b { font-weight: 500; color: var(--board-ink); }
+.board-empty { color: var(--board-soft); }
+.board-controls { display: flex; align-items: center; gap: 14px; font-size: 11.5px; color: var(--board-faint); white-space: nowrap; }
+.board-play { font: inherit; color: var(--board-ink); background: none; border: 1px solid var(--board-line); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+.board-play:hover { border-color: var(--board-faint); }
+.board-play:focus-visible, .slot-name:focus-visible { outline: 1px solid var(--board-ink); outline-offset: 2px; }
+.board { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 72px 56px; padding-bottom: 160px; }
+.slot { flex: 0 1 auto; max-width: 100%; min-width: 0; }
+.slot-label { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px; min-height: 18px; }
+.slot-name { font: inherit; font-size: 12px; font-weight: 500; color: var(--board-ink); background: none; border: 0; padding: 0; cursor: copy; text-align: left; }
+.slot-meta { font: 10.5px var(--board-mono); color: var(--board-faint); letter-spacing: 0.02em; }
+.slot-note { font-size: 11px; color: var(--board-soft); }
+.solo, .solo body { background: transparent; }
+.solo .board-head, .solo .slot-label, .solo .slot:not(.is-solo) { display: none; }
+.solo .board { display: block; max-width: none; padding: 0; margin: 0; }
+.board-missing { padding: 48px 64px; color: var(--board-soft); }
+@media (max-width: 720px) {
+  .board-head, .board { padding-left: 20px; padding-right: 20px; }
+  .board-head { grid-template-columns: minmax(0, 1fr); padding-top: 40px; }
+  .board-feels { font-size: 20px; }
+}
+</style>
+<script src="canvas.js" defer></script>
+</head>
+<body>
+<header class="board-head">
+<!-- yoink:generated header -->
+<!-- /yoink:generated header -->
+</header>
+<main class="board">
+<!-- yoink:generated palette -->
+<!-- /yoink:generated palette -->
+<!-- yoink:generated fonts -->
+<!-- /yoink:generated fonts -->
+<!-- yoink:generated type-scale -->
+<!-- /yoink:generated type-scale -->
+<!--
+  Authored pieces go below the next marker, and Y canvas build never touches them. Each is a
+  <section class="piece" id data-kind data-name data-w> holding <template shadowrootmode="open">,
+  built from the token variables. Kinds: signature (one), element (two or more), motion (one per
+  signature movement; or set data-no-motion="why" on <html>), application (one).
+  Open index.html?piece=<id> to see one piece alone at 1:1.
+-->
+<!-- yoink:pieces -->
+</main>
+</body>
+</html>

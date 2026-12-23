@@ -1,0 +1,30 @@
+hero-default             n0=   72 max= 58 over2=  69 over16=  47 geo=true toasts=1 bands=711+8:71 827+1:1
+type-default             n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=846+8:17
+type-description         n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=825+8:17
+type-success             n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=846+8:17
+type-info                n0=   30 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=846+7:30
+type-warning             n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=845+9:17
+type-error               n0=   16 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=846+8:16
+type-action              n0=   92 max= 36 over2=  69 over16=  41 geo=true toasts=1 bands=609+12:75 843+8:17
+type-custom              n0=   30 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=845+12:30
+type-promise-loading     n0=    1 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=849+1:1
+type-promise-success     n0=   36 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=845+9:36
+pos-top-left             n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=47+8:17
+pos-top-center           n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=47+8:17
+pos-top-right            n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=47+8:17
+pos-bottom-left          n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=825+8:17
+pos-bottom-center        n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=825+8:17
+pos-bottom-right         n0=   17 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=825+8:17
+rich-success             n0=  138 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=823+7:16 845+10:106 869+7:16
+rich-error               n0=  513 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=823+7:14 841+16:485 869+7:14
+rich-info                n0=  456 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=823+1:2 828+1:2 844+11:446 870+6:6
+rich-warning             n0=  398 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=823+7:14 844+11:372 869+7:12
+close-button             n0=   24 max=  1 over2=   0 over16=   0 geo=true toasts=1 bands=796+2:3 801+3:2 808+1:1 814+1:1 825+8:17
+headless                 n0=  301 max= 58 over2=  36 over16=  22 geo=true toasts=1 bands=567+8:41 806+6:9 827+2:3 834+1:1 847+12:239 870+6:8
+stack-collapsed          n0=   85 max= 58 over2=  69 over16=  47 geo=true toasts=3 bands=711+8:71 777+2:3 797+5:10 827+1:1
+stack-expanded           n0=   90 max= 58 over2=  69 over16=  47 geo=true toasts=3 bands=632+2:4 652+1:1 693+1:2 700+1:2 711+10:77 739+1:1
+expand-prop              n0=   67 max=  1 over2=   0 over16=   0 geo=true toasts=3 bands=632+2:4 650+8:17 693+1:2 700+1:2 715+6:6 737+8:17
+home-cta-hover           n0=    0 max=  0 over2=   0 over16=   0 geo=null toasts=null bands=
+home-github-hover        n0=   30 max=  1 over2=   0 over16=   0 geo=null toasts=null bands=50+10:30
+home-first-focus         n0=    0 max=  0 over2=   0 over16=   0 geo=null toasts=null focus=GitHub/GitHub bands=
+home-install-copied      n0=    0 max=  0 over2=   0 over16=   0 geo=null toasts=null bands=

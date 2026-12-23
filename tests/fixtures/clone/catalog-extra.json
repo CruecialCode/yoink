@@ -1,0 +1,7 @@
+{
+  "about.title": "About the page",
+  "home.intro": "A small page with one action. Press the button and a toast slides in.",
+  "home.clear": "Clear",
+  "home.about-this-page": "About this page",
+  "home.toast-number": "Toast number {n}"
+}

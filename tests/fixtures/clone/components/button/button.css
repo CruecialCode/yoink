@@ -1,0 +1,26 @@
+/* button: primary and secondary, every value a token.
+   evidence: screens/shots/home.action.desktop.png, ledger state-home-action-desktop */
+.button {
+  font: inherit;
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  font-weight: var(--type-body-weight);
+  padding: var(--space-step-1) var(--space-step-2);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+}
+.button-primary {
+  background: var(--color-surface);
+  color: var(--color-surface-2);
+  border: 1px solid var(--color-line); /* yoink-allow: the 1 px width has no token, the drafted border group is empty */
+  transition: background-color var(--motion-base-duration) var(--motion-base-easing), border-color var(--motion-base-duration) var(--motion-base-easing);
+}
+.button-primary:hover { background: #333333; border-color: #333333; } /* yoink-allow: the hover ink was measured on hover only and has no token yet */
+.button-primary:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; } /* yoink-allow: the focus ring colour appears only on keyboard focus */
+.button-secondary {
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+  border: 1px solid #ededed; /* yoink-allow: the hairline grey is not among the drafted colour tokens */
+}
+.button-secondary:hover { background: #f5f5f5; } /* yoink-allow: the secondary hover fill was seen on hover only */
+.button .icon { width: 16px; height: 16px; }

@@ -1,0 +1,39 @@
+/* page: the ground, the ink and the type every screen sits in.
+   evidence: taste/measure/digest.json, ledger token-color-ground, token-type-title */
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--type-heading-size);
+  line-height: var(--type-heading-line);
+  font-weight: var(--type-heading-weight);
+}
+.page {
+  max-width: 672px;
+  margin: 0 auto;
+  padding: var(--space-step-4) var(--space-step-3);
+  /* The measured side margin at 1440 px, (1440 - 672) / 2: the layout gets it from auto. */
+  --page-side: var(--space-step-5);
+}
+h1 {
+  font-size: var(--type-title-size);
+  line-height: var(--type-title-line);
+  font-weight: var(--type-title-weight);
+  letter-spacing: var(--type-title-tracking);
+  margin: 0 0 var(--space-step-2);
+  animation: rise 200ms ease-out both; /* yoink-allow: the digest saw this keyframe but tokens draft made no token for it */
+}
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+p { margin: 0 0 var(--space-step-3); }
+a { color: var(--color-ink); }
+.muted {
+  color: var(--color-ink-soft);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-line);
+}
+.row { display: flex; gap: var(--space-step-1); align-items: center; margin-bottom: var(--space-step-3); }
+@media (max-width: 640px) {
+  .page { padding: 32px var(--space-step-2); } /* yoink-allow: the phone padding is a breakpoint value the draft did not turn into a token */
+  h1 { font-size: 24px; line-height: 32px; } /* yoink-allow: the phone title size exists only under the 640 px breakpoint */
+}
+@media (prefers-reduced-motion: reduce) { h1 { animation: none; } }

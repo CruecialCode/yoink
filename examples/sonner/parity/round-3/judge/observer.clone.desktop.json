@@ -1,0 +1,364 @@
+{
+  "loading": {
+    "type": "loading",
+    "promise": "true",
+    "text": "Loading...",
+    "bars": 12,
+    "barAnim": {
+      "name": "named",
+      "duration": "1.2s",
+      "timing": "linear",
+      "iteration": "infinite",
+      "w": "3.82812px",
+      "h": "1.26562px",
+      "radius": "6px",
+      "bg": "rgb(111, 111, 111)"
+    },
+    "delays": [
+      "-1.2s",
+      "-1.1s",
+      "-1s",
+      "-0.9s",
+      "-0.8s",
+      "-0.7s",
+      "-0.6s",
+      "-0.5s",
+      "-0.4s",
+      "-0.3s",
+      "-0.2s",
+      "-0.1s"
+    ],
+    "barTransforms": [
+      "rotate(0.0001deg) translate(146%)",
+      "rotate(30deg) translate(146%)",
+      "rotate(60deg) translate(146%)"
+    ],
+    "wrapper": {
+      "w": "16px",
+      "h": "16px",
+      "transition": "all",
+      "opacity": "1"
+    },
+    "loader": {
+      "transition": "opacity 0.2s, transform 0.2s",
+      "opacity": "1",
+      "transform": "matrix(1, 0, 0, 1, -8, -8)",
+      "position": "absolute"
+    },
+    "height": 53.5
+  },
+  "success": {
+    "type": "success",
+    "text": "Sonner toast has been added",
+    "icon": {
+      "w": "20px",
+      "h": "20px",
+      "animDuration": "0.3s",
+      "animTiming": "ease",
+      "animNamed": true,
+      "color": "rgb(23, 23, 23)"
+    },
+    "iconBox": {
+      "w": "16px",
+      "h": "16px",
+      "margin": "0px 4px 0px -3px"
+    }
+  },
+  "swap": [
+    {
+      "t": -34.4,
+      "type": "loading",
+      "loaderOpacity": 1,
+      "loaderScale": 1,
+      "iconOpacity": null,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": -18.3,
+      "type": "loading",
+      "loaderOpacity": 1,
+      "loaderScale": 1,
+      "iconOpacity": null,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 0,
+      "type": "success",
+      "loaderOpacity": 1,
+      "loaderScale": 1,
+      "iconOpacity": 0,
+      "iconScale": 0.8,
+      "h": 53.5
+    },
+    {
+      "t": 15,
+      "type": "success",
+      "loaderOpacity": 0.929,
+      "loaderScale": 0.986,
+      "iconOpacity": 0.038,
+      "iconScale": 0.808,
+      "h": 53.5
+    },
+    {
+      "t": 32.9,
+      "type": "success",
+      "loaderOpacity": 0.779,
+      "loaderScale": 0.956,
+      "iconOpacity": 0.113,
+      "iconScale": 0.823,
+      "h": 53.5
+    },
+    {
+      "t": 49,
+      "type": "success",
+      "loaderOpacity": 0.592,
+      "loaderScale": 0.918,
+      "iconOpacity": 0.221,
+      "iconScale": 0.844,
+      "h": 53.5
+    },
+    {
+      "t": 65,
+      "type": "success",
+      "loaderOpacity": 0.424,
+      "loaderScale": 0.885,
+      "iconOpacity": 0.346,
+      "iconScale": 0.869,
+      "h": 53.5
+    },
+    {
+      "t": 82.7,
+      "type": "success",
+      "loaderOpacity": 0.294,
+      "loaderScale": 0.859,
+      "iconOpacity": 0.469,
+      "iconScale": 0.894,
+      "h": 53.5
+    },
+    {
+      "t": 99.4,
+      "type": "success",
+      "loaderOpacity": 0.198,
+      "loaderScale": 0.84,
+      "iconOpacity": 0.576,
+      "iconScale": 0.915,
+      "h": 53.5
+    },
+    {
+      "t": 115.8,
+      "type": "success",
+      "loaderOpacity": 0.126,
+      "loaderScale": 0.825,
+      "iconOpacity": 0.667,
+      "iconScale": 0.933,
+      "h": 53.5
+    },
+    {
+      "t": 131.8,
+      "type": "success",
+      "loaderOpacity": 0.075,
+      "loaderScale": 0.815,
+      "iconOpacity": 0.741,
+      "iconScale": 0.948,
+      "h": 53.5
+    },
+    {
+      "t": 149.6,
+      "type": "success",
+      "loaderOpacity": 0.04,
+      "loaderScale": 0.808,
+      "iconOpacity": 0.802,
+      "iconScale": 0.96,
+      "h": 53.5
+    },
+    {
+      "t": 166.9,
+      "type": "success",
+      "loaderOpacity": 0.017,
+      "loaderScale": 0.803,
+      "iconOpacity": 0.852,
+      "iconScale": 0.97,
+      "h": 53.5
+    },
+    {
+      "t": 181.7,
+      "type": "success",
+      "loaderOpacity": 0.004,
+      "loaderScale": 0.801,
+      "iconOpacity": 0.893,
+      "iconScale": 0.979,
+      "h": 53.5
+    },
+    {
+      "t": 200,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.925,
+      "iconScale": 0.985,
+      "h": 53.5
+    },
+    {
+      "t": 215.3,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.95,
+      "iconScale": 0.99,
+      "h": 53.5
+    },
+    {
+      "t": 232.8,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.969,
+      "iconScale": 0.994,
+      "h": 53.5
+    },
+    {
+      "t": 249.6,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.984,
+      "iconScale": 0.997,
+      "h": 53.5
+    },
+    {
+      "t": 266.5,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.993,
+      "iconScale": 0.999,
+      "h": 53.5
+    },
+    {
+      "t": 281.7,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 0.998,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 298.9,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 315.4,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 331.9,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 348.5,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 366.8,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 383.6,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 399,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 415.3,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 432.9,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 449.5,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 465.1,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    },
+    {
+      "t": 482.1,
+      "type": "success",
+      "loaderOpacity": 0,
+      "loaderScale": 0.8,
+      "iconOpacity": 1,
+      "iconScale": 1,
+      "h": 53.5
+    }
+  ],
+  "plainToastCount": 1,
+  "loadingMsBeforeSuccess": 1496.1,
+  "shots": [
+    "parity/round-3/judge/observer-promise-loading.clone.desktop.png",
+    "parity/round-3/judge/observer-promise-swap-60ms.clone.desktop.png",
+    "parity/round-3/judge/observer-promise-success.clone.desktop.png"
+  ]
+}

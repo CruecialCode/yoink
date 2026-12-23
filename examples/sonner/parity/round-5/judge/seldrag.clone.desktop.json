@@ -1,0 +1,236 @@
+{
+  "bottom-right, right 60 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "c",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "comp",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "componen",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "componen",
+        "out": "false"
+      }
+    }
+  },
+  "bottom-right, right 60 fast": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "co",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "comp",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "componen",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "componen",
+        "out": "false"
+      }
+    }
+  },
+  "bottom-right, down 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "20px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "40px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "component for React.",
+        "out": "false"
+      }
+    }
+  },
+  "bottom-right, up 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-8px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-11.428571428571427px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "An opinionated toast ",
+        "out": "false"
+      }
+    }
+  },
+  "top-center, down 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "8px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "11.428571428571427px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "component for React.",
+        "out": "false"
+      }
+    }
+  },
+  "top-center, up 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-20px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-40px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "An opinionated toast ",
+        "out": "false"
+      }
+    }
+  }
+}

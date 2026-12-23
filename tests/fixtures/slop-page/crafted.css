@@ -1,0 +1,46 @@
+:root {
+  --ink: #1d1c1a;
+  --ink-2: #5c5a55;
+  --ground: #fcfcfa;
+  --rule: #e3e0d8;
+  --sea: #0b6e69;
+}
+* { box-sizing: border-box; }
+html { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-size: 17px; line-height: 1.55; color: var(--ink); background: var(--ground); }
+body { margin: 0; }
+h1, h2, h3, p, ul, ol, table, figure { margin: 0; padding: 0; }
+.ui, nav, th, .label, .price, .button { font-family: "Avenir Next", "Avenir", "Helvetica Neue", sans-serif; }
+a { color: var(--sea); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color 120ms ease-out; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--sea); outline-offset: 2px; }
+
+.page { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+.masthead { display: flex; justify-content: space-between; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--rule); }
+.wordmark { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+nav { display: flex; gap: 24px; font-size: 15px; }
+nav a { color: var(--ink-2); text-decoration: none; }
+
+.intro { padding: 64px 0 40px; }
+h1 { font-size: 40px; line-height: 48px; font-weight: 400; letter-spacing: -0.015em; max-width: 560px; }
+.lede { margin-top: 16px; font-size: 19px; line-height: 30px; color: var(--ink-2); max-width: 600px; }
+.actions { margin-top: 32px; display: flex; gap: 24px; align-items: baseline; }
+.button { display: inline-block; padding: 10px 16px; background: var(--sea); color: #ffffff; text-decoration: none; border-radius: 4px; font-size: 15px; font-weight: 500; }
+.button:hover { color: #ffffff; background: #095955; }
+.small { font-size: 15px; color: var(--ink-2); }
+
+.sample { margin: 8px 0 56px; }
+.sample figcaption { font-size: 15px; color: var(--ink-2); margin-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 13px; font-weight: 500; color: var(--ink-2); padding: 8px 0; border-bottom: 1px solid var(--rule); }
+td { padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 17px; }
+td.num { text-align: right; }
+
+section { padding: 40px 0; border-top: 1px solid var(--rule); }
+h2 { font-size: 24px; line-height: 32px; font-weight: 400; }
+section p { margin-top: 16px; }
+.stations { margin-top: 16px; padding-left: 20px; }
+.stations li { margin-top: 8px; }
+.price { font-size: 24px; font-weight: 500; margin-top: 16px; }
+
+footer { padding: 32px 0 64px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--ink-2); }
+footer p + p { margin-top: 8px; }

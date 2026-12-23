@@ -1,0 +1,90 @@
+/* Page defaults, from token variables only. */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--type-body-size);
+  line-height: var(--type-section-heading-line);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-body-tracking);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  margin: 0;
+  font-size: var(--type-display-size);
+  line-height: var(--type-display-line);
+  font-weight: var(--type-display-weight);
+  letter-spacing: var(--type-display-tracking);
+  color: var(--color-ink);
+}
+
+h2 {
+  margin: var(--space-lg) 0;
+  font-size: var(--type-section-heading-size);
+  line-height: var(--type-section-heading-line);
+  font-weight: var(--type-section-heading-weight);
+  letter-spacing: var(--type-section-heading-tracking);
+  color: var(--color-ink);
+}
+
+p {
+  margin: 0;
+  line-height: var(--type-body-line);
+  color: var(--color-ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: var(--space-xxs);
+  text-decoration-color: var(--color-ink-underline);
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor; /* yoink-allow: source global 2px currentColor keyboard focus ring */
+  outline-offset: var(--space-xxs);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+ol, ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+svg, img {
+  display: block;
+  vertical-align: middle;
+}

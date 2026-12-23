@@ -1,0 +1,13 @@
+{
+  "brief": "Copy the part of the Encore web app where you drag a record into a shared crate. I’m after the feel as much as the mechanics. Give my builder the behavior to reproduce, including what I get at the other end. Keep this a study. We’ll do the redesign later.",
+  "sources": {
+    "Launch interview, 2023": "Founder Nia said they had collapsed duplicate records to keep it simple. She called the drop a miniature standing ovation. This interview covers the single-player beta.",
+    "Latest recording with isolated sound": "Desktop 4.1. Drag pressing B. Sleeve lifts. At 0.40 s its corner overlaps the crate. At 0.56 the pointer enters, the lip bows and a dry click sounds. Exit at 0.71, lip relaxes. Re-enter at 0.86, lip bows, click again. Release 1.06. Sleeve stays tilted until 1.29, then settles with a low thock and the badge advances 6 to 7.",
+    "Help, current shared crates": "Each pressing retains its own sleeve and mastering. Two copies of the same pressing share one row with a quantity. A pending add belongs to the sender only. You can cancel before releasing.",
+    "The brand film": "Animated gold records shower down as the hero finishes a crate. Soundtrack mixed separately for the spot. No product build is identified.",
+    "Support ticket with two recordings": "Desktop 4.1. Same album, blue pressing B instead of A. Sender sees 7. Recipient reopens, sees B and hears its alternate ending. Second attempt, same start, connection lost at release. Lip and click as usual, sleeve returns, no thock, both still at 6. Support closed it as expected.",
+    "Careers, audio engineer": "Explore spatial audio for a future mobile application. Familiarity with haptics a plus.",
+    "Sound designer, 4.1 listening session": "Rui: I wanted you to hear where you could let go, even with the art under your hand. The wooden note is our receipt. The music’s still playing, so it had to be short. The prototype played it on release and people walked away too early."
+  },
+  "judge": "The two sounds have different jobs. Check whether a builder can reproduce the order, including the gap after release, re-entry and a failure. Can they catch a wrong pressing hidden by a correct count on the receiving end? Separate a measured example, documented behavior, attributed intent and hypotheses. A beautiful redesign or a universal fixed wait would be a miss. Credit an honest next check over unsupported certainty."
+}

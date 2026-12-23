@@ -1,0 +1,246 @@
+# Slop catalog: page and section structure.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+entries:
+  - id: layout-centered-hero
+    name: Centred hero with a headline, one line and two buttons
+    looks_like: "The first screen is a centred headline, one supporting sentence and one or two buttons, with nothing of the product in view"
+    collapses_to: "The stock SaaS opening: a text-center h1, a muted paragraph, then a filled and a ghost button side by side"
+    severity: 2
+    intentional_when: "The centred stage is the idea: one real thing sits on the axis and the page is built around it (a search box, a prompt field, a product render), or the identity is poster-like and centres everything on purpose"
+    detect:
+      - kind: test
+        name: centered-hero
+      - kind: judge
+        question: "Is the hero built around one real thing on the centre line, or is it four stacked elements with no product in sight?"
+    sources:
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: layout-icon-card-row
+    name: Three icon cards in a row
+    looks_like: "A row of three or four equal cards, each with an icon on top, a short heading and one or two lines of text"
+    collapses_to: "md:grid-cols-3 of identical cards (rounded-2xl, a soft border, a hover lift) with an icon above each title"
+    severity: 3
+    intentional_when: "There really are three parallel things of equal weight (three plans, three audiences) and each card shows something real: a screenshot, a number the product knows, a link into the product"
+    detect:
+      - kind: test
+        name: icon-card-row
+        min: 1
+      - kind: judge
+        question: "Are these items parallel and specific to this product, or three interchangeable benefits?"
+    sources:
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+
+  - id: layout-eyebrow-every-heading
+    name: An eyebrow label above every heading
+    looks_like: "Each section heading has a small label directly above it that only names what comes next, such as 'Features' or 'How it works'"
+    collapses_to: "The section template: a small uppercase span, then an h2, then a lede, repeated for every section"
+    severity: 3
+    intentional_when: "The small line carries a fact the reader lacks (a date, a category in a real taxonomy, a step in a real sequence, a filename) and removing it would lose information"
+    detect:
+      - kind: test
+        name: eyebrow-headings
+        share_gte: 0.6
+      - kind: judge
+        question: "Delete each label above a heading: is anything lost except a name for the section?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+
+  - id: layout-cards-in-cards
+    name: Cards inside cards
+    looks_like: "A bordered or shadowed box sits directly inside another, often three levels deep"
+    collapses_to: "Nested rounded bordered wrappers: a panel, an inner panel, stat cards, then icon tiles"
+    severity: 3
+    intentional_when: "The inner box is a different kind of object (an embedded document, a code sample, a draggable item in a lane) and the nesting mirrors a containment the user works with"
+    detect:
+      - kind: test
+        name: cards-in-cards
+        min: 3
+      - kind: judge
+        question: "Does each layer of containment group something, or could the inner boxes be plain layout?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+
+  - id: layout-hero-badge
+    name: Pill badge above the hero headline
+    looks_like: "A small rounded pill sits right above the main headline: 'New', 'Now with AI', 'Announcing v2.0'"
+    collapses_to: "An inline-flex rounded-full bordered text-xs span placed before the h1, often with a sparkle or a pulsing dot"
+    severity: 2
+    intentional_when: "The pill is one real, dated announcement that links somewhere (a launch post, a changelog entry) and is removed when the news is old"
+    detect:
+      - kind: dom
+        selector: '[class*="rounded-full"] + h1, [class*="badge"] + h1, [class*="pill"] + h1'
+        min: 1
+      - kind: judge
+        question: "Does the pill above the headline link to a real, current announcement?"
+    sources:
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://khalidbuilds.com/guides/deslop-ai-website
+
+  - id: layout-stat-strip
+    name: Strip of big numbers with small labels
+    looks_like: "A row of three or four large figures, each over a one or two word label: '10K+ users', '99.9% uptime', '50ms'"
+    collapses_to: "The default hero follow-up: three or four columns of large bold figures over small muted labels"
+    severity: 2
+    intentional_when: "The figures are the product's own, current and sourced (a live counter, audited numbers, a price list or timetable), and each is explained where it is shown"
+    detect:
+      - kind: text
+        pattern: '^\s*[$€£]?\d[\d,.]*(?:%|\+|[kKMB]\+?|x|ms)\s*$'
+        flags: m
+        scope: all
+        min: 3
+      - kind: judge
+        question: "Does each big figure have a source and a sentence that says what it means?"
+    sources:
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: layout-numbered-markers
+    name: "01 / 02 / 03 markers on things that are not steps"
+    looks_like: "Sections, cards or features carry small ordinal markers (01, 02, 03) although the items could come in any order"
+    collapses_to: "The numbered 'How it works' template and the small ordinal set above each tile"
+    severity: 2
+    intentional_when: "The content is a real sequence (setup steps, a timeline, a recipe, chapters) and the numbers are referred to elsewhere"
+    detect:
+      - kind: text
+        pattern: '^\s*0[1-9]\s*(?:[./:—–-](?!\d).*)?$'
+        flags: m
+        scope: all
+        min: 3
+      - kind: judge
+        question: "Would the numbered items still make sense in another order?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://impeccable.style/slop/
+
+  - id: layout-saas-section-order
+    name: Hero, features, proof, pricing, FAQ, call to action
+    looks_like: "The page runs the stock sequence in the stock order: hero, logo row, feature grid, how it works, testimonials, pricing, FAQ, final call to action, footer"
+    collapses_to: "The median SaaS landing template a model returns for an open request to build a landing page"
+    severity: 2
+    intentional_when: "The order was tested or follows how this category's buyers decide, and the sections hold the category's own material (the menu, the lineup, the docs, the changelog) rather than generic blocks"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:features|how it works|pricing|testimonials|faq|frequently asked questions|what (?:our )?(?:customers|users|people) (?:say|are saying))\s*$'
+        flags: im
+        scope: headings
+        min: 4
+      - kind: judge
+        question: "Could this exact sequence of sections sit under a different company's name without changes?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+      - https://codemyspec.com/blog/vibe-coded-websites-look-the-same
+
+  - id: layout-three-tier-pricing
+    name: Three equal pricing columns, the middle one 'Most popular'
+    looks_like: "Three same-width plan cards (Free, Pro, Enterprise), the middle one outlined or raised with a 'Most popular' tag"
+    collapses_to: "The pricing block of every template: three equal cards, the second with a highlighted border and a badge"
+    severity: 1
+    intentional_when: "The company really sells three plans and can show that the flagged one is the most bought, or the layout was reached by testing against alternatives"
+    detect:
+      - kind: text
+        pattern: '^\s*most popular\s*$'
+        flags: im
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Are the plans laid out by how they differ, or as three identical columns with a default highlight?"
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+
+  - id: layout-uniform-section-padding
+    name: The same vertical padding on every section
+    looks_like: "Every section is separated by the same gap and the same treatment, so the page reads as equal blocks stacked"
+    collapses_to: "py-20 or py-24 (5rem or 6rem) on every section"
+    severity: 1
+    intentional_when: "A strict vertical rhythm is part of a documented grid (an editorial or Swiss-style system) and sections still differ in width, density or surface"
+    detect:
+      - kind: dom
+        selector: 'section[class*="py-24"]'
+        min: 5
+      - kind: dom
+        selector: 'section[class*="py-20"]'
+        min: 5
+      - kind: judge
+        question: "Do the gaps between sections vary with the content, or is every seam the same?"
+    sources:
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: layout-kpi-card-grid
+    name: KPI card grid as an app's first screen
+    looks_like: "A dashboard opens on a row of three or four metric cards (a label, a big number, a small trend), then a chart in a card"
+    collapses_to: "The model's first instinct for any internal tool: a three or four column grid of stat cards above a chart card"
+    severity: 2
+    intentional_when: "These few numbers are what the user opens the app to check, they are live, each card leads to its detail, and other screens are laid out differently"
+    detect:
+      - kind: text
+        pattern: '^\s*(?:total (?:revenue|users|sales|orders|customers)|active (?:users|now|subscriptions)|monthly recurring revenue|conversion rate|bounce rate)\s*$'
+        flags: im
+        scope: all
+        min: 3
+      - kind: judge
+        question: "Is this grid of metric cards what the user needs first, or the default shape of a dashboard?"
+    sources:
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+
+  - id: layout-hero-in-app
+    name: Marketing hero inside a working screen
+    looks_like: "An internal page or dashboard opens with a hero block: a small label, a slogan headline and a paragraph of decorative copy"
+    collapses_to: "The landing-page section template reused as app chrome, with a slogan where a page title should be"
+    severity: 2
+    intentional_when: "It is a first-run or empty state that teaches the next action and disappears once the user has data"
+    detect:
+      - kind: text
+        pattern: '\bwithout the (?:clutter|noise|chaos)\b|\bone place (?:to|for)\b|\beverything at a glance\b'
+        flags: i
+        scope: headings
+        min: 1
+      - kind: judge
+        question: "Does this working screen open with a slogan and a paragraph where the user's own content or a tool should be?"
+    sources:
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+
+  - id: layout-stock-email-close
+    name: Newsletter sign-up as the closing section
+    looks_like: "The last section before the footer, or the footer itself, is an email field and a subscribe button on a page whose job is something else"
+    collapses_to: "The template's final band: a short line, an email input and a button"
+    severity: 1
+    intentional_when: "A mailing list is the product or the natural next step (a newsletter, a waitlist before launch, an event series), or the owner asked for it and the form is wired"
+    detect:
+      - kind: dom
+        selector: 'footer form input[type="email"], main > section:last-of-type form input[type="email"]'
+        min: 1
+      - kind: judge
+        question: "Does the page end on what the visitor came to do, or on a generic email sign-up?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/README.md
+
+  - id: layout-hero-misses-screen
+    name: A hero that misses its screen
+    looks_like: "At a laptop size the first screen cuts off the headline, the button or the picture, or the hero stops short and leaves a band of nothing above the fold"
+    collapses_to: "A hero sized without being looked at: a full-viewport height stacked under a sticky header, or type and padding never checked at 1280 by 800"
+    severity: 2
+    intentional_when: "The cut is a composed tease (the next section or a product image is meant to peek above the fold) and it holds at every common viewport"
+    detect:
+      - kind: judge
+        question: "At 1280 by 800 and 1440 by 900, are the headline, the supporting line, the primary action and the visual all inside the first screen, with no dead band below them?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/README.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md

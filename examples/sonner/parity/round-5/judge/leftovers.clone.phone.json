@@ -1,0 +1,116 @@
+{
+  "code": {
+    "box": [
+      16,
+      688,
+      358,
+      307
+    ],
+    "spans": [
+      [
+        "\"import\"",
+        33,
+        46.81
+      ],
+      [
+        "\" \"",
+        79.81,
+        7.81
+      ],
+      [
+        "\"{\"",
+        87.63,
+        7.81
+      ],
+      [
+        "\" \"",
+        95.44,
+        7.81
+      ],
+      [
+        "\"Toaster\"",
+        103.25,
+        54.61
+      ],
+      [
+        "\",\"",
+        157.86,
+        7.81
+      ],
+      [
+        "\" \"",
+        165.67,
+        7.81
+      ],
+      [
+        "\"toast\"",
+        173.48,
+        39
+      ],
+      [
+        "\" \"",
+        212.48,
+        7.81
+      ],
+      [
+        "\"}\"",
+        220.3,
+        7.81
+      ],
+      [
+        "\" \"",
+        228.11,
+        7.81
+      ],
+      [
+        "\"from\"",
+        235.92,
+        31.2
+      ]
+    ],
+    "font": "monospace 16px",
+    "ws": "pre",
+    "tab": "8"
+  },
+  "codeShot": "parity/round-5/judge/code-usage.clone.phone.png",
+  "toasts": [
+    {
+      "top": 754.3125,
+      "h": 73.6875,
+      "initial": "auto",
+      "offset": "0px"
+    },
+    {
+      "top": 666.625,
+      "h": 73.6875,
+      "initial": "auto",
+      "offset": "87.6875px"
+    },
+    {
+      "top": 578.9375,
+      "h": 73.6875,
+      "initial": "auto",
+      "offset": "175.375px"
+    }
+  ],
+  "expandShot": "parity/round-5/judge/expanded-three.clone.phone.png",
+  "avatar": {
+    "box": [
+      16,
+      799,
+      24,
+      24
+    ],
+    "natural": "400x400",
+    "loading": "lazy",
+    "decoding": null,
+    "srcset": false,
+    "srcPath": "/reference/author-avatar.jpeg",
+    "radius": "9999px",
+    "fit": "cover",
+    "rendering": "auto",
+    "attrW": "24",
+    "attrH": "24"
+  },
+  "avatarShot": "parity/round-5/judge/avatar.clone.phone.png"
+}

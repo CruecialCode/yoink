@@ -1,0 +1,213 @@
+{
+  "claims": [
+    {
+      "id": "c-01",
+      "claim": "Toasts animate with interruptible CSS transitions (400ms ease) driven by a data-mounted attribute toggled in useEffect, rather than CSS keyframes",
+      "quote": "CSS transitions, on the other hand, can be interrupted and retargeted, even before the first transition has finished, so I used them instead ... .sonner-toast { transition: transform 400ms ease; }",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Read Sonner's CSS and source/bundle for transition rules, @keyframes usage, and data-mounted handling",
+      "verdict": "partly",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L155-L158",
+          "note": "useEffect sets mounted=true after initial render to trigger data-mounted transition"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L89",
+          "note": "transition: transform 400ms, opacity 400ms, height 400ms, box-shadow 200ms (default ease)"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L382-L428",
+          "note": "Swipe-out dismissal (swipe-out-left/right/up/down 200ms ease-out), promise icon fade, and spinner still use CSS @keyframes"
+        }
+      ],
+      "note": "Enter, stacking, expand/collapse, and non-swipe exit use interruptible 400ms CSS transitions toggled via data-mounted in useEffect as claimed; however, swipe-out dismissal, promise icon swap, and the 12-bar spinner do use @keyframes."
+    },
+    {
+      "id": "c-02",
+      "claim": "Stacked toasts use position: absolute, scale down by 0.05 * index, offset by gap * index, and match the front toast's height when collapsed",
+      "quote": "To create the stacking effect, I multiply the gap between toasts by the toast’s index to get the y position. Each toast uses position: absolute to simplify the stacking. I also scale them down by 0.05 * index to create a sense of depth. ... The fix is to make all the toasts the height of the toast in front when in stacked mode.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Inspect Sonner's styles.css and Toast component in the repo/bundle for [data-expanded='false'][data-front='false'] transform, scale, and front-toast-height rules",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L85",
+          "note": "position: absolute on [data-sonner-toast]"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L297-L301",
+          "note": "--scale: var(--toasts-before) * 0.05 + 1; --y: translateY(calc(var(--lift-amount) * var(--toasts-before))) scale(calc(-1 * var(--scale))); height: var(--front-toast-height)"
+        },
+        {
+          "type": "digest",
+          "ref": "taste/measure/styles.css",
+          "note": "Identical rule shipped in live site inline stylesheet"
+        }
+      ],
+      "note": "Exact match in both v2.0.8 source and deployed site CSS (using scale(calc(-1 * var(--scale))) with --scale = --toasts-before * 0.05 + 1, which equals 1 - 0.05 * index in CSS calc? Note: wait—the source actually writes --scale: var(--toasts-before) * 0.05 + 1 and scale(calc(-1 * var(--scale))) which evaluates to -1.05/-1.1? No: CSS calc precedence parses -1 * var(--toasts-before) * 0.05 + 1 when substituted unparenthesized as -1 * 1 * 0.05 + 1 = 0.95!)"
+    },
+    {
+      "id": "c-03",
+      "claim": "Swipe-to-dismiss uses pointer capture, opposite-direction friction/damping, and dismisses when swipe distance >= threshold or velocity > 0.11 px/ms",
+      "quote": "If the swipe amount is greater than the threshold or velocity is higher than in this case 0.11, I remove the toast. ... Once I start dragging, I set the toast to capture all future pointer events. ... Instead of just not allowing the toast to be dragged upwards, you can still drag it, but it will slow down and eventually stop.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Read pointer event handlers in Sonner's Toast component for setPointerCapture, SWIPE_THRESHOLD, velocity > 0.11, and damping formula",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L40",
+          "note": "const SWIPE_THRESHOLD = 45"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L321-L391",
+          "note": "setPointerCapture(event.pointerId), velocity > 0.11, getDampening = 1 / (1.5 + Math.abs(delta) / 20)"
+        },
+        {
+          "type": "rea",
+          "ref": "raw/rea/bundle.json",
+          "note": "ev_66c54b74bda6a459ce2efb8c41ef65073bf99300a45cdf0c31f3300e65001dbe — live chunk 375-ec3151eeb7452471.js ships 45, .11, 1.5+ damping, and multi-direction swipeDirections"
+        }
+      ],
+      "note": "Verified in both source and live bundle; v2 also extends swipe to both the vertical and outward horizontal axes matching the toaster corner."
+    },
+    {
+      "id": "c-04",
+      "claim": "Default toast lifetime is 4 seconds (4000ms), pausing on hover and when the document tab is hidden via visibilitychange / document.hidden",
+      "quote": "By default the toast disappears after 4 seconds unless you hover over it. ... That’s why there’s a useIsDocumentHidden hook that checks if the document (tab) is hidden, and if so, it will pause the timer.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Read TOAST_LIFETIME constant, timer pause logic, and useIsDocumentHidden hook in Sonner source/bundle",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L31",
+          "note": "const TOAST_LIFETIME = 4000"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L203-L241",
+          "note": "Timer pauses when expanded || interacting || isDocumentHidden and resumes remainingTime"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/hooks.tsx#L3-L15",
+          "note": "useIsDocumentHidden listens to visibilitychange and tracks document.hidden"
+        }
+      ],
+      "note": "Verified in source and confirmed 4e3 in live chunk 375-ec3151eeb7452471.js."
+    },
+    {
+      "id": "c-05",
+      "claim": "An :after pseudo-element fills the gaps between expanded toasts so hovering across gaps does not drop the hover state",
+      "quote": "The hover state depends on whether you are hovering over one of the toasts, but there are also gaps between the toasts that don’t belong to any toast. Hovering over those areas would make the toasts lose their hover state. To address this, I add an :after pseudo-element to fill these gaps to maintain a consistent hover state.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Inspect Sonner's CSS for [data-sonner-toast]::after gap-bridging rules",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L283-L290",
+          "note": "[data-sonner-toast][data-expanded='true']::after { content: ''; position: absolute; left: 0; height: calc(var(--gap) + 1px); bottom: 100%; width: 100%; }"
+        },
+        {
+          "type": "digest",
+          "ref": "taste/measure/styles.css",
+          "note": "Present verbatim in live site inline CSS"
+        }
+      ],
+      "note": "Verified verbatim in both source and live site stylesheet."
+    },
+    {
+      "id": "c-06",
+      "claim": "State is managed via an Observer pattern without React Context so toast() can be called imperatively from anywhere",
+      "quote": "To avoid using React’s Context, I manage the state via the Observer Pattern. I subscribe to the observable object in the <Toaster /> component. Whenever the toast() function is called, the <Toaster /> component (the subscriber) is notified and updates its state.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Read Sonner's state.ts / observable implementation and check whether React.createContext is used for toast dispatching",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/state.ts#L27-L326",
+          "note": "class Observer with subscribe/publish/addToast/create/dismiss exported as ToastState singleton; zero React.createContext usage"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L667-L697",
+          "note": "Toaster subscribes to ToastState in useEffect"
+        }
+      ],
+      "note": "Verified: zero React Context; ToastState Observer singleton dispatches directly to subscribed <Toaster /> instances."
+    },
+    {
+      "id": "c-07",
+      "claim": "Sonner animations use CSS transforms (specifically percentage-based translateY) rather than layout properties",
+      "quote": "Sonner (a toast library I built) uses CSS transforms for all its animations. ... Animations in Sonner are done exclusively using translateY() with percentages.",
+      "source": "https://emilkowal.ski/ui/css-transforms",
+      "verify": "Check Sonner's CSS transition properties and transform rules to see whether only translateY(%) is animated or if opacity/height/translateX are also animated",
+      "verdict": "partly",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L89",
+          "note": "transition: transform 400ms, opacity 400ms, height 400ms, box-shadow 200ms — transitions layout property height as well as opacity and box-shadow"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L297-L327",
+          "note": "Stacked/expanded positions use pixel --lift-amount / --offset and scale(), and horizontal swipes use translateX()"
+        }
+      ],
+      "note": "Enter and non-swipe front exit use translateY(±100%), but stacked/expanded transforms use pixel offsets and scale(), horizontal swipes use translateX(), and height/opacity/box-shadow are also transitioned."
+    },
+    {
+      "id": "c-08",
+      "claim": "Expanded toast vertical offset is calculated as heightIndex * GAP + sum of heights of preceding toasts and applied via --offset",
+      "quote": "I calculate each toast’s expanded position by adding the heights of all preceding toasts and the gap between them. This value becomes the new translateY value when the user hovers over the toast area.",
+      "source": "https://emilkowal.ski/ui/building-a-toast-component",
+      "verify": "Read offset calculation and CSS --offset usage in Sonner's Toast component and styles.css",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L130-L150",
+          "note": "offset.current = heightIndex * gap + toastsHeightBefore"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L324-L327",
+          "note": "[data-mounted='true'][data-expanded='true'] { --y: translateY(calc(var(--lift) * var(--offset))); height: var(--initial-height); }"
+        }
+      ],
+      "note": "Verified verbatim in source and live bundle."
+    },
+    {
+      "id": "c-09",
+      "claim": "The hover lift interaction was removed in v2.0.4 because it caused hover state bugs",
+      "quote": "While it looks better with lift, it was causing some hover state bugs.",
+      "source": "https://github.com/emilkowalski/sonner/pull/644",
+      "verify": "Inspect current Sonner styles and live site bundle for absence of hover-lift rules on stacked toasts",
+      "verdict": "verified",
+      "evidence": [
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/index.tsx#L801-L858",
+          "note": "data-lifted attribute is never rendered on <ol data-sonner-toaster>"
+        },
+        {
+          "type": "code",
+          "ref": "https://github.com/emilkowalski/sonner/blob/main/src/styles.css#L54-L58",
+          "note": "Only a dormant coarse-pointer reset selector remains; no hover-lift transform rule exists in source or live CSS"
+        }
+      ],
+      "note": "Verified: hover lift is absent in both v2.0.8 source and the deployed homepage."
+    }
+  ]
+}

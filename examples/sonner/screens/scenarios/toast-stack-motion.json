@@ -1,0 +1,69 @@
+{
+  "id": "toast-stack-motion",
+  "start": "/",
+  "viewports": ["desktop", "phone"],
+  "aliases": {
+    "toast": {"source": "[data-sonner-toast]", "clone": "[data-toast-item]"},
+    "toast-front": {"source": "[data-sonner-toast][data-front='true']", "clone": "[data-toast-item][data-front='true']"},
+    "toast-second": {"source": "[data-sonner-toast][data-index='1']", "clone": "[data-toast-item][data-index='1']"},
+    "hero-cta": {"source": "role=button[name='Render a toast']", "clone": "role=button[name='Render a toast']"},
+    "expand-btn": {"source": "role=button[name='Expand']", "clone": "role=button[name='Expand']"}
+  },
+  "steps": [
+    {"do": "wait", "for": "text=Render a toast"},
+    {"do": "wait", "ms": 1300},
+
+    {"do": "trace", "name": "toast-enter", "on": "@toast-front", "props": ["transform", "opacity"],
+     "trigger": {"do": "click", "on": "@hero-cta", "label": "trigger toast for enter trace"}, "max_ms": 1200},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "trace", "name": "toast-enter-interrupt-early", "on": "@toast-front", "props": ["transform", "opacity"],
+     "trigger": {"do": "click", "on": "@hero-cta", "label": "trigger toast for early interrupt trace"},
+     "interrupt": {"at": 0.3, "trigger": {"do": "click", "on": "@hero-cta", "label": "interrupt mid-enter at 0.3"}},
+     "max_ms": 1500, "only": ["desktop"]},
+    {"do": "wait", "ms": 4200, "only": ["desktop"]},
+
+    {"do": "trace", "name": "toast-enter-interrupt-late", "on": "@toast-front", "props": ["transform", "opacity"],
+     "trigger": {"do": "click", "on": "@hero-cta", "label": "trigger toast for late interrupt trace"},
+     "interrupt": {"at": 0.7, "trigger": {"do": "click", "on": "@hero-cta", "label": "interrupt mid-enter at 0.7"}},
+     "max_ms": 1500, "only": ["desktop"]},
+    {"do": "wait", "ms": 4200, "only": ["desktop"]},
+
+    {"do": "click", "on": "@hero-cta", "label": "stack toast 1"},
+    {"do": "wait", "ms": 120},
+    {"do": "click", "on": "@hero-cta", "label": "stack toast 2"},
+    {"do": "wait", "ms": 120},
+    {"do": "click", "on": "@hero-cta", "label": "stack toast 3"},
+    {"do": "wait", "ms": 120},
+    {"do": "click", "on": "@hero-cta", "label": "stack toast 4 (hidden behind 3)"},
+    {"do": "wait", "ms": 500},
+    {"do": "shot", "screen": "toast", "state": "stack-collapsed"},
+    {"do": "probe", "name": "toast-stack-metrics", "js": "(() => { const items = Array.from(document.querySelectorAll('[data-sonner-toast],[data-toast-item]')); return { total: items.length, visible: items.filter(el => el.getAttribute('data-visible') === 'true').length, hiddenCount: items.filter(el => el.getAttribute('data-visible') === 'false').length, rects: items.slice(0, 3).map(el => ({ idx: Number(el.getAttribute('data-index')), expanded: el.getAttribute('data-expanded'), front: el.getAttribute('data-front'), h: Math.round(el.getBoundingClientRect().height), transform: getComputedStyle(el).transform })) }; })()"},
+
+    {"do": "trace", "name": "toast-expand", "on": "@toast-second", "props": ["transform", "height"],
+     "trigger": {"do": "hover", "on": "@toast-front", "label": "hover stack to expand"}, "max_ms": 1200, "only": ["desktop"]},
+    {"do": "shot", "screen": "toast", "state": "stack-expanded", "only": ["desktop"]},
+
+    {"do": "trace", "name": "toast-collapse", "on": "@toast-second", "props": ["transform", "height"],
+     "trigger": {"do": "hover", "on": "css=h1", "label": "move pointer away from stack to collapse"}, "max_ms": 1200, "only": ["desktop"]},
+    {"do": "wait", "ms": 4500},
+
+    {"do": "click", "on": "@hero-cta", "label": "trigger toast for timer hover-pause test", "only": ["desktop"]},
+    {"do": "wait", "ms": 1500, "only": ["desktop"]},
+    {"do": "hover", "on": "@toast-front", "label": "hover toast to pause 4000ms timer", "only": ["desktop"]},
+    {"do": "wait", "ms": 3500, "only": ["desktop"]},
+    {"do": "probe", "name": "toast-timer-pause", "only": ["desktop"], "js": "({ aliveWhileHoveredAt5s: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length >= 1 })"},
+    {"do": "hover", "on": "css=h1", "label": "unhover toast to resume remaining timer", "only": ["desktop"]},
+    {"do": "wait", "ms": 3500, "only": ["desktop"]},
+    {"do": "probe", "name": "toast-timer-resumed", "only": ["desktop"], "js": "({ dismissedAfterResume: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length === 0 })"},
+
+    {"do": "scroll", "to": "text=Position"},
+    {"do": "click", "on": "@expand-btn", "label": "enable Expand mode toast 1"},
+    {"do": "wait", "ms": 150},
+    {"do": "click", "on": "@expand-btn", "label": "enable Expand mode toast 2"},
+    {"do": "wait", "ms": 150},
+    {"do": "click", "on": "@expand-btn", "label": "enable Expand mode toast 3"},
+    {"do": "wait", "ms": 500},
+    {"do": "shot", "screen": "toast", "state": "expand-prop"}
+  ]
+}

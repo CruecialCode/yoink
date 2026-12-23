@@ -1,0 +1,23 @@
+YOINK     2.0.0
+
+Open your project in Codex or Claude Code and give the agent this folder.
+For the full set, try asking it this.
+
+    Install the 12 Yoink skills here from the attached folder.
+    Preview the install first. Preserve my edits. Run yoink-setup
+    and show me the drawer example working from this project.
+
+For Yoink alone, use the offline installer with --core. Run from this folder,
+using your project path and either codex or claude-code.
+
+    node install.mjs codex "/path/to/project" --core
+    node install.mjs codex "/path/to/project" --core --apply
+
+To try the drawer without installing anything, run
+
+    node skills/yoink/scripts/demo.mjs
+
+The scripts use Node 22 or newer. For a manual or offline install, open
+skills/yoink-setup/references/install.md
+
+See what you can make at https://cruecialcode.github.io/yoink-skills/

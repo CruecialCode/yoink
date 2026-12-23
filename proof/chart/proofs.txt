@@ -1,0 +1,27 @@
+Chart room · fictional house marked proofs for horizontal, zero-based, linear axes.
+A job lists the strictly positive data span in units, the horizontal length between end ticks in pixels, and the width of the widest printed label in pixels. Return the approved regular interval in data units. The approved interval may leave the last labeled tick short of the endpoint.
+“Use the label after formatting. Give it six pixels of room on either side. Count only slots that fit whole, even if one pixel short. For tiny multiples, budget for at least two slots.”
+“I kept the new art director’s 1, 2, 5 steps. You are trading a label that’s too loose for one that’s too tight. Look at the ratio on either side of the step. Do not split the difference with a ruler.”
+Accepted proofs, with all widths measured in pixels.
+span,axisWidth,labelWidth,step
+100,480,36,10
+100,239,36,20
+100,240,36,20
+100,130,64,50
+190,300,18,20
+10,95,20,5
+10,400,28,1
+14.14,400,28,1
+14.15,400,28,2
+20,400,28,2
+31.62,400,28,2
+31.63,400,28,5
+40,400,28,5
+50,400,28,5
+70.71,400,28,5
+70.72,400,28,10
+95,400,28,10
+0.75,500,34,0.1
+1320,560,43,100
+27,649,52,2
+17000,820,61,2000

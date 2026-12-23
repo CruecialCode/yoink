@@ -1,0 +1,16 @@
+
+#### top-stack-hover (desktop)
+  clone vs clone (noise):
+    click top-center       n= 26 count≠ 0  l:0 t:0.82@63 w:0 h:0 o:0.01 ko:0
+    click Render a toast   n= 14 count≠ 0  l:0.05 t:0.46 w:0.11 h:0.03 o:0.01 ko:0.01
+    click Render a toast   n= 47 count≠ 0  l:0.13 t:0.98@134 w:0.27 h:0.05 o:0.01 ko:0.01
+    hover 720,60           n= 48 count≠ 0  l:0.35 t:2.82@80 w:0.7@80 h:0.14 o:0 ko:0.02
+    hover 700,450          n= 54 count≠ 0  l:0.14 t:1.16@99 w:0.28 h:0.06 o:0 ko:0.01
+  source vs clone:
+    click top-center       n= 26 count≠ 0  l:0 t:0.65@129 w:0 h:0 o:0.01 ko:0
+    click Render a toast   n= 14 count≠ 0  l:0.22 t:1.78@95 w:0.43 h:0.1 o:0.02 ko:0.02
+      END source ["SonnerAn opini|542,14.69,356x73.69|o0.87|nb0|rgb(255, 255, 255)","Event has been|549.78,37.84,340.45x70.47|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|542,14.68,356x73.69|o0.87|nb0|rgb(255, 255, 255)","Event has been|549.77,37.84,340.45x70.47|o1|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 47 count≠ 0  l:0.07 t:0.41 w:0.13 h:0.03 o:0.01 ko:0.01
+    hover 720,60           n= 49 count≠ 0  l:0.18 t:1.43@181 w:0.36 h:0.08 o:0 ko:0.01
+    hover 700,450          n= 53 count≠ 0  l:0.35 t:2.76@101 w:0.68@101 h:0.14 o:0 ko:0.02

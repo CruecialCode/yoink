@@ -1,0 +1,81 @@
+<section class="piece" id="toast-stack" data-kind="signature" data-name="Toast stack: three, collapsed" data-w="960">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: grid; place-items: end center; height: 360px; background: var(--color-ground); font-family: var(--font-sans); }
+      .stack { position: relative; width: 356px; height: 120px; margin-bottom: 48px; }
+      .toast { position: absolute; inset: auto 0 0 0; box-sizing: border-box; padding: var(--space-4); border-radius: var(--radius-control);
+               background: var(--color-ground); color: var(--color-ink); border: var(--border-hairline);
+               box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+               font-size: var(--type-body-size); line-height: var(--type-body-line); font-weight: var(--type-body-weight); }
+      .toast:nth-child(1) { transform: translateY(-48px) scale(0.9); transform-origin: top center; opacity: 0.6; }
+      .toast:nth-child(2) { transform: translateY(-34px) scale(0.95); transform-origin: top center; }
+      .toast small { display: block; color: var(--color-ink-soft); font-size: var(--type-small-size); }
+    </style>
+    <div class="stack">
+      <div class="toast">Event created</div>
+      <div class="toast">Event created</div>
+      <div class="toast">Event has been created<small>Monday, January 3rd at 6:00pm</small></div>
+    </div>
+  </template>
+</section>
+<section class="piece" id="primary-action" data-kind="element" data-name="Button: primary, every state" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; justify-content: center; padding: 40px 24px; background: var(--color-ground); }
+      button { font: inherit; font-family: var(--font-sans); font-size: var(--type-small-size); font-weight: var(--type-small-weight);
+               color: var(--color-ground); background: var(--color-ink); border: 0; border-radius: var(--radius-control);
+               padding: var(--space-2) var(--space-4); cursor: pointer;
+               transition: opacity var(--motion-hover-duration) var(--motion-hover-easing); }
+      button:hover, button.hover { opacity: 0.85; }
+      button:active, button.press { transform: scale(0.97); }
+      button:focus-visible, button.focus { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+      button:disabled { opacity: 0.35; cursor: not-allowed; }
+      @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+    </style>
+    <button type="button">Rest</button>
+    <button type="button" class="hover">Hover</button>
+    <button type="button" class="press">Press</button>
+    <button type="button" class="focus">Focus</button>
+    <button type="button" disabled>Disabled</button>
+  </template>
+</section>
+<section class="piece" id="text-field" data-kind="element" data-name="Field: rest, focus, error" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: grid; gap: var(--space-2); padding: 32px; background: var(--color-ground); font-family: var(--font-sans); }
+      input { font: inherit; font-size: var(--type-body-size); color: var(--color-ink); background: var(--color-ground);
+              border: var(--border-hairline); border-radius: var(--radius-control); padding: var(--space-2); }
+      input:focus-visible, input.focus { outline: none; border-color: var(--color-ink-soft); }
+      input.error { border-color: var(--color-accent); }
+    </style>
+    <input type="text" value="Rest" aria-label="Rest">
+    <input type="text" class="focus" value="Focus" aria-label="Focus">
+    <input type="text" class="error" value="Error" aria-label="Error">
+  </template>
+</section>
+<section class="piece" id="toast-enter" data-kind="motion" data-name="Toast enter: 400ms ease, from below" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: grid; place-items: end center; height: 200px; background: var(--color-ground); overflow: hidden; font-family: var(--font-sans); }
+      .toast { width: 280px; margin-bottom: 32px; padding: var(--space-4); border-radius: var(--radius-control); border: var(--border-hairline);
+               background: var(--color-ground); color: var(--color-ink); font-size: var(--type-body-size);
+               animation: enter 2400ms var(--motion-enter-easing) infinite; animation-play-state: var(--yoink-play, running); }
+      @keyframes enter { 0% { transform: translateY(100%); opacity: 0; } 16.7%, 80% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .toast { animation: none; } }
+    </style>
+    <div class="toast">Event has been created</div>
+  </template>
+</section>
+<section class="piece" id="settings-row" data-kind="application" data-name="Application: a settings list" data-w="420">
+  <template shadowrootmode="open">
+    <style>
+      :host { display: block; padding: 24px; background: var(--color-ground); font-family: var(--font-sans); color: var(--color-ink); }
+      .row { display: flex; justify-content: space-between; padding: var(--space-4) 0; border-bottom: var(--border-hairline);
+             font-size: var(--type-body-size); line-height: var(--type-body-line); }
+      .row span:last-child { color: var(--color-ink-soft); }
+    </style>
+    <div class="row"><span>Position</span><span>Bottom right</span></div>
+    <div class="row"><span>Duration</span><span>4 seconds</span></div>
+    <div class="row"><span>Expand on hover</span><span>On</span></div>
+  </template>
+</section>

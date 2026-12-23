@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Writing"
+  short_description: "Find the editorial move and write a new piece"
+  default_prompt: "Use $yoink-writing to learn from these edits and write the new brief in my voice."
+  brand_color: "#FF4E13"

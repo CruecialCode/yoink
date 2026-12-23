@@ -1,0 +1,136 @@
+{
+  "round": 5,
+  "at": "2026-12-16T09:10:25Z",
+  "rows": 327,
+  "matched": 320,
+  "built": 7,
+  "not_started": 0,
+  "improved": 0,
+  "diverged": 0,
+  "parity": 0.979,
+  "parity_hard": 0.948,
+  "done": 0.979,
+  "changed": 0,
+  "improved_share": 0,
+  "protected": {
+    "rows": 30,
+    "matched": 30,
+    "changed": 0,
+    "parity": 1
+  },
+  "by_kind": {
+    "screen": {
+      "rows": 2,
+      "matched": 2,
+      "parity": 1
+    },
+    "state": {
+      "rows": 64,
+      "matched": 63,
+      "parity": 0.984
+    },
+    "element": {
+      "rows": 4,
+      "matched": 1,
+      "parity": 0.25
+    },
+    "interaction": {
+      "rows": 9,
+      "matched": 9,
+      "parity": 1
+    },
+    "motion": {
+      "rows": 12,
+      "matched": 10,
+      "parity": 0.833
+    },
+    "sound": {
+      "rows": 1,
+      "matched": 1,
+      "parity": 1
+    },
+    "copy": {
+      "rows": 130,
+      "matched": 129,
+      "parity": 0.992
+    },
+    "data": {
+      "rows": 21,
+      "matched": 21,
+      "parity": 1
+    },
+    "token": {
+      "rows": 84,
+      "matched": 84,
+      "parity": 1
+    }
+  },
+  "by_priority": {
+    "P0": {
+      "rows": 32,
+      "matched": 32,
+      "parity": 1
+    },
+    "P1": {
+      "rows": 283,
+      "matched": 281,
+      "parity": 0.993
+    },
+    "P2": {
+      "rows": 12,
+      "matched": 7,
+      "parity": 0.583
+    }
+  },
+  "top_misses": [
+    {
+      "id": "motion-copy-icon-swap",
+      "title": "Copy buttons: on click the clipboard icon fades 1 to 0 and shrinks to 0.5 over about 150ms, then the check icon fades 0 to 1 and grows 0.5 to 1 over about 150ms; the same in reverse 2000ms later",
+      "priority": "P1",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "copy-home-3-days-left-to-enroll",
+      "title": "\", 3 days left to enroll!\"",
+      "priority": "P1",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "state-banner-first-paint-built-count",
+      "title": "On load the banner first shows the day count baked into the server HTML at the last build ('8 days left' on 2026-12-16), then the live count on hydration: about 80ms later on a cold load, one frame on a warm one",
+      "priority": "P2",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "el-banner-text-line-height",
+      "title": "Announcement banner text spans: line-height 21px, so each span box is 21px tall at y=9 and a text selection highlight in the banner is 21px tall",
+      "priority": "P2",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "el-code-token-spans",
+      "title": "Code lines: a token span includes its leading space (Toaster 62.41px wide at x=479.44, toast 54.61px at x=549.66), so glyphs land on the source's sub-pixel positions",
+      "priority": "P2",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "el-footer-avatar-asset",
+      "title": "Footer avatar: 24x24 image with loading=lazy, the bitmap the source serves",
+      "priority": "P2",
+      "protected": false,
+      "status": "built"
+    },
+    {
+      "id": "motion-copy-icon-swap-reduced-motion",
+      "title": "Copy buttons with prefers-reduced-motion: reduce: the icon swap still animates exactly as without it (clipboard out over 150ms to opacity 0 and scale 0.5, check in over 150ms, reversed at 2000ms)",
+      "priority": "P2",
+      "protected": false,
+      "status": "built"
+    }
+  ]
+}

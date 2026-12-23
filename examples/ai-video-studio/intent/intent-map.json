@@ -1,0 +1,1000 @@
+{
+  "ruled_by": "Gemini 4 Neon",
+  "items": [
+    {
+      "id": "motion-all-300ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 300ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-all-500ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 500ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-all-1000ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 1000ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-all-150ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 150ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-background-color-200ms-ease",
+      "kind": "motion",
+      "subject": "transition background-color 200ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-transform-100ms-ease",
+      "kind": "motion",
+      "subject": "transition transform 100ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-all-300ms-cubic-bezier-0-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 300ms cubic-bezier(0, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-all-700ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 700ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-color-200ms-ease",
+      "kind": "motion",
+      "subject": "transition color 200ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-opacity-150ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition opacity 150ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-opacity-200ms-cubic-bezier-0-16-1-0-32-1",
+      "kind": "motion",
+      "subject": "transition opacity 200ms cubic-bezier(0.16, 1, 0.32, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-transform-1000ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition transform 1000ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-pulse",
+      "kind": "motion",
+      "subject": "animation pulse 8000ms cubic-bezier(0.4, 0, 0.6, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-float-gentle",
+      "kind": "motion",
+      "subject": "animation float-gentle 6000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-perforationsscroll",
+      "kind": "motion",
+      "subject": "animation perforationsScroll 28000ms linear",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-photosway1",
+      "kind": "motion",
+      "subject": "animation photoSway1 8000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-photosway2",
+      "kind": "motion",
+      "subject": "animation photoSway2 9000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-photosway3",
+      "kind": "motion",
+      "subject": "animation photoSway3 7000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-ropeslacksway",
+      "kind": "motion",
+      "subject": "animation ropeSlackSway 12000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-filmgrain",
+      "kind": "motion",
+      "subject": "animation filmGrain 8000ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-filmscroll",
+      "kind": "motion",
+      "subject": "animation filmScroll 28000ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "motion-projectorlight",
+      "kind": "motion",
+      "subject": "animation projectorLight 12000ms ease-in-out",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json",
+          "note": "Generated Tailwind/template transition or keyframe rule; slop-catalog patterns are ruled on their pattern-* entries. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": "Template CSS motion rule; see corresponding pattern-* slop rulings."
+    },
+    {
+      "id": "pattern-layout-cards-in-cards",
+      "kind": "layout",
+      "subject": "the layout: div.flex-shrink-0 inside div.relative",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#layout-cards-in-cards",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-06.png",
+          "note": "46 nested gradient/bordered cards inside dark frames inside section boxes with no functional object-containment model (stock template nesting)."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Never motivated by any product domain need."
+        }
+      ],
+      "slop": "layout-cards-in-cards",
+      "judge": null,
+      "note": "Decorative nested cards inside cards (46 hits) without real object containment."
+    },
+    {
+      "id": "pattern-layout-eyebrow-every-heading",
+      "kind": "layout",
+      "subject": "the layout: \"Featured Work\" above \"Creative Productions\"",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#layout-eyebrow-every-heading",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-04.png",
+          "note": "6 of 7 headings (85.7%) repeat stock dot-flanked eyebrows including tautological Recognition & Achievement above Awards & Recognition."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Deleting every eyebrow loses zero factual taxonomy."
+        }
+      ],
+      "slop": "layout-eyebrow-every-heading",
+      "judge": null,
+      "note": "6 of 7 sections carry redundant dot-flanked eyebrows that add no taxonomy or data."
+    },
+    {
+      "id": "pattern-layout-icon-card-row",
+      "kind": "layout",
+      "subject": "the layout: 4 cards: \"BOUNTY: $8,500\", \"BOUNTY: $6,200\", \"BOUNTY: $11,800\", \"BOUNTY: $9,300\"",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#layout-icon-card-row",
+          "note": "Detector matched 4+3 team WANTED cards."
+        },
+        {
+          "type": "specific",
+          "ref": "taste/measure/shots/desktop-09.png",
+          "note": "Layout is a 4+3 team portrait poster grid rather than a 3-icon feature-benefit row; detector false positive on layout pattern. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "layout-icon-card-row",
+      "judge": null,
+      "note": "False positive for 3-icon-card-row: layout is a 4+3 team portrait grid, not three interchangeable feature icons."
+    },
+    {
+      "id": "pattern-motion-infinite-pulse",
+      "kind": "motion",
+      "subject": "the motion: pulse 8000ms infinite on 15",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#motion-infinite-pulse",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-05.png",
+          "note": "15 static decorative eyebrow/status dots run Tailwind animate-pulse 8000ms infinite with zero live process or loading skeleton."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Loops forever on a static page with nothing in flight."
+        }
+      ],
+      "slop": "motion-infinite-pulse",
+      "judge": null,
+      "note": "15 decorative dots pulse indefinitely on a static landing page with nothing in flight."
+    },
+    {
+      "id": "pattern-visual-dark-glow",
+      "kind": "component",
+      "subject": "the look: 2 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-dark-glow",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-07.png",
+          "note": "Two stock blur-3xl/blur-2xl blobs (bg-red-900/20, bg-amber-900/15) sit behind a static darkroom marketing section as generic mood glow."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Not an interactive light source or established brand identity."
+        }
+      ],
+      "slop": "visual-dark-glow",
+      "judge": null,
+      "note": "Stock blur-3xl/blur-2xl atmospheric blobs added for background mood."
+    },
+    {
+      "id": "pattern-imagery-stock-filler",
+      "kind": "imagery",
+      "subject": "the imagery: 6 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#imagery-stock-filler",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-07.png",
+          "note": "All 6 capability cards use generic images.unsplash.com stock photos (sticky notes, vintage film reel, theater seats, SOCIAL MEDIA letter tiles)."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Interchangeable stock photography showing no real studio output."
+        }
+      ],
+      "slop": "imagery-stock-filler",
+      "judge": null,
+      "note": "All 6 capability cards use interchangeable Unsplash stock photography."
+    },
+    {
+      "id": "pattern-interaction-hover-on-inert",
+      "kind": "interaction",
+      "subject": "the behaviour: 24 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#interaction-hover-on-inert",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "inconsistent",
+          "ref": "taste/measure/dom.html",
+          "note": "24 non-clickable, non-focusable display divs carry hover: visual transitions despite doing nothing on click."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Promises clickability on inert marketing cards."
+        }
+      ],
+      "slop": "interaction-hover-on-inert",
+      "judge": null,
+      "note": "24 inert divs react on hover despite doing nothing on click."
+    },
+    {
+      "id": "pattern-interaction-no-form-states",
+      "kind": "interaction",
+      "subject": "the behaviour: 1 element matches",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#interaction-no-form-states",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "inconsistent",
+          "ref": "taste/measure/shots/desktop-12.png",
+          "note": "Multi-field Get In Touch form (Name, Email, Message) lacks required, aria-required, aria-invalid, and aria-describedby attributes."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Unvalidated generator form shell."
+        }
+      ],
+      "slop": "interaction-no-form-states",
+      "judge": null,
+      "note": "Multi-field contact form omits required and validation accessibility attributes."
+    },
+    {
+      "id": "pattern-layout-numbered-markers",
+      "kind": "layout",
+      "subject": "the layout: 01",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#layout-numbered-markers",
+          "note": "01..05 repeated in horizontal filmstrip marquee."
+        },
+        {
+          "type": "specific",
+          "ref": "taste/measure/shots/desktop-06.png",
+          "note": "01 Concept -> 02 Storyboard -> 03 AI Production -> 04 Post-production -> 05 Master Delivery is a genuine ordered film production pipeline. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "layout-numbered-markers",
+      "judge": null,
+      "note": "Intentional ordered sequence: 01–05 represent real chronological film production steps."
+    },
+    {
+      "id": "pattern-motion-hover-lift-every-card",
+      "kind": "motion",
+      "subject": "the motion: 18 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#motion-hover-lift-every-card",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/dom.html",
+          "note": "18 elements share generic hover:-translate-y / hover:scale-10* lift across inert display cards regardless of interactivity."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Does not differentiate clickable controls from static surfaces."
+        }
+      ],
+      "slop": "motion-hover-lift-every-card",
+      "judge": null,
+      "note": "18 elements share generic hover lift/scale regardless of clickability."
+    },
+    {
+      "id": "pattern-motion-unmotivated-effects",
+      "kind": "motion",
+      "subject": "the motion: animation:float-gentle 6s ease-in-out infinite",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#motion-unmotivated-effects",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json#keyframes",
+          "note": "Unmotivated infinite keyframes (float-gentle 6s, pulse-glow 3s, photoSway1-3, ropeSlackSway, projectorLight) loop continuously on static marketing blocks."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Communicates no state and guides no action."
+        }
+      ],
+      "slop": "motion-unmotivated-effects",
+      "judge": null,
+      "note": "Continuous ambient float/glow/sway animations with no state or interaction trigger."
+    },
+    {
+      "id": "pattern-visual-bordered-everything",
+      "kind": "component",
+      "subject": "the look: div.relative 1152x967",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-bordered-everything",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json#counts",
+          "note": "165 bordered elements and 26 large boxed containers (up to 1184x1219) wrap marketing sections instead of using whitespace and typographic hierarchy."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Marketing page, not a dense multi-pane workspace tool."
+        }
+      ],
+      "slop": "visual-bordered-everything",
+      "judge": null,
+      "note": "165 bordered elements and 26 large boxed containers on a marketing page."
+    },
+    {
+      "id": "pattern-visual-glassmorphism",
+      "kind": "component",
+      "subject": "the look: 4 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-glassmorphism",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "inconsistent",
+          "ref": "taste/measure/dom.html",
+          "note": "backdrop-blur-sm applied to an opaque bg-red-600 CTA button and static white-ground pill (24 FPS / 5-7 Days / Cinema Quality) with nothing scrolling beneath."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Stock glassmorphism utility pasted onto opaque and static surfaces."
+        }
+      ],
+      "slop": "visual-glassmorphism",
+      "judge": null,
+      "note": "Stock backdrop-blur applied to opaque buttons and static badges over plain surfaces."
+    },
+    {
+      "id": "pattern-visual-indigo-accent",
+      "kind": "component",
+      "subject": "the look: #7c3aed",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-indigo-accent",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "inconsistent",
+          "ref": "taste/measure/shots/desktop-03.png",
+          "note": "Stock Tailwind violet (#7c3aed) appears on Commercial tag and eyebrow dots while the primary brand CTA and bounty badges use crimson red (#dc2626)."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Uncoordinated default violet accent unrelated to brand palette."
+        }
+      ],
+      "slop": "visual-indigo-accent",
+      "judge": null,
+      "note": "Uncoordinated stock violet (#7c3aed) accent unrelated to the crimson/amber brand palette."
+    },
+    {
+      "id": "pattern-visual-pill-overload",
+      "kind": "component",
+      "subject": "the look: 140 pill-shaped elements",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-pill-overload",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json#counts",
+          "note": "140 pill-shaped elements spread across dots, badges, perforations, pins, and buttons with no single reserved semantic role (vs 0 on Sonner)."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Generic rounded-full overuse across unrelated UI elements."
+        }
+      ],
+      "slop": "visual-pill-overload",
+      "judge": null,
+      "note": "140 pill-shaped elements across unrelated UI roles (vs 0 on Sonner)."
+    },
+    {
+      "id": "pattern-code-transition-all",
+      "kind": "component",
+      "subject": "the code: 27 elements match",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#code-transition-all",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/dom.html",
+          "note": "27 elements apply Tailwind indiscriminate transition-all across inputs, cards, and wrappers instead of scoping transitions to composited properties."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Stock Tailwind utility shorthand applied broadly."
+        }
+      ],
+      "slop": "code-transition-all",
+      "judge": null,
+      "note": "27 elements use Tailwind transition-all indiscriminately."
+    },
+    {
+      "id": "pattern-copy-rule-of-three",
+      "kind": "copy",
+      "subject": "the copy: VFX, color grading, and audio mixing",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#copy-rule-of-three",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/copy.json",
+          "note": "8 triplet constructions (rate 10.4) repeat formulaic em-dash + three-item AI marketing cadences across nearly every capability card."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Default LLM landing-page phrasing cadence."
+        }
+      ],
+      "slop": "copy-rule-of-three",
+      "judge": null,
+      "note": "Formulaic AI triplet-and-em-dash copy cadence across 8 blocks (rate 10.4)."
+    },
+    {
+      "id": "pattern-layout-stock-email-close",
+      "kind": "layout",
+      "subject": "the layout: 1 element matches",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#layout-stock-email-close",
+          "note": "Matched last-section form input[type=email]."
+        },
+        {
+          "type": "specific",
+          "ref": "taste/measure/shots/desktop-12.png",
+          "note": "Closing section is a 3-field studio Get In Touch project inquiry form matching the page CTA rather than a generic newsletter signup. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "layout-stock-email-close",
+      "judge": null,
+      "note": "False positive for newsletter close: closing form is a project-inquiry contact form aligned with the agency goal."
+    },
+    {
+      "id": "pattern-motion-one-easing-one-duration",
+      "kind": "motion",
+      "subject": "the motion: all 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#motion-one-easing-one-duration",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/digest.json#transition",
+          "note": "50 transitions (87.7%) reuse Tailwind default cubic-bezier(0.4, 0, 0.2, 1) on transition-all across uncoordinated 150ms–1000ms durations."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. No named motion token system or easing design."
+        }
+      ],
+      "slop": "motion-one-easing-one-duration",
+      "judge": null,
+      "note": "Default Tailwind curve reused on 87.7% of transitions without a motion system."
+    },
+    {
+      "id": "pattern-visual-decorative-grid-background",
+      "kind": "component",
+      "subject": "the look: radial-gradient(circle at 30% 30%, rgba(71, 85, 105, 0.03) 1px, transparent 1px…",
+      "class": "slop",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#visual-decorative-grid-background",
+          "note": "Detected by Y slop scan."
+        },
+        {
+          "type": "center",
+          "ref": "taste/measure/shots/desktop-05.png",
+          "note": "Subtle radial-gradient dot-grid background sits behind marketing copy in the How We Create Magic section; nothing is drawn or measured on it."
+        },
+        {
+          "type": "unmentioned",
+          "ref": "reports/stage-0.md",
+          "note": "No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template. Purely decorative background texture."
+        }
+      ],
+      "slop": "visual-decorative-grid-background",
+      "judge": null,
+      "note": "Decorative dot-grid background texture with no functional canvas or alignment role."
+    },
+    {
+      "id": "pattern-code-component-drift",
+      "kind": "component",
+      "subject": "the code",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "unmentioned",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Judge-only catalog item not evaluated by an external blind judge in this read-only Part 2 comparison. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "code-component-drift",
+      "judge": null,
+      "note": "Judge-only catalog item; outside read-only Part 2 candidate rulings."
+    },
+    {
+      "id": "pattern-imagery-crude-svg-illustration",
+      "kind": "imagery",
+      "subject": "the imagery",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "unmentioned",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Judge-only catalog item not evaluated by an external blind judge in this read-only Part 2 comparison. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "imagery-crude-svg-illustration",
+      "judge": null,
+      "note": "Judge-only catalog item; outside read-only Part 2 candidate rulings."
+    },
+    {
+      "id": "pattern-layout-hero-misses-screen",
+      "kind": "layout",
+      "subject": "the layout",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "unmentioned",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Judge-only catalog item not evaluated by an external blind judge in this read-only Part 2 comparison. No team essays (Stage 1) or public user voice (Stage 2) exist for this Lovable template."
+        }
+      ],
+      "slop": "layout-hero-misses-screen",
+      "judge": null,
+      "note": "Judge-only catalog item; outside read-only Part 2 candidate rulings."
+    }
+  ]
+}

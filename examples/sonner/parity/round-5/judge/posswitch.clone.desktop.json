@@ -1,0 +1,320 @@
+[
+  {
+    "from": "bottom-right",
+    "to": "top-left",
+    "wait": 500,
+    "frames": [
+      [
+        -1,
+        "bottom-right n1 | Sonne 1060,802 o1 F"
+      ],
+      [
+        15,
+        "top-left n1 | Sonne 24,-50 o0 unmounted F"
+      ],
+      [
+        32,
+        "top-left n1 | Event 24,-50 o0 F ; Sonne 24,-50 o0"
+      ],
+      [
+        48,
+        "top-left n1 | Event 24,-48 o0.03 F ; Sonne 24,-47 o0.03 rm"
+      ],
+      [
+        65,
+        "top-left n1 | Event 24,-44 o0.07 F ; Sonne 24,-45 o0 rm"
+      ],
+      [
+        82,
+        "top-left n1 | Event 24,-40 o0.14 F ; Sonne 24,-42 o0 rm"
+      ],
+      [
+        99,
+        "top-left n1 | Event 24,-33 o0.22 F ; Sonne 24,-38 o0 rm"
+      ],
+      [
+        116,
+        "top-left n1 | Event 24,-27 o0.31 F ; Sonne 24,-32 o0 rm"
+      ],
+      [
+        132,
+        "top-left n1 | Event 24,-20 o0.41 F ; Sonne 24,-25 o0 rm"
+      ],
+      [
+        199,
+        "top-left n1 | Event 24,2 o0.71 F ; Sonne 24,4 o0 rm"
+      ],
+      [
+        265,
+        "top-left n1 | Event 24,15 o0.87 F"
+      ],
+      [
+        332,
+        "top-left n1 | Event 24,21 o0.96 F"
+      ],
+      [
+        399,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        465,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        532,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        598,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        665,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        732,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        798,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        865,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        932,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        998,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        1065,
+        "top-left n1 | Event 24,24 o1 F"
+      ],
+      [
+        1132,
+        "top-left n1 | Event 24,24 o1 F"
+      ]
+    ],
+    "shots": [
+      "parity/round-5/judge/posswitch-top-left-100ms.clone.desktop.png"
+    ]
+  },
+  {
+    "from": "top-left",
+    "to": "bottom-center",
+    "wait": 1500,
+    "frames": [
+      [
+        -1,
+        "top-left n1 | Sonne 24,24 o1 F"
+      ],
+      [
+        18,
+        "bottom-center n1 | Sonne 542,876 o0 unmounted F"
+      ],
+      [
+        34,
+        "bottom-center n1 | Event 542,876 o0 F ; Sonne 542,876 o0"
+      ],
+      [
+        51,
+        "bottom-center n1 | Event 542,874 o0.03 F ; Sonne 542,874 o0.03 rm"
+      ],
+      [
+        66,
+        "bottom-center n1 | Event 542,871 o0.07 F ; Sonne 542,873 o0 rm"
+      ],
+      [
+        84,
+        "bottom-center n1 | Event 542,866 o0.14 F ; Sonne 542,872 o0 rm"
+      ],
+      [
+        101,
+        "bottom-center n1 | Event 542,860 o0.22 F ; Sonne 542,870 o0 rm"
+      ],
+      [
+        118,
+        "bottom-center n1 | Event 542,853 o0.31 F ; Sonne 542,867 o0 rm"
+      ],
+      [
+        134,
+        "bottom-center n1 | Event 542,846 o0.41 F ; Sonne 542,865 o0 rm"
+      ],
+      [
+        200,
+        "bottom-center n1 | Event 542,824 o0.71 F ; Sonne 542,852 o0 rm"
+      ],
+      [
+        267,
+        "bottom-center n1 | Event 542,812 o0.87 F"
+      ],
+      [
+        333,
+        "bottom-center n1 | Event 542,805 o0.96 F"
+      ],
+      [
+        400,
+        "bottom-center n1 | Event 542,803 o1 F"
+      ],
+      [
+        467,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        534,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        599,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        666,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        733,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        800,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        867,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        934,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        1000,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        1066,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ],
+      [
+        1133,
+        "bottom-center n1 | Event 542,802 o1 F"
+      ]
+    ],
+    "shots": [
+      "parity/round-5/judge/posswitch-bottom-center-100ms.clone.desktop.png"
+    ]
+  },
+  {
+    "from": "bottom-center",
+    "to": "bottom-right",
+    "wait": 2500,
+    "frames": [
+      [
+        -1,
+        "bottom-center n1 | Sonne 542,802 o1 F"
+      ],
+      [
+        16,
+        "bottom-right n1 | Sonne 1060,876 o0 unmounted F"
+      ],
+      [
+        33,
+        "bottom-right n1 | Event 1060,876 o0 F ; Sonne 1060,876 o0"
+      ],
+      [
+        49,
+        "bottom-right n1 | Event 1060,874 o0.03 F ; Sonne 1060,874 o0.03 rm"
+      ],
+      [
+        66,
+        "bottom-right n1 | Event 1060,871 o0.07 F ; Sonne 1060,873 o0 rm"
+      ],
+      [
+        82,
+        "bottom-right n1 | Event 1060,866 o0.14 F ; Sonne 1060,872 o0 rm"
+      ],
+      [
+        100,
+        "bottom-right n1 | Event 1060,860 o0.22 F ; Sonne 1060,870 o0 rm"
+      ],
+      [
+        115,
+        "bottom-right n1 | Event 1060,853 o0.31 F ; Sonne 1060,867 o0 rm"
+      ],
+      [
+        133,
+        "bottom-right n1 | Event 1060,846 o0.41 F ; Sonne 1060,865 o0 rm"
+      ],
+      [
+        199,
+        "bottom-right n1 | Event 1060,824 o0.71 F ; Sonne 1060,852 o0 rm"
+      ],
+      [
+        265,
+        "bottom-right n1 | Event 1060,812 o0.87 F"
+      ],
+      [
+        332,
+        "bottom-right n1 | Event 1060,805 o0.96 F"
+      ],
+      [
+        400,
+        "bottom-right n1 | Event 1060,803 o1 F"
+      ],
+      [
+        466,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        531,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        599,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        665,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        732,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        800,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        867,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        931,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        998,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        1065,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ],
+      [
+        1133,
+        "bottom-right n1 | Event 1060,802 o1 F"
+      ]
+    ],
+    "shots": [
+      "parity/round-5/judge/posswitch-bottom-right-100ms.clone.desktop.png"
+    ]
+  }
+]

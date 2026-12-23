@@ -1,0 +1,14 @@
+Default life [4012,4014] tags same list 29 nodes 3
+Description life [4001,3998] tags same list 29 nodes 4
+Success life [4001,3990] tags same list 29 nodes 6
+Info life [3998,4005] tags same list 29 nodes 6
+Warning life [4017,4005] tags same list 29 nodes 6
+Error life [4008,4011] tags same list 29 nodes 6
+Action life [4016,4008] tags same list 29 nodes 4
+Custom life ["still there after 9 s","still there after 9 s"] tags same list 29 nodes 4
+Rich Colors Success life [4008,3991] tags same list 29 nodes 6
+Rich Colors Error life [4009,4008] tags same list 29 nodes 6
+Rich Colors Info life [3996,4006] tags same list 29 nodes 6
+Rich Colors Warning life [3996,3996] tags same list 29 nodes 6
+Close Button life [3996,3995] tags same list 29 nodes 8
+Headless life [4011,3995] tags DIFF list 29 nodes 0

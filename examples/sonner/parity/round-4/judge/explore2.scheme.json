@@ -1,0 +1,22 @@
+{
+ "scheme": {
+  "source": {
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "toastBg": "rgb(255, 255, 255)",
+   "toastColor": "rgb(23, 23, 23)",
+   "theme": "light",
+   "h1": "rgb(23, 23, 23)",
+   "shot": "parity/round-4/judge/scheme-dark.source.desktop.png"
+  },
+  "clone": {
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "toastBg": "rgb(255, 255, 255)",
+   "toastColor": "rgb(23, 23, 23)",
+   "theme": "light",
+   "h1": "rgb(23, 23, 23)",
+   "shot": "parity/round-4/judge/scheme-dark.clone.desktop.png"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+
+#### pos-double (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 29 count≠ 0  l:0 t:0.49 w:0 h:0 o:0.01 ko:0
+    click top-left         n=  8 count≠ 0  l:0.02 t:0.89@129 w:0.04 h:0.01 o:0.01 ko:0.01
+      END source ["Event has been|24,-7.25,356x73.69|o0.58|nb0|rgb(255, 255, 255)","SonnerAn opini|24.14,-9.97,355.71x73.63|o0|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|24,-7.26,356x73.69|o0.58|nb0|rgb(255, 255, 255)","SonnerAn opini|24.14,-9.97,355.71x73.63|o0|nb0|rgb(255, 255, 255)"]
+    click bottom-center    n= 90 count≠ 0  l:0.02 t:0.57 w:0.03 h:0.38 o:0.01 ko:0.01
+  source vs clone:
+    click Render a toast   n= 29 count≠ 0  l:0 t:0.71@163 w:0 h:0 o:0.01 ko:0
+    click top-left         n=  8 count≠ 0  l:0.05 t:1.83@131 w:0.1 h:0.02 o:0.02 ko:0.02
+      END source ["Event has been|24,-7.27,356x73.69|o0.58|nb0|rgb(255, 255, 255)","SonnerAn opini|24.14,-9.98,355.71x73.63|o0|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|24,-7.26,356x73.69|o0.58|nb0|rgb(255, 255, 255)","SonnerAn opini|24.14,-9.97,355.71x73.63|o0|nb0|rgb(255, 255, 255)"]
+    click bottom-center    n= 91 count≠ 0  l:0.23 t:2.16@147 w:0.46 h:0.38 o:0.03 ko:0.01

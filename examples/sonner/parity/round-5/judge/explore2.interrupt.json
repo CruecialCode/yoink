@@ -1,0 +1,166 @@
+{
+ "interrupt": {
+  "source": {
+   "hoverMidEnter": [
+    [
+     0,
+     null
+    ],
+    [
+     50,
+     "833.6/73.7/0.58/true/false ; 817/71.6/0.84/true/false ; 792.8/68.9/0.99/true/false"
+    ],
+    [
+     100,
+     "820.2/73.7/0.76/true/false ; 796.5/72/0.92/true/false ; 759.6/69.9/1/true/false"
+    ],
+    [
+     150,
+     "811.6/73.7/0.87/true/false ; 767.5/72.6/0.97/true/false ; 712.7/71.2/1/true/false"
+    ],
+    [
+     200,
+     "806.4/73.7/0.94/false/false ; 745.6/73.1/1/false/false ; 677.1/72.2/1/false/false"
+    ],
+    [
+     300,
+     "802.4/73.7/1/false/false ; 763.8/71.8/1/false/false ; 718.3/69.8/1/false/false"
+    ],
+    [
+     450,
+     "802.3/73.7/1/false/false ; 785.8/70.3/1/false/false ; 768/66.9/1/false/false"
+    ],
+    [
+     700,
+     "802.3/73.7/1/false/false ; 790.2/70/1/false/false ; 778/66.3/1/false/false"
+    ]
+   ],
+   "undoTwice": [
+    [
+     0,
+     "876/58/0/true/true"
+    ],
+    [
+     60,
+     "876/58/0/false/true"
+    ],
+    [
+     186,
+     ""
+    ]
+   ],
+   "promiseTwice": [
+    [
+     0,
+     "loading:Loading..."
+    ],
+    [
+     102,
+     "loading:Loading... ; loading:Loading..."
+    ],
+    [
+     1732,
+     "loading:Loading... ; success:Sonner toast h"
+    ],
+    [
+     2039,
+     "success:Sonner toast h ; success:Sonner toast h"
+    ],
+    [
+     5914,
+     "success:Sonner toast h"
+    ],
+    [
+     6220,
+     ""
+    ]
+   ],
+   "positionSwitch": {
+    "at120": "24/-27/Event has be ; 24/-32/SonnerAn opi",
+    "at820": "24/24/Event has be",
+    "shot": "parity/round-5/judge/interrupt-position-switch.source.desktop.png"
+   }
+  },
+  "clone": {
+   "hoverMidEnter": [
+    [
+     0,
+     null
+    ],
+    [
+     50,
+     "833.6/73.7/0.58/true/false ; 817/71.6/0.84/true/false ; 796.2/68.9/0.97/true/false"
+    ],
+    [
+     100,
+     "820.2/73.7/0.76/true/false ; 796.5/72/0.92/true/false ; 762.3/69.9/1/true/false"
+    ],
+    [
+     150,
+     "811.6/73.7/0.87/true/false ; 767.5/72.6/0.97/true/false ; 714.3/71.2/1/true/false"
+    ],
+    [
+     200,
+     "806.4/73.7/0.94/false/false ; 745.6/73.1/1/false/false ; 678.1/72.2/1/false/false"
+    ],
+    [
+     300,
+     "802.4/73.7/1/false/false ; 763.8/71.8/1/false/false ; 719/69.8/1/false/false"
+    ],
+    [
+     450,
+     "802.3/73.7/1/false/false ; 785.8/70.3/1/false/false ; 768.1/66.9/1/false/false"
+    ],
+    [
+     700,
+     "802.3/73.7/1/false/false ; 790.2/70/1/false/false ; 778/66.3/1/false/false"
+    ]
+   ],
+   "undoTwice": [
+    [
+     0,
+     "876/58/0/true/true"
+    ],
+    [
+     63,
+     "876/58/0/false/true"
+    ],
+    [
+     185,
+     ""
+    ]
+   ],
+   "promiseTwice": [
+    [
+     0,
+     "loading:Loading..."
+    ],
+    [
+     102,
+     "loading:Loading... ; loading:Loading..."
+    ],
+    [
+     1735,
+     "loading:Loading... ; success:Sonner toast h"
+    ],
+    [
+     2041,
+     "success:Sonner toast h ; success:Sonner toast h"
+    ],
+    [
+     5944,
+     "success:Sonner toast h"
+    ],
+    [
+     6248,
+     ""
+    ]
+   ],
+   "positionSwitch": {
+    "at120": "24/-26/Event has be ; 24/-32/SonnerAn opi",
+    "at820": "24/24/Event has be",
+    "shot": "parity/round-5/judge/interrupt-position-switch.clone.desktop.png"
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+  "layout": {
+    "eyebrows": {
+      "headings": 7,
+      "with": 6,
+      "samples": [
+        "\"✨ Now with GPT-powered drafts\" above \"Write faster with AI-powered insights\"",
+        "\"Features\" above \"Everything you need to write better\"",
+        "\"How it works\" above \"From idea to published in minutes\"",
+        "\"Testimonials\" above \"Loved by thousands of teams\"",
+        "\"Pricing\" above \"Simple, transparent pricing\"",
+        "\"FAQ\" above \"Frequently asked questions\""
+      ]
+    },
+    "iconCardRows": [
+      "3 cards: \"Lightning Fast\", \"Seamless Integration\", \"Enterprise-Grade Security\""
+    ],
+    "nestedCards": [
+      "div.mt-4 inside div.p-8",
+      "div.mt-4 inside div.p-8",
+      "div.mt-4 inside div.p-8"
+    ],
+    "centeredHero": {
+      "fires": true,
+      "why": "h1 \"Write faster with AI-powered insights\" centred, 1 paragraph(s), 2 button(s), 0 large image(s), 0 input(s)"
+    },
+    "accentWords": [
+      "\"AI-powered\" in \"Write faster with AI-powered insights\""
+    ],
+    "emojiIcons": [
+      "list item: \"✅ 5 documents\"",
+      "list item: \"✅ Basic AI drafts\"",
+      "list item: \"✅ Community support\"",
+      "list item: \"✅ Unlimited documents\"",
+      "list item: \"✅ Advanced AI models\"",
+      "list item: \"✅ Priority support\"",
+      "list item: \"✅ SSO and audit logs\"",
+      "list item: \"✅ Dedicated manager\"",
+      "list item: \"✅ Custom integrations\""
+    ],
+    "ctas": [
+      {
+        "text": "get started",
+        "sections": 4
+      },
+      {
+        "text": "book a demo",
+        "sections": 1
+      },
+      {
+        "text": "learn more",
+        "sections": 1
+      },
+      {
+        "text": "subscribe",
+        "sections": 1
+      }
+    ],
+    "counters": [],
+    "deadControls": [
+      "link \"Nimbus\" -> \"#\"",
+      "link \"Get started\" -> \"#\"",
+      "link \"Get started\" -> \"#\"",
+      "link \"Learn more →\" -> \"#\"",
+      "link \"Get started\" -> \"#\"",
+      "link \"Get started\" -> \"#\"",
+      "link \"Book a demo\" -> \"#\"",
+      "link \"Get started\" -> \"#\"",
+      "link \"Features\" -> \"#\"",
+      "link \"Pricing\" -> \"#\"",
+      "link \"Changelog\" -> \"#\"",
+      "link \"About\" -> \"#\"",
+      "link \"Privacy\" -> \"#\"",
+      "link \"Terms\" -> \"#\"",
+      "form -> \"#\""
+    ],
+    "boxedContainers": [
+      "div.feature-card 352x246",
+      "div.feature-card 352x246",
+      "div.feature-card 352x246",
+      "div.p-8 352x288",
+      "div.p-8 352x288",
+      "div.p-8 352x288",
+      "figure.p-8 272x282",
+      "figure.p-8 272x282",
+      "figure.p-8 272x282",
+      "div.p-8 352x356",
+      "div.plan-popular 359x363",
+      "div.p-8 352x356"
+    ]
+  },
+  "dom": {
+    "[class*=\"blur-3xl\"], [class*=\"blur-2xl\"]": 0,
+    "[class*=\"backdrop-blur\"]": 1,
+    "[class*=\"uppercase\"][class*=\"tracking-wide\"]": 5,
+    "[class*=\"font-mono\"][class*=\"uppercase\"]:not(code):not(pre):not(kbd)": 0,
+    "[class*=\"rounded-full\"] + h1, [class*=\"badge\"] + h1, [class*=\"pill\"] + h1": 1,
+    "section[class*=\"py-24\"]": 7,
+    "section[class*=\"py-20\"]": 1,
+    "footer form input[type=\"email\"], main > section:last-of-type form input[type=\"email\"]": 1,
+    "li > strong:first-child, li > b:first-child, li > p:first-child > strong:first-child": 0,
+    "p strong, p b": 0,
+    "[class*=\"animate-ping\"], [class*=\"animate-bounce\"], [class*=\"animate-pulse\"]:not([data-slot=\"skeleton\"])": 1,
+    "[class*=\"hover:-translate-y\"], [class*=\"hover:scale-10\"]": 3,
+    "[class*=\"delay-100\"] ~ [class*=\"delay-200\"] ~ [class*=\"delay-300\"]": 0,
+    "marquee, [class*=\"marquee\"], [class*=\"animate-scroll\"]": 0,
+    "[data-parallax], [class*=\"parallax\"], [data-scroll-speed]": 0,
+    "a[href=\"#\"], a[href=\"\"], a[href^=\"javascript:\"]": 14,
+    "form[action=\"#\"], form[action=\"\"]": 1,
+    "label[class*=\"peer-placeholder-shown\"], label[class*=\"peer-focus:-translate-y\"]": 0,
+    "form:has(textarea):not(:has([required], [aria-required=\"true\"], [aria-invalid], [aria-describedby]))": 0,
+    "div[class*=\"hover:\"]:not(:has(a, button, input, [role], [tabindex])):not([role]):not([tabindex]):not(a *):not(button *)": 3,
+    "div[class*=\"rounded\"][class*=\"bg-\"][class*=\"/10\"]:has(> svg:only-child), div[class*=\"rounded\"][class*=\"bg-\"][class*=\"-50\"]:has(> svg:only-child), div[class*=\"rounded\"][class*=\"bg-\"][class*=\"-100\"]:has(> svg:only-child)": 3,
+    "svg[class*=\"lucide-sparkle\"], svg[class*=\"lucide-wand-sparkles\"]": 1,
+    "img[src*=\"pravatar.cc\"], img[src*=\"randomuser.me\"], img[src*=\"ui-avatars.com\"]": 0,
+    "[class*=\"bg-red-\"][class*=\"rounded-full\"] + [class*=\"bg-yellow-\"][class*=\"rounded-full\"] + [class*=\"bg-green-\"][class*=\"rounded-full\"]": 0,
+    "div[class*=\"aspect-\"][class*=\"bg-gradient\"]:not(:has(img, video, canvas, picture)), div[class*=\"h-64\"][class*=\"bg-gradient\"]:not(:has(img, video, canvas, picture))": 0,
+    "img[class*=\"grayscale\"]": 0,
+    "img[src*=\"undraw\"], img[src*=\"storyset\"], img[src*=\"humaaans\"], img[src*=\"images.unsplash.com\"], img[src*=\"images.pexels.com\"]": 0,
+    "[class*=\"transition-all\"]": 10,
+    "main, [role=\"main\"]": 1,
+    "div[onclick], span[onclick], div[role=\"button\"]:not([tabindex])": 0,
+    "script[src*=\"cdn.gpteng.co\"], meta[name=\"lovable-tagger\"], img[src*=\"/lovable-uploads/\"]": 0,
+    "a[href*=\"utm_source=chatgpt.com\"], a[href*=\"utm_source=openai\"], a[href*=\"utm_source=copilot.com\"], a[href*=\"referrer=grok.com\"]": 0
+  }
+}

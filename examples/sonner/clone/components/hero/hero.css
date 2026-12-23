@@ -1,0 +1,158 @@
+/* Hero section styling: decorative 3-card stack, display heading, primary/secondary CTAs with hover sheen. */
+/* evidence: taste/measure/styles.css, taste/tokens.json, intent/soul.md#6 */
+
+.hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.hero-toast-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  height: 100px; /* yoink-allow: decorative 3-card stack viewport */
+  width: 400px; /* yoink-allow: decorative 3-card stack viewport */
+  position: relative;
+  -webkit-mask-image: linear-gradient(0deg, transparent 0, var(--color-ink) 35%);
+  mask-image: linear-gradient(0deg, transparent 0, var(--color-ink) 35%);
+  opacity: 1;
+}
+
+.hero-toast {
+  width: 356px; /* yoink-allow: matches source 356px decorative toast card width */
+  height: 40px; /* yoink-allow: decorative toast card height */
+  background: var(--color-ground);
+  box-shadow: var(--shadow-card);
+  border: var(--border-hairline);
+  border-color: var(--color-line);
+  border-radius: var(--radius-control);
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero-toast:first-child {
+  transform: translateY(-60%) translateX(-50%) scale(0.9);
+}
+
+.hero-toast:nth-child(2) {
+  transform: translateY(-30%) translateX(-50%) scale(0.95);
+}
+
+.hero-heading {
+  font-size: var(--type-display-size);
+  line-height: var(--type-display-line);
+  font-weight: var(--type-display-weight);
+  letter-spacing: var(--type-display-tracking);
+  margin: calc(-1 * var(--space-2xl)) 0 var(--space-lg);
+  z-index: 10;
+  color: var(--color-ink);
+}
+
+.hero-lead {
+  margin: 0 0 var(--space-lg);
+  font-size: var(--type-lead-size);
+  line-height: var(--type-lead-line);
+  font-weight: var(--type-lead-weight);
+  letter-spacing: var(--type-lead-tracking);
+  text-align: center;
+  color: var(--color-ink);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.hero-button {
+  height: 40px; /* yoink-allow: exact 40px hero CTA button height */
+  width: 152px; /* yoink-allow: paired hero CTA width */
+  border-radius: var(--radius-control);
+  border: none;
+  background: linear-gradient(156deg, var(--color-ground), var(--color-surface-sheen));
+  padding: 0 var(--space-cta-x);
+  font-weight: var(--type-cta-weight);
+  font-size: var(--type-cta-size);
+  line-height: var(--type-cta-line);
+  letter-spacing: var(--type-cta-tracking);
+  flex-shrink: 0;
+  font-family: inherit;
+  box-shadow: var(--shadow-button);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--color-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    box-shadow var(--motion-control-duration) var(--motion-control-easing),
+    background var(--motion-control-duration) var(--motion-control-easing);
+}
+
+.hero-button[data-primary] {
+  box-shadow: var(--shadow-primary-ring);
+  background: var(--color-ink);
+  color: var(--color-ink-on-dark);
+}
+
+.hero-button:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-button-focus);
+}
+
+.hero-button::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 35%;
+  background: linear-gradient(
+    0deg,
+    var(--color-surface-sheen-hover) 0%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 98.7%, transparent) 8.1%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 95.1%, transparent) 15.5%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 89.6%, transparent) 22.5%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 82.5%, transparent) 29%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 74.1%, transparent) 35.3%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 64.8%, transparent) 41.2%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 55%, transparent) 47.1%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 45%, transparent) 52.9%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 35.2%, transparent) 58.8%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 25.9%, transparent) 64.7%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 17.5%, transparent) 71%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 10.4%, transparent) 77.5%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 4.9%, transparent) 84.5%,
+    color-mix(in srgb, var(--color-surface-sheen-hover) 1.3%, transparent) 91.9%,
+    transparent 100%
+  );
+  opacity: 0.6;
+  transition: transform var(--motion-control-duration) var(--motion-control-easing);
+}
+
+.hero-button:hover:not([data-primary])::after {
+  transform: translateY(-100%);
+}
+
+.hero-button[data-primary]:hover {
+  background: var(--color-ink-hover);
+}
+
+.hero-link {
+  color: var(--color-ink-muted);
+  font-size: var(--type-banner-size);
+  line-height: 21px; /* yoink-allow: source inherited 1.5x line-height on 14px link */
+  text-decoration: underline;
+  text-decoration-color: var(--color-ink-underline);
+}
+
+@media (max-width: 600px) {
+  .hero-toast-wrapper {
+    width: 100%;
+  }
+}

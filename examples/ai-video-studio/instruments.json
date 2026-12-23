@@ -1,0 +1,131 @@
+{
+  "detected_at": "2026-12-10T16:32:55Z",
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "yoink": {
+    "version": "0.1.0",
+    "sha": "6099f71dbea9760222c6976f31e3cdc34b372bf8",
+    "date": "2026-12-10",
+    "dirty": false
+  },
+  "instruments": [
+    {
+      "name": "rea",
+      "available": true,
+      "path": "/Users/cruecial/.nvm/versions/node/v24.22.1/bin/rea",
+      "version": "6.8.0",
+      "note": ""
+    },
+    {
+      "name": "cua-driver",
+      "available": true,
+      "path": "/Users/cruecial/.local/bin/cua-driver",
+      "version": "0.69.2",
+      "note": ""
+    },
+    {
+      "name": "chrome",
+      "available": true,
+      "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+      "version": "158.0.8127.108",
+      "note": ""
+    },
+    {
+      "name": "ffmpeg",
+      "available": true,
+      "path": "/opt/homebrew/bin/ffmpeg",
+      "version": "9.0.2",
+      "note": ""
+    },
+    {
+      "name": "ffprobe",
+      "available": true,
+      "path": "/opt/homebrew/bin/ffprobe",
+      "version": "9.0.2",
+      "note": ""
+    },
+    {
+      "name": "node",
+      "available": true,
+      "path": "/Users/cruecial/.local/bin/node",
+      "version": "22.23.4",
+      "note": ""
+    },
+    {
+      "name": "python3",
+      "available": true,
+      "path": "/opt/homebrew/bin/python3",
+      "version": "3.15.0",
+      "note": ""
+    },
+    {
+      "name": "gh",
+      "available": true,
+      "path": "/Users/cruecial/.config/truman/bin/gh",
+      "version": "2.102.0",
+      "note": ""
+    },
+    {
+      "name": "playwright",
+      "available": false,
+      "path": null,
+      "version": null,
+      "note": "npx --no-install playwright --version: exit 1"
+    }
+  ],
+  "keys": [
+    {
+      "name": "OPENAI_API_KEY",
+      "set": false
+    },
+    {
+      "name": "ANTHROPIC_API_KEY",
+      "set": false
+    },
+    {
+      "name": "GEMINI_API_KEY",
+      "set": false
+    },
+    {
+      "name": "GOOGLE_API_KEY",
+      "set": false
+    },
+    {
+      "name": "XAI_API_KEY",
+      "set": false
+    },
+    {
+      "name": "X_BEARER_TOKEN",
+      "set": false
+    },
+    {
+      "name": "TWITTER_BEARER_TOKEN",
+      "set": false
+    },
+    {
+      "name": "REPLICATE_API_TOKEN",
+      "set": false
+    },
+    {
+      "name": "FAL_KEY",
+      "set": false
+    },
+    {
+      "name": "ELEVENLABS_API_KEY",
+      "set": false
+    },
+    {
+      "name": "GITHUB_TOKEN",
+      "set": false
+    }
+  ],
+  "target": {
+    "app": {
+      "exists": false,
+      "runtime": "unknown",
+      "asar": null
+    }
+  }
+}

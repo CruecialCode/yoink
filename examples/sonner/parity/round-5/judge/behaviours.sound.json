@@ -1,0 +1,56 @@
+{
+ "sound": {
+  "source": {
+   "counters": {
+    "ctx": 0,
+    "audioEl": 0,
+    "play": 0,
+    "osc": 0,
+    "speech": 0,
+    "vibrate": 0
+   },
+   "dom": {
+    "audio": 0,
+    "video": 0,
+    "embed": 0
+   },
+   "mediaResponses": 0,
+   "mediaUrls": [],
+   "responsesByType": {
+    "Document": 1,
+    "Script": 16,
+    "Font": 2,
+    "Stylesheet": 2,
+    "Other": 1,
+    "Fetch": 1,
+    "Image": 1
+   },
+   "nonGetRequests": []
+  },
+  "clone": {
+   "counters": {
+    "ctx": 0,
+    "audioEl": 0,
+    "play": 0,
+    "osc": 0,
+    "speech": 0,
+    "vibrate": 0
+   },
+   "dom": {
+    "audio": 0,
+    "video": 0,
+    "embed": 0
+   },
+   "mediaResponses": 0,
+   "mediaUrls": [],
+   "responsesByType": {
+    "Document": 1,
+    "Script": 35,
+    "Font": 2,
+    "Other": 1,
+    "Image": 1
+   },
+   "nonGetRequests": []
+  }
+ }
+}

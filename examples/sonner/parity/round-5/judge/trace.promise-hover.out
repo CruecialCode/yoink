@@ -1,0 +1,22 @@
+
+#### promise-hover (desktop)
+  clone vs clone (noise):
+    click Promise          n=  8 count≠ 0  l:0 t:0.95@114 w:0 h:0 o:0.02 ko:0
+      END source ["Loading...|1060,845.19,356x53.5|o0.58|nb0|rgb(255, 255, 255)"]
+      END clone  ["Loading...|1060,845.18,356x53.5|o0.58|nb0|rgb(255, 255, 255)"]
+    click Promise          n=  8 count≠ 0  l:0.1 t:0.53 w:0.2 h:0.03 o:0.01 ko:0.01
+      END source ["Loading...|1060,845.2,356x53.5|o0.58|nb0|rgb(255, 255, 255)","Loading...|1065.74,821.06,344.51x51.77|o0.96|nb0|rgb(255, 255, 255)"]
+      END clone  ["Loading...|1060,845.17,356x53.5|o0.58|nb0|rgb(255, 255, 255)","Loading...|1065.75,821.05,344.51x51.77|o0.96|nb0|rgb(255, 255, 255)"]
+    click Promise          n= 89 count≠ 0  l:0.12 t:0.63@150 w:0.23 h:0.03 o:0.01 ko:0.01
+    hover 1238,838         n= 72 count≠ 0  l:0.15 t:0.96@147 w:0.31 h:0.04 o:0 ko:0.01
+    hover 700,450          n= 72 count≠ 0  l:0.12 t:0.69@184 w:0.23 h:0.03 o:0 ko:0.01
+  source vs clone:
+    click Promise          n=  8 count≠ 0  l:0 t:0.17 w:0 h:0 o:0 ko:0
+      END source ["Loading...|1060,845.2,356x53.5|o0.58|nb0|rgb(255, 255, 255)"]
+      END clone  ["Loading...|1060,845.18,356x53.5|o0.58|nb0|rgb(255, 255, 255)"]
+    click Promise          n=  9 count≠ 0  l:0.07 t:0.5 w:0.14 h:0.02 o:0.01 ko:0.01
+      END source ["Loading...|1060,845.19,356x53.5|o0.58|nb0|rgb(255, 255, 255)","Loading...|1065.74,821.06,344.51x51.77|o0.96|nb0|rgb(255, 255, 255)"]
+      END clone  ["Loading...|1060,845.17,356x53.5|o0.58|nb0|rgb(255, 255, 255)","Loading...|1065.75,821.05,344.51x51.77|o0.96|nb0|rgb(255, 255, 255)"]
+    click Promise          n= 89 count≠ 0  l:0.08 t:0.42 w:0.15 h:0.02 o:0.01 ko:0.01
+    hover 1238,838         n= 73 count≠ 0  l:0.13 t:0.63@97 w:0.26 h:0.19 o:0 ko:0.01
+    hover 700,450          n= 72 count≠ 0  l:0.17 t:1.06@98 w:0.36 h:0.03 o:0 ko:0.01

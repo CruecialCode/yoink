@@ -1,0 +1,9 @@
+[
+  {"width":100,"x":49,"velocity":0,"open":false},
+  {"width":100,"x":50,"velocity":0,"open":true},
+  {"width":100,"x":25,"velocity":200,"open":false},
+  {"width":100,"x":26,"velocity":200,"open":true},
+  {"width":200,"x":50,"velocity":0,"open":false},
+  {"width":200,"x":148,"velocity":-400,"open":true},
+  {"width":200,"x":147,"velocity":-400,"open":false}
+]

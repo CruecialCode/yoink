@@ -1,0 +1,142 @@
+{
+  "assets": [
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-best-film-CtbXq9_m.png",
+      "bytes": 27727,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-audience-choice-BoExeSyM.png",
+      "bytes": 39834,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-innovation-CaMQpiz7.png",
+      "bytes": 23841,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-directors-choice-CqzITEnL.png",
+      "bytes": 29697,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-excellence-O6b4cDu9.png",
+      "bytes": 25315,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/minimal-rising-talent-BYgSMypN.png",
+      "bytes": 36871,
+      "used_by": "img \"Film Festival Award Laurel\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/storyboard-image-S98JFxwP.avif",
+      "bytes": 98764,
+      "used_by": "img \"Collection of AI-generated video content\""
+    },
+    {
+      "kind": "font",
+      "url": "https://fonts.gstatic.com/s/bagelfatone/v2/hYkPPucsQOr5dy02WmQr5Zkd4Blsv98eWbI.woff2",
+      "bytes": 17230,
+      "used_by": "font"
+    },
+    {
+      "kind": "video",
+      "url": "https://mojli.s3.us-east-2.amazonaws.com/Mojli+Website+upscaled+(12mb).webm",
+      "bytes": null,
+      "used_by": "video"
+    },
+    {
+      "kind": "image",
+      "url": "https://storage.googleapis.com/gpt-engineer-file-uploads/aMjanxrDoUP1QJ5krTWiqhWnSbF3/uploads/1758710472461-logo-icon-BG-circle%20copy.png",
+      "bytes": 64688,
+      "used_by": null
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1611224923853-80b023f02d71",
+      "bytes": 13838,
+      "used_by": "img \"Campaign & Ad Content\""
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1",
+      "bytes": 28069,
+      "used_by": "img \"Brand Films & Stories\""
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9",
+      "bytes": 11336,
+      "used_by": "img \"Trailers & Promos\""
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1574267432553-4b4628081c31",
+      "bytes": 12682,
+      "used_by": "img \"Short-Form Films\""
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1626785774573-4b799315345d",
+      "bytes": 22953,
+      "used_by": "img \"Animation & Motion\""
+    },
+    {
+      "kind": "image",
+      "url": "https://images.unsplash.com/photo-1562577309-4932fdd64cd1",
+      "bytes": 14290,
+      "used_by": "img \"Social Content\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-1-CgNtzih6.png",
+      "bytes": 25164,
+      "used_by": "img \"Marcus 'The Pixel Bandit'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-2-DEzeFjf7.png",
+      "bytes": 23401,
+      "used_by": "img \"Sofia 'The Frame Thief'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-3-C6gd_QFR.png",
+      "bytes": 32013,
+      "used_by": "img \"Jake 'The Render Rogue'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-4-B59wbn-E.png",
+      "bytes": 23031,
+      "used_by": "img \"Maya 'The Code Crusher'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-5-BuyhR7ot.png",
+      "bytes": 24419,
+      "used_by": "img \"Connor 'The Digital Desperado'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-6-Cy8qPWv-.png",
+      "bytes": 28896,
+      "used_by": "img \"Zara 'The Motion Maverick'\""
+    },
+    {
+      "kind": "image",
+      "url": "https://ai-video-studio-landing-page.lovable.app/assets/team-member-7-R9D8bgd0.png",
+      "bytes": 20220,
+      "used_by": "img \"Leo 'The Effect Enforcer'\""
+    }
+  ]
+}

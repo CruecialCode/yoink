@@ -1,0 +1,22 @@
+{
+  "cold": [
+    [
+      22,
+      "(no banner) | h1 no"
+    ],
+    [
+      129,
+      "Enrollment for AI for UI is open , 2 days left to enroll! | h1 yes"
+    ]
+  ],
+  "warm": [
+    [
+      12,
+      "(no banner) | h1 no"
+    ],
+    [
+      40,
+      "Enrollment for AI for UI is open , 2 days left to enroll! | h1 yes"
+    ]
+  ]
+}

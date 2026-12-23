@@ -1,0 +1,16 @@
+{
+  "ruled_by": "claude-opus-5-5",
+  "items": [
+    {"id": "token-color-surface", "kind": "token", "subject": "color.surface #171717", "class": "human-signal", "soul": "soul-one-ink", "rows": [],
+     "evidence": [{"type": "consistent", "ref": "taste/measure/digest.json#color", "note": "the only dark fill on the page"},
+                  {"type": "defended", "ref": "team.md", "note": "One button."}], "slop": null, "judge": null, "note": ""},
+    {"id": "motion-toast-rise", "kind": "motion", "subject": "the toast rises 60 px in 400 ms ease", "class": "human-signal", "soul": "soul-toast-rise", "rows": [],
+     "evidence": [{"type": "defended", "ref": "team.md", "note": "rises sixty pixels in four hundred milliseconds"},
+                  {"type": "specific", "ref": "taste/rules.md", "note": "400 ms where 200 to 300 is usual"}], "slop": null, "judge": null, "note": ""},
+    {"id": "copy-quiet-empty", "kind": "copy", "subject": "the empty state: No toasts yet.", "class": "human-signal", "soul": "soul-quiet-empty", "rows": [],
+     "evidence": [{"type": "defended", "ref": "team.md", "note": "left the empty state quiet"},
+                  {"type": "specific", "ref": "taste/measure/digest.json#type", "note": "13 px grey"}], "slop": null, "judge": null, "note": ""},
+    {"id": "loved-love-one-button", "kind": "interaction", "subject": "the primary button on the home page", "class": "human-signal", "soul": null, "rows": [],
+     "evidence": [{"type": "loved", "ref": "voice/voice.json#love-one-button", "note": "3 people, score 6"}], "slop": null, "judge": null, "note": ""}
+  ]
+}

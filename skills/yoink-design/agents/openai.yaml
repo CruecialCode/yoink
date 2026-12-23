@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Design"
+  short_description: "Rebuild the visual logic behind a finished piece"
+  default_prompt: "Use $yoink-design to reconstruct this design and test the same rules at a second size."
+  brand_color: "#FF4E13"

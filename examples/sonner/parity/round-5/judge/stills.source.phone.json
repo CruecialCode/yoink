@@ -1,0 +1,382 @@
+{
+  "hero-default": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-hero-default.source.phone.png"
+  },
+  "type-default": {
+    "scrollY": 803,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-default.source.phone.png"
+  },
+  "type-description": {
+    "scrollY": 803,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-description.source.phone.png"
+  },
+  "type-success": {
+    "scrollY": 803,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-success.source.phone.png"
+  },
+  "type-info": {
+    "scrollY": 803,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-info.source.phone.png"
+  },
+  "type-warning": {
+    "scrollY": 848,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-warning.source.phone.png"
+  },
+  "type-error": {
+    "scrollY": 848,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-error.source.phone.png"
+  },
+  "type-action": {
+    "scrollY": 848,
+    "toasts": [
+      [
+        16,
+        770,
+        358,
+        58,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-action.source.phone.png"
+  },
+  "type-custom": {
+    "scrollY": 894,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-custom.source.phone.png"
+  },
+  "type-promise-loading": {
+    "scrollY": 848,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-promise-loading.source.phone.png"
+  },
+  "type-promise-success": {
+    "scrollY": 848,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-promise-success.source.phone.png"
+  },
+  "pos-top-left": {
+    "scrollY": 1189,
+    "toasts": [
+      [
+        16,
+        16,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-left.source.phone.png"
+  },
+  "pos-top-center": {
+    "scrollY": 1189,
+    "toasts": [
+      [
+        16,
+        16,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-center.source.phone.png"
+  },
+  "pos-top-right": {
+    "scrollY": 1189,
+    "toasts": [
+      [
+        16,
+        16,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-right.source.phone.png"
+  },
+  "pos-bottom-left": {
+    "scrollY": 1235,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-left.source.phone.png"
+  },
+  "pos-bottom-center": {
+    "scrollY": 1235,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-center.source.phone.png"
+  },
+  "pos-bottom-right": {
+    "scrollY": 1235,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-right.source.phone.png"
+  },
+  "rich-success": {
+    "scrollY": 1767,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-success.source.phone.png"
+  },
+  "rich-error": {
+    "scrollY": 1767,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-error.source.phone.png"
+  },
+  "rich-info": {
+    "scrollY": 1813,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-info.source.phone.png"
+  },
+  "rich-warning": {
+    "scrollY": 1813,
+    "toasts": [
+      [
+        16,
+        774.5,
+        358,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-warning.source.phone.png"
+  },
+  "close-button": {
+    "scrollY": 1858,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-close-button.source.phone.png"
+  },
+  "headless": {
+    "scrollY": 1858,
+    "toasts": [
+      [
+        16,
+        758,
+        358,
+        70,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-headless.source.phone.png"
+  },
+  "stack-collapsed": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ],
+      [
+        24.95,
+        742.15,
+        340.1,
+        70.0032,
+        "1"
+      ],
+      [
+        33.9,
+        730,
+        322.2,
+        66.3187,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-stack-collapsed.source.phone.png"
+  },
+  "stack-expanded": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ],
+      [
+        16,
+        666.63,
+        358,
+        73.6875,
+        "1"
+      ],
+      [
+        16,
+        578.94,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-stack-expanded.source.phone.png"
+  },
+  "expand-prop": {
+    "scrollY": 1533,
+    "toasts": [
+      [
+        16,
+        754.31,
+        358,
+        73.6875,
+        "1"
+      ],
+      [
+        16,
+        666.63,
+        358,
+        73.6875,
+        "1"
+      ],
+      [
+        16,
+        578.94,
+        358,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-expand-prop.source.phone.png"
+  }
+}

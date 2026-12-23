@@ -1,0 +1,1078 @@
+{
+  "meta": {
+    "url": "https://fixture.test/generated.html",
+    "title": "Nimbus: AI-powered writing for modern teams",
+    "at": "2026-12-10T00:00:00Z",
+    "scheme": "light",
+    "viewport": {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    }
+  },
+  "fonts": {
+    "families": [
+      {
+        "family": "Inter",
+        "generic": "sans-serif",
+        "share": 1,
+        "count": 97
+      }
+    ],
+    "faces": []
+  },
+  "type": [
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#64748b",
+      "count": 14,
+      "sample": "Active users",
+      "tags": [
+        "p",
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#475569",
+      "count": 12,
+      "sample": "Generate polished drafts in seconds, not",
+      "tags": [
+        "p",
+        "blockquote"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 20,
+      "line_px": 28,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 9,
+      "sample": "Lightning Fast",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#475569",
+      "count": 9,
+      "sample": "✅ 5 documents",
+      "tags": [
+        "li"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 36,
+      "line_px": 40,
+      "weight": 700,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 7,
+      "sample": "10K+",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 6,
+      "sample": "Sarah Johnson, CEO at Acme",
+      "tags": [
+        "figcaption",
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 600,
+      "tracking_em": 0.1,
+      "transform": "uppercase",
+      "color": "#4f46e5",
+      "count": 5,
+      "sample": "Features",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 36,
+      "line_px": 40,
+      "weight": 700,
+      "tracking_em": -0.025,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 5,
+      "sample": "Everything you need to write better",
+      "tags": [
+        "h2"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#475569",
+      "count": 4,
+      "sample": "Features",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 3,
+      "sample": "Get started",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 3,
+      "sample": "Learn more →",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#4f46e5",
+      "count": 3,
+      "sample": "01",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 3,
+      "sample": "Is my data secure?",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 60,
+      "line_px": 63,
+      "weight": 700,
+      "tracking_em": -0.025,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 2,
+      "sample": "Write faster with",
+      "tags": [
+        "h1"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#475569",
+      "count": 2,
+      "sample": "Nimbus is the all-in-one AI workspace th",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 700,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 1,
+      "sample": "Nimbus",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Get started",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#475569",
+      "count": 1,
+      "sample": "✨ Now with GPT-powered drafts",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 60,
+      "line_px": 63,
+      "weight": 700,
+      "tracking_em": -0.025,
+      "transform": "none",
+      "color": "transparent",
+      "count": 1,
+      "sample": "AI-powered",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#4f46e5",
+      "count": 1,
+      "sample": "Most popular",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 36,
+      "line_px": 40,
+      "weight": 700,
+      "tracking_em": -0.025,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Ready to transform your workflow?",
+      "tags": [
+        "h2"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#94a3b8",
+      "count": 1,
+      "sample": "Join 10,000+ teams who elevate their con",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 700,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0f172a",
+      "count": 1,
+      "sample": "Nimbus",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Subscribe",
+      "tags": [
+        "button"
+      ]
+    },
+    {
+      "family": "Inter",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#94a3b8",
+      "count": 1,
+      "sample": "© 2026 Nimbus Inc. All rights reserved.",
+      "tags": [
+        "p"
+      ]
+    }
+  ],
+  "color": {
+    "text": [
+      {
+        "value": "#0f172a",
+        "count": 37
+      },
+      {
+        "value": "#475569",
+        "count": 28
+      },
+      {
+        "value": "#64748b",
+        "count": 14
+      },
+      {
+        "value": "#4f46e5",
+        "count": 9
+      },
+      {
+        "value": "#ffffff",
+        "count": 6
+      },
+      {
+        "value": "#94a3b8",
+        "count": 2
+      }
+    ],
+    "fill": [
+      {
+        "value": "#ffffff",
+        "count": 13
+      },
+      {
+        "value": "#f8fafc",
+        "count": 6
+      },
+      {
+        "value": "#4f46e5",
+        "count": 5
+      },
+      {
+        "value": "rgba(99, 102, 241, 0.1)",
+        "count": 3
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.8)",
+        "count": 1
+      },
+      {
+        "value": "#6366f1",
+        "count": 1
+      },
+      {
+        "value": "#eef2ff",
+        "count": 1
+      },
+      {
+        "value": "#0f172a",
+        "count": 1
+      }
+    ],
+    "border": [
+      {
+        "value": "#e2e8f0",
+        "count": 21
+      },
+      {
+        "value": "#6366f1",
+        "count": 1
+      }
+    ],
+    "ground_shares": [
+      {
+        "value": "#ffffff",
+        "share": 0.958
+      },
+      {
+        "value": "#001122",
+        "share": 0.012
+      },
+      {
+        "value": "#4444ee",
+        "share": 0.008
+      },
+      {
+        "value": "#eeeeff",
+        "share": 0.003
+      },
+      {
+        "value": "#445566",
+        "share": 0.003
+      },
+      {
+        "value": "#9955ff",
+        "share": 0.001
+      },
+      {
+        "value": "#eeeeee",
+        "share": 0.001
+      },
+      {
+        "value": "#8855ff",
+        "share": 0.001
+      }
+    ]
+  },
+  "border": [
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#e2e8f0",
+      "count": 21
+    },
+    {
+      "width_px": 2,
+      "style": "solid",
+      "color": "#6366f1",
+      "count": 1
+    }
+  ],
+  "radius": [
+    {
+      "px": 9999,
+      "count": 12
+    },
+    {
+      "px": 16,
+      "count": 12
+    },
+    {
+      "px": 12,
+      "count": 6
+    }
+  ],
+  "shadow": [
+    {
+      "value": "rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+      "count": 11
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+      "count": 1
+    }
+  ],
+  "gradient": [
+    {
+      "value": "linear-gradient(to right, rgb(99, 102, 241), rgb(168, 85, 247))",
+      "stops": [
+        "#6366f1",
+        "#a855f7"
+      ],
+      "on": "text",
+      "count": 1
+    }
+  ],
+  "space": {
+    "unit": 4,
+    "values": [
+      {
+        "px": 24,
+        "kind": "padding",
+        "count": 24
+      },
+      {
+        "px": 32,
+        "kind": "padding",
+        "count": 24
+      },
+      {
+        "px": 16,
+        "kind": "margin",
+        "count": 21
+      },
+      {
+        "px": 8,
+        "kind": "margin",
+        "count": 18
+      },
+      {
+        "px": 12,
+        "kind": "padding",
+        "count": 11
+      },
+      {
+        "px": 24,
+        "kind": "margin",
+        "count": 8
+      },
+      {
+        "px": 32,
+        "kind": "margin",
+        "count": 8
+      },
+      {
+        "px": 24,
+        "kind": "gap",
+        "count": 8
+      },
+      {
+        "px": 96,
+        "kind": "padding",
+        "count": 7
+      },
+      {
+        "px": 8,
+        "kind": "gap",
+        "count": 6
+      },
+      {
+        "px": 32,
+        "kind": "gap",
+        "count": 6
+      },
+      {
+        "px": 48,
+        "kind": "margin",
+        "count": 5
+      },
+      {
+        "px": 4,
+        "kind": "padding",
+        "count": 4
+      },
+      {
+        "px": 16,
+        "kind": "gap",
+        "count": 4
+      },
+      {
+        "px": 80,
+        "kind": "padding",
+        "count": 2
+      },
+      {
+        "px": 16,
+        "kind": "padding",
+        "count": 1
+      }
+    ]
+  },
+  "width": [],
+  "transition": [
+    {
+      "property": "all",
+      "duration_ms": 300,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "a",
+      "count": 10
+    },
+    {
+      "property": "all",
+      "duration_ms": 300,
+      "delay_ms": 0,
+      "easing": "ease-in-out",
+      "sample": "a",
+      "count": 6
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "fade-up",
+      "duration_ms": 600,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "iteration": "1",
+      "count": 7,
+      "rule": "@keyframes fade-up { \n  0% { opacity: 0; transform: translateY(20px); }\n  100% { opacity: 1; transform: translateY(0px); }\n}"
+    },
+    {
+      "name": "pulse",
+      "duration_ms": 2000,
+      "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+      "iteration": "infinite",
+      "count": 1,
+      "rule": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+    }
+  ],
+  "vars": [
+    {
+      "name": "--radius",
+      "value": "0.625rem"
+    },
+    {
+      "name": "--primary",
+      "value": "oklch(0.205 0 0)"
+    },
+    {
+      "name": "--border",
+      "value": "oklch(0.922 0 0)"
+    },
+    {
+      "name": "--background",
+      "value": "#ffffff"
+    }
+  ],
+  "classes": [
+    {
+      "name": "font-semibold",
+      "count": 35
+    },
+    {
+      "name": "text-slate-900",
+      "count": 33
+    },
+    {
+      "name": "border",
+      "count": 21
+    },
+    {
+      "name": "text-sm",
+      "count": 19
+    },
+    {
+      "name": "text-slate-600",
+      "count": 19
+    },
+    {
+      "name": "mt-2",
+      "count": 18
+    },
+    {
+      "name": "font-bold",
+      "count": 16
+    },
+    {
+      "name": "mt-4",
+      "count": 15
+    },
+    {
+      "name": "text-indigo-600",
+      "count": 13
+    },
+    {
+      "name": "text-4xl",
+      "count": 13
+    },
+    {
+      "name": "rounded-full",
+      "count": 12
+    },
+    {
+      "name": "p-8",
+      "count": 12
+    },
+    {
+      "name": "rounded-2xl",
+      "count": 12
+    },
+    {
+      "name": "bg-white",
+      "count": 12
+    },
+    {
+      "name": "container",
+      "count": 11
+    },
+    {
+      "name": "shadow-sm",
+      "count": 11
+    },
+    {
+      "name": "transition-all",
+      "count": 10
+    },
+    {
+      "name": "flex",
+      "count": 9
+    },
+    {
+      "name": "text-xs",
+      "count": 9
+    },
+    {
+      "name": "text-xl",
+      "count": 9
+    },
+    {
+      "name": "inline-flex",
+      "count": 8
+    },
+    {
+      "name": "text-center",
+      "count": 8
+    },
+    {
+      "name": "mt-6",
+      "count": 8
+    },
+    {
+      "name": "mt-8",
+      "count": 8
+    },
+    {
+      "name": "text-slate-500",
+      "count": 8
+    },
+    {
+      "name": "text-lg",
+      "count": 7
+    },
+    {
+      "name": "px-6",
+      "count": 7
+    },
+    {
+      "name": "py-3",
+      "count": 7
+    },
+    {
+      "name": "py-24",
+      "count": 7
+    },
+    {
+      "name": "mx-auto",
+      "count": 7
+    },
+    {
+      "name": "tracking-tight",
+      "count": 7
+    },
+    {
+      "name": "fade-up",
+      "count": 7
+    },
+    {
+      "name": "items-center",
+      "count": 6
+    },
+    {
+      "name": "text-white",
+      "count": 6
+    },
+    {
+      "name": "bg-slate-50",
+      "count": 6
+    },
+    {
+      "name": "grid",
+      "count": 6
+    },
+    {
+      "name": "rounded-xl",
+      "count": 6
+    },
+    {
+      "name": "footer-link",
+      "count": 6
+    },
+    {
+      "name": "bg-indigo-600",
+      "count": 5
+    },
+    {
+      "name": "justify-center",
+      "count": 5
+    },
+    {
+      "name": "max-w-2xl",
+      "count": 5
+    },
+    {
+      "name": "uppercase",
+      "count": 5
+    },
+    {
+      "name": "tracking-widest",
+      "count": 5
+    },
+    {
+      "name": "mt-12",
+      "count": 5
+    },
+    {
+      "name": "lucide",
+      "count": 4
+    },
+    {
+      "name": "hover:bg-indigo-700",
+      "count": 4
+    },
+    {
+      "name": "px-3",
+      "count": 4
+    },
+    {
+      "name": "py-1",
+      "count": 4
+    },
+    {
+      "name": "grid-cols-3",
+      "count": 4
+    },
+    {
+      "name": "gap-6",
+      "count": 4
+    },
+    {
+      "name": "gap-2",
+      "count": 3
+    },
+    {
+      "name": "gap-8",
+      "count": 3
+    },
+    {
+      "name": "feature-card",
+      "count": 3
+    },
+    {
+      "name": "hover:-translate-y-1",
+      "count": 3
+    },
+    {
+      "name": "hover:shadow-lg",
+      "count": 3
+    },
+    {
+      "name": "h-12",
+      "count": 3
+    },
+    {
+      "name": "w-12",
+      "count": 3
+    },
+    {
+      "name": "bg-indigo-500/10",
+      "count": 3
+    },
+    {
+      "name": "p-6",
+      "count": 3
+    },
+    {
+      "name": "quote",
+      "count": 3
+    },
+    {
+      "name": "font-medium",
+      "count": 2
+    },
+    {
+      "name": "max-w-3xl",
+      "count": 2
+    },
+    {
+      "name": "gap-4",
+      "count": 2
+    },
+    {
+      "name": "py-20",
+      "count": 2
+    },
+    {
+      "name": "grid-cols-4",
+      "count": 2
+    },
+    {
+      "name": "text-slate-400",
+      "count": 2
+    },
+    {
+      "name": "sticky",
+      "count": 1
+    },
+    {
+      "name": "bg-white/80",
+      "count": 1
+    },
+    {
+      "name": "backdrop-blur-md",
+      "count": 1
+    },
+    {
+      "name": "justify-between",
+      "count": 1
+    },
+    {
+      "name": "py-4",
+      "count": 1
+    },
+    {
+      "name": "lucide-sparkles",
+      "count": 1
+    },
+    {
+      "name": "h-2",
+      "count": 1
+    },
+    {
+      "name": "w-2",
+      "count": 1
+    },
+    {
+      "name": "bg-indigo-500",
+      "count": 1
+    },
+    {
+      "name": "animate-pulse",
+      "count": 1
+    },
+    {
+      "name": "hero-title",
+      "count": 1
+    },
+    {
+      "name": "bg-gradient-to-r",
+      "count": 1
+    },
+    {
+      "name": "from-indigo-500",
+      "count": 1
+    },
+    {
+      "name": "to-purple-500",
+      "count": 1
+    },
+    {
+      "name": "bg-clip-text",
+      "count": 1
+    },
+    {
+      "name": "text-transparent",
+      "count": 1
+    },
+    {
+      "name": "lucide-zap",
+      "count": 1
+    },
+    {
+      "name": "lucide-plug",
+      "count": 1
+    },
+    {
+      "name": "lucide-shield-check",
+      "count": 1
+    },
+    {
+      "name": "plan-popular",
+      "count": 1
+    },
+    {
+      "name": "border-2",
+      "count": 1
+    },
+    {
+      "name": "border-indigo-500",
+      "count": 1
+    },
+    {
+      "name": "shadow-lg",
+      "count": 1
+    },
+    {
+      "name": "bg-indigo-50",
+      "count": 1
+    },
+    {
+      "name": "bg-slate-900",
+      "count": 1
+    }
+  ],
+  "breakpoints": [],
+  "icons": {
+    "svg_count": 4,
+    "sizes": [
+      {
+        "px": 24,
+        "count": 4
+      }
+    ],
+    "stroke_widths": [
+      {
+        "value": 2,
+        "count": 4
+      }
+    ],
+    "libraries": [
+      {
+        "name": "lucide",
+        "count": 4
+      }
+    ],
+    "icon_fonts": []
+  },
+  "counts": {
+    "elements": 174,
+    "text_nodes": 97,
+    "words": 396,
+    "bordered": 22,
+    "pills": 11,
+    "shadows": 12,
+    "animations": 8,
+    "text_styles": 25,
+    "text_sizes": 7,
+    "min_text_px": 12,
+    "colors": 12
+  },
+  "warnings": []
+}

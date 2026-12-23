@@ -1,0 +1,17 @@
+{
+  "title": "Low Tide",
+  "subject": "glass shore crab",
+  "recordedAt": "2026-12-13T02:26:07.004Z",
+  "pair": [
+    "100",
+    "011"
+  ],
+  "options": {
+    "A": "100",
+    "B": "011"
+  },
+  "prediction": "011",
+  "predictedCover": "B",
+  "reason": "On both Coil and Halo, the ivory close-up with smaller type won. This crop cuts off the crab’s pincers, so the silhouette may matter more here.",
+  "choice": null
+}

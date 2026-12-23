@@ -1,0 +1,22 @@
+
+#### other-live (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 23 count≠ 0  l:0 t:0.37 w:0 h:0 o:0.01 ko:0
+    click Close Button     n= 48 count≠ 0  l:1.02@111 t:1.55@111 w:2.03@111 h:0.42 o:0.02 ko:0.06
+    click Rich Colors Error n= 48 count≠ 0  l:0.06 t:0.39 w:0.13 h:0.17 o:0.01 ko:0.02
+    click Headless         n= 47 count≠ 0  l:0.13 t:1.09@78 w:0.27 h:0.21 o:0.02 ko:0.02
+    click Render a toast   n= 59 count≠ 0  l:0.22 t:1.83@114 w:0.44 h:0.02 o:0.03 ko:0
+    hover 1238,838         n= 47 count≠ 0  l:0.25 t:1.89@99 w:0.49 h:0.1 o:0 ko:0.01
+    hover 700,450          n= 32 count≠ 1 @332  l:7.34@166 t:37.45@133 w:14.66@166 h:3.04@166 o:0 ko:0.01
+      END source ["SonnerAn opini|1060,802.31,356x73.69|o1|nb0|rgb(255, 255, 255)","Event CreatedT|1068.9,790.15,338.2x70|o1|nb1|rgba(0, 0, 0, 0)","Event has not |1077.8,778,320.4x66.32|o1|nb0|rgb(255, 240, 240)","Event has been|1085.36,769.14,305.28x63.19|o0|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,802.31,356x73.69|o1|nb0|rgb(255, 255, 255)","Event CreatedT|1068.9,790.15,338.2x70|o1|nb1|rgba(0, 0, 0, 0)","Event has not |1077.8,778,320.4x66.32|o1|nb0|rgb(255, 240, 240)","Event has been|1082.62,775.91,310.75x64.32|o0|nb0|rgb(255, 255, 255)"]
+  source vs clone:
+    click Render a toast   n= 23 count≠ 0  l:0 t:1.1@145 w:0 h:0 o:0.02 ko:0
+    click Close Button     n= 47 count≠ 0  l:0.06 t:0.58 w:0.13 h:0.03 o:0.01 ko:0.04
+    click Rich Colors Error n= 47 count≠ 0  l:0.13 t:0.83@91 w:0.28 h:0.36 o:0.02 ko:0.04
+    click Headless         n= 47 count≠ 0  l:0.19 t:1.47@95 w:0.37 h:0.3 o:0.02 ko:0.02  ATTR color@29: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@29: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@45: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@45: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@62: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@62: rgb(228, 228, 231) vs rgb(23, 23, 23)
+    click Render a toast   n= 59 count≠ 0  l:0.12 t:0.97@79 w:0.24 h:0.01 o:0.01 ko:0  ATTR color@29: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@29: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@46: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@46: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@63: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@63: rgb(228, 228, 231) vs rgb(23, 23, 23)
+    hover 1238,838         n= 47 count≠ 0  l:0.37 t:2.93@133 w:0.75@133 h:0.16 o:0 ko:0.01  ATTR color@33: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@33: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@49: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@49: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@67: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@67: rgb(228, 228, 231) vs rgb(23, 23, 23)
+    hover 700,450          n= 33 count≠ 1 @333  l:7.33@166 t:37.33@133 w:14.64@166 h:3.03@166 o:0 ko:0.01  ATTR color@34: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@34: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@49: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@49: rgb(228, 228, 231) vs rgb(23, 23, 23) ; color@67: rgb(24, 24, 27) vs rgb(23, 23, 23) ; bc@67: rgb(228, 228, 231) vs rgb(23, 23, 23)
+      END source ["SonnerAn opini|1060,802.31,356x73.69|o1|nb0|rgb(255, 255, 255)","Event CreatedT|1068.9,790.15,338.2x70|o1|nb1|rgba(0, 0, 0, 0)","Event has not |1077.8,778,320.4x66.32|o1|nb0|rgb(255, 240, 240)","Event has been|1085.36,769.14,305.27x63.19|o0|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,802.31,356x73.69|o1|nb0|rgb(255, 255, 255)","Event CreatedT|1068.9,790.15,338.2x70|o1|nb1|rgba(0, 0, 0, 0)","Event has not |1077.8,778,320.4x66.32|o1|nb0|rgb(255, 240, 240)","Event has been|1082.62,775.91,310.75x64.32|o0|nb0|rgb(255, 255, 255)"]

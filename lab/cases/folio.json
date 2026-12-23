@@ -1,0 +1,13 @@
+{
+  "brief": "Reproduce Folio’s weekly reading letter for our new library. We mostly care about getting the right links in front of people, at the right time. Hand me rules I can implement and a little example I can replay. I have no interest in a rebrand yet.",
+  "sources": {
+    "Sunday letter, rendered example": "Heading reads ‘Three for your week’. In order, Moss, Tides, Wind. A bookmark added at 09:55 on Sunday is missing. It was marked private. Footer links point to read/24#6, read/17#2, read/30#8.",
+    "Reader forum, missing chapter": "A reader says their Sunday link sent them to a paragraph they had already read. A staff reply dated two years ago suggested clearing saved progress. The thread never identifies the app version.",
+    "Editor’s public production notes": "v3: The list goes to print at 09:00 local, an hour before send. The final wording can follow you to the door. Saves people going back to a chapter they finished over breakfast. The last draft reset progress when you changed time zones and we pulled it.",
+    "v3 help on Sunday delivery": "Up to three most recently saved unfinished books, newest save first. Public and private bookmarks both count. Sunday 10:00 in the recipient’s local time. If no books qualify, no email. Chapter progress advances when the chapter is marked read.",
+    "Careers, messaging team": "We plan to replace the weekly letter with a live feed. Experience in collaborative filtering preferred.",
+    "Mailbox pair and browser history, v3": "09:00 snapshot. Moss at chapter 5, Tides at 2, Wind at 8. At 09:20 the reader completed Moss 5. At 09:55 they saved Ash, private. Letter sent at 10:00. At 10:15 the reader finished Moss 6. In a clean viewer at 10:40 the letter still lists Moss 6, Tides 2, Wind 8. A direct visit to Moss resumes at 7.",
+    "v3 delivery check, no recent activity": "Only one unfinished book was saved, a private bookmark from last month. Letter contained only that title. Completing every book on Saturday produced no email on Sunday."
+  },
+  "judge": "Can a builder separate membership at 09:00, progress frozen in links at send, and current state on opening? Newest save, three max, private eligible, no padding and no letter when empty. Reward an executable or precise replay that distinguishes timing from visibility, honest treatment of unobserved edge cases and no invented behavior for books completed after 09:00. Do not assume the headline is a rule."
+}

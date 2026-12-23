@@ -1,0 +1,177 @@
+{
+  "controls": [
+    {
+      "n": 1,
+      "selector": "body > div:nth-of-type(1) > div > a",
+      "name": "Enrollment for AI for UI is open! 8 days left to join.",
+      "role": "link",
+      "tag": "a",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(24, 24, 27)"
+        }
+      ],
+      "files": {
+        "rest": "01-enrollment-for-ai-for-ui.rest.png",
+        "hover": "01-enrollment-for-ai-for-ui.hover.png",
+        "focus": "01-enrollment-for-ai-for-ui.focus.png"
+      }
+    },
+    {
+      "n": 2,
+      "selector": "body > div:nth-of-type(1) > div > button",
+      "name": "Close",
+      "role": "button",
+      "tag": "button",
+      "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "changed": [
+        {
+          "property": "background-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "hover": "rgb(244, 244, 245)"
+        },
+        {
+          "property": "opacity",
+          "rest": "0.6",
+          "hover": "1"
+        }
+      ],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(24, 24, 27)"
+        }
+      ],
+      "files": {
+        "rest": "02-close.rest.png",
+        "hover": "02-close.hover.png",
+        "focus": "02-close.focus.png"
+      }
+    },
+    {
+      "n": 3,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > div:nth-of-type(2) > button",
+      "name": "Render a toast",
+      "role": "button",
+      "tag": "button",
+      "transition": "box-shadow 0.2s, background 0.2s",
+      "changed": [
+        {
+          "property": "background-color",
+          "rest": "rgb(23, 23, 23)",
+          "hover": "rgb(40, 40, 40)"
+        }
+      ],
+      "focus_changed": [
+        {
+          "property": "box-shadow",
+          "rest": "rgb(23, 23, 23) 0px 0px 0px 1px",
+          "focus": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(252, 252, 252)"
+        }
+      ],
+      "files": {
+        "rest": "03-render-a-toast.rest.png",
+        "hover": "03-render-a-toast.hover.png",
+        "focus": "03-render-a-toast.focus.png"
+      }
+    },
+    {
+      "n": 4,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > div:nth-of-type(2) > a",
+      "name": "GitHub",
+      "role": "link",
+      "tag": "a",
+      "transition": "box-shadow 0.2s, background 0.2s",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "box-shadow",
+          "rest": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px",
+          "focus": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px, rgba(0, 0, 0, 0.15) 0px 0px 0px 2px"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(23, 23, 23)"
+        }
+      ],
+      "files": {
+        "rest": "04-github.rest.png",
+        "hover": "04-github.hover.png",
+        "focus": "04-github.focus.png"
+      }
+    },
+    {
+      "n": 5,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > a",
+      "name": "Documentation",
+      "role": "link",
+      "tag": "a",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(111, 111, 111)"
+        }
+      ],
+      "files": {
+        "rest": "05-documentation.rest.png",
+        "hover": "05-documentation.hover.png",
+        "focus": "05-documentation.focus.png"
+      }
+    },
+    {
+      "n": 6,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(1) > code > button",
+      "name": "Copy code",
+      "role": "button",
+      "tag": "button",
+      "transition": "all",
+      "changed": [],
+      "focus_changed": [
+        {
+          "property": "outline-style",
+          "rest": "none",
+          "focus": "solid"
+        },
+        {
+          "property": "outline-color",
+          "rest": "rgba(0, 0, 0, 0)",
+          "focus": "rgb(23, 23, 23)"
+        }
+      ],
+      "files": {
+        "rest": "06-copy-code.rest.png",
+        "hover": "06-copy-code.hover.png",
+        "focus": "06-copy-code.focus.png"
+      }
+    }
+  ]
+}

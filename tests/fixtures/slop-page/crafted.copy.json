@@ -1,0 +1,262 @@
+{
+  "strings": [
+    {
+      "text": "Slack Water",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.wordmark"
+    },
+    {
+      "text": "Stations",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "Method",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "Changelog",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "Tide times and streams for 412 stations around Britain and Ireland",
+      "tag": "h1",
+      "role": "heading",
+      "selector": "h1"
+    },
+    {
+      "text": "Slack Water predicts high and low water, and the hour of slack in tidal races, from the same harmonic constants the UK Hydrographic Office publishes. It works offline, at sea, for the next 18 months.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.lede"
+    },
+    {
+      "text": "Download for iPhone, £4.99",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.button"
+    },
+    {
+      "text": "Android in spring 2027. Join the list",
+      "tag": "span",
+      "role": "text",
+      "selector": "span.small"
+    },
+    {
+      "text": "Portsmouth, Sunday 13 December 2026, times in GMT",
+      "tag": "figcaption",
+      "role": "text",
+      "selector": "figcaption"
+    },
+    {
+      "text": "Tide",
+      "tag": "th",
+      "role": "text",
+      "selector": "th"
+    },
+    {
+      "text": "Time",
+      "tag": "th",
+      "role": "text",
+      "selector": "th"
+    },
+    {
+      "text": "Height",
+      "tag": "th",
+      "role": "text",
+      "selector": "th"
+    },
+    {
+      "text": "Range",
+      "tag": "th",
+      "role": "text",
+      "selector": "th"
+    },
+    {
+      "text": "High",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "04:12",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "4.6 m",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Springs",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Low",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "09:41",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "0.9 m",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Springs",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "High",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "16:37",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "4.4 m",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Springs",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Low",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "22:05",
+      "tag": "td",
+      "role": "text",
+      "selector": "td"
+    },
+    {
+      "text": "1.1 m",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Springs",
+      "tag": "td",
+      "role": "text",
+      "selector": "td.num"
+    },
+    {
+      "text": "Slack in the races, not just at the harbour",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2"
+    },
+    {
+      "text": "Most tide apps stop at the port. Slack Water also gives the turn of the stream in 37 races and sounds where paddlers get caught: Portland Bill, the Swellies under the Menai bridges, Corryvreckan, the Mull of Galloway. Each comes from the tidal diamonds on Admiralty charts, checked against our own GPS tracks from 2019 to 2025.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    },
+    {
+      "text": "Where our tracks disagree with the diamond by more than 20 minutes, the station page says so and shows both.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    },
+    {
+      "text": "How the predictions are made",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2"
+    },
+    {
+      "text": "For each station we sum up to 60 harmonic constituents, then correct for the local mean sea level the Permanent Service publishes each year. Predictions match the Admiralty tables to within 4 minutes and 0.1 m at 398 of the 412 stations. The other 14, mostly in the Bristol Channel, are marked as approximate. The full comparison is on the method page.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    },
+    {
+      "text": "Stations added this winter",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2"
+    },
+    {
+      "text": "Kyle Rhea, with the stream turning 1 hour 50 minutes before Dover high water",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "Strangford Narrows, where the stream runs at up to 7.5 knots",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "Ramsey Sound and the Bitches, from 2,300 crossings logged by Pembrokeshire guides",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "One price",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2"
+    },
+    {
+      "text": "£4.99, once",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.price"
+    },
+    {
+      "text": "Updates for the constants are free. There is no account, and the app sends nothing about where you paddle.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    },
+    {
+      "text": "Made in Falmouth by Ana Ribeiro and Tom Pascoe. Predictions are for planning; carry a chart.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    },
+    {
+      "text": "Privacy, Press kit, UK Hydrographic Office",
+      "tag": "p",
+      "role": "text",
+      "selector": "p"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Objects"
+  short_description: "Reconstruct an object from measurements and views"
+  default_prompt: "Use $yoink-object to recover the shape and fit of this object. Show which dimensions are estimates."
+  brand_color: "#FF4E13"

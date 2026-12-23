@@ -1,0 +1,194 @@
+# Slop catalog: images, illustration, icons.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+entries:
+  - id: imagery-emoji-icons
+    name: Emoji standing in for icons
+    looks_like: "Emoji sit where icons would: before headings, in nav items and buttons, as the art on feature cards (a rocket, sparkles, a lightning bolt, a padlock)"
+    collapses_to: "The zero-dependency icon a model reaches for in a single-file build"
+    severity: 3
+    intentional_when: "Emoji are the product's voice and content (a chat app, a reactions picker, a playful consumer brand that uses them in its own posts), not a substitute for a missing icon set"
+    detect:
+      - kind: test
+        name: emoji-icons
+        min: 3
+      - kind: judge
+        question: "Are the emoji part of how this brand talks everywhere, or placeholders where icons were never chosen?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: imagery-default-lucide
+    name: Stock Lucide icons on every card
+    looks_like: "Every icon is an untouched Lucide glyph at its default stroke, one per card, used as decoration"
+    collapses_to: "lucide-react, the icon library shadcn/ui installs and sets by default"
+    severity: 1
+    intentional_when: "One icon set is a deliberate system choice and the icons label actions or objects in a working interface; a consistent toolbar is not the tell, decorative glyphs on marketing cards are"
+    detect:
+      - kind: test
+        name: icon-library
+        library: lucide
+        share_gte: 0.95
+      - kind: judge
+        question: "Do the icons label actions the user takes, or decorate cards that would read the same without them?"
+    sources:
+      - https://www.vibe0.com.au/blog/how-to-tell-if-a-website-is-vibe-coded
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+
+  - id: imagery-icon-in-tinted-tile
+    name: Icon in a tinted rounded square
+    looks_like: "Each feature has a small icon centred in a pale tinted rounded square or circle, sitting above its heading"
+    collapses_to: "The tile recipe: a 40 to 48px rounded box in the accent colour at about ten percent opacity, wrapping one icon"
+    severity: 2
+    intentional_when: "The tiles are app icons, file types or integrations (real objects with their own marks), or a documented icon system uses the container to carry category colour"
+    detect:
+      - kind: dom
+        selector: 'div[class*="rounded"][class*="bg-"][class*="/10"]:has(> svg:only-child), div[class*="rounded"][class*="bg-"][class*="-50"]:has(> svg:only-child), div[class*="rounded"][class*="bg-"][class*="-100"]:has(> svg:only-child)'
+        min: 3
+      - kind: judge
+        question: "Does the tinted tile behind each icon carry meaning, or is it the same decoration on every feature?"
+    sources:
+      - https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: imagery-sparkle-for-ai
+    name: Sparkles on anything AI
+    looks_like: "A four-point sparkle glyph or the sparkles emoji marks every feature, button or badge that involves AI"
+    collapses_to: "The sparkle as the universal sign for 'AI-powered'"
+    severity: 1
+    intentional_when: "The sparkle is the product's own established mark for one specific generative action and appears only on that control"
+    detect:
+      - kind: dom
+        selector: 'svg[class*="lucide-sparkle"], svg[class*="lucide-wand-sparkles"]'
+        min: 2
+      - kind: text
+        pattern: '✨'
+        scope: all
+        min: 2
+      - kind: judge
+        question: "Does the sparkle mark one specific action, or decorate anything described as smart?"
+    sources:
+      - https://khalidbuilds.com/guides/deslop-ai-website
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+  - id: imagery-stock-avatars
+    name: Stock avatar testimonials
+    looks_like: "Testimonial faces are hotlinked placeholder portraits or generated initials, next to five star glyphs"
+    collapses_to: "i.pravatar.cc, randomuser.me or ui-avatars.com image URLs from the model's sample data"
+    severity: 3
+    intentional_when: "Never for testimonials presented as real. Fine in a labelled demo dataset or a design-system example page"
+    detect:
+      - kind: dom
+        selector: 'img[src*="pravatar.cc"], img[src*="randomuser.me"], img[src*="ui-avatars.com"]'
+        min: 1
+    sources:
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: imagery-fake-window-chrome
+    name: Hand-drawn browser or terminal chrome
+    looks_like: "A dark rounded rectangle with three coloured dots (red, yellow, green) at the top left, framing fake code or a mock screen"
+    collapses_to: "The terminal mockup with three dots: three small round spans in red, yellow and green above monospace text"
+    severity: 2
+    intentional_when: "A real screenshot or recording of the product sits inside one frame, or the product is itself a terminal or desktop app and the frame is an accurate capture"
+    detect:
+      - kind: dom
+        selector: '[class*="bg-red-"][class*="rounded-full"] + [class*="bg-yellow-"][class*="rounded-full"] + [class*="bg-green-"][class*="rounded-full"]'
+        min: 1
+      - kind: css
+        in: colors
+        pattern: '#(?:ff5f5[67]|ffbd2e|febc2e|27c93f|28c840)\b'
+        min: 2
+      - kind: judge
+        question: "Is what sits inside the window frame a real capture of the product, or drawn to look like one?"
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: imagery-fake-product-mock
+    name: A drawn dashboard instead of the product
+    looks_like: "The hero 'screenshot' is built from styled boxes: stat cards with round invented figures, a fake chart, a made-up activity list"
+    collapses_to: "The dashboard-preview block a model builds when it has no product image, often with shadcn/ui's sample figures (Total Revenue $45,231.89, +20.1% from last month)"
+    severity: 3
+    intentional_when: "The product does not exist yet and the mock is labelled as a preview, or the embedded UI is the real component running on data the page says is sample data"
+    detect:
+      - kind: text
+        pattern: '\$12,345|\$45,231\.89|\+20\.1% from last month|\$1,250\.00|\bActive Users:? 1,234\b'
+        scope: all
+        min: 1
+      - kind: judge
+        question: "Is the product image a real capture of the running product, or an illustration of a dashboard with invented numbers?"
+    sources:
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+
+  - id: imagery-gradient-placeholder
+    name: A gradient box where a picture should be
+    looks_like: "Image slots are filled with a flat gradient or tinted block, sometimes with a lone icon in the middle, and no photograph, screenshot or drawing"
+    collapses_to: "A gradient-filled aspect-ratio box standing in for media the model did not have"
+    severity: 2
+    intentional_when: "Colour fields are the art direction (a brand built on gradients as its imagery, used as one system everywhere), or the block is a loading placeholder that real media replaces"
+    detect:
+      - kind: dom
+        selector: 'div[class*="aspect-"][class*="bg-gradient"]:not(:has(img, video, canvas, picture)), div[class*="h-64"][class*="bg-gradient"]:not(:has(img, video, canvas, picture))'
+        min: 2
+      - kind: judge
+        question: "Where a picture belongs, is there a picture, or a coloured box?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/imagery.md
+      - https://dev.to/kkk_dev_1b0a00f5047cb4de6/why-every-claude-code-built-site-looks-the-same-and-the-image-layer-that-breaks-it-37jp
+
+  - id: imagery-crude-svg-illustration
+    name: Hand-coded SVG illustration
+    looks_like: "A drawing made of a few SVG shapes (a mascot, a plant, a laptop, a landscape) with flat fills and wobbly proportions"
+    collapses_to: "Inline SVG a model draws itself when it has no image: circles, rectangles and a few curves"
+    severity: 2
+    intentional_when: "An illustrator's work exported as SVG in a style consistent across the brand, or a real diagram, chart or map of the product's data"
+    detect:
+      - kind: judge
+        question: "Is any illustration built from a handful of primitive SVG shapes, rather than drawn by an illustrator or captured from the product?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://impeccable.style/slop/
+      - https://news.ycombinator.com/item?id=48504912
+
+  - id: imagery-grey-logo-wall
+    name: Greyed-out 'Trusted by' logo row
+    looks_like: "A row of faded monochrome company logos under 'Trusted by', with no link, quote or named relationship"
+    collapses_to: "The logo cloud block: grayscale opacity-60 images under a small heading, often of companies with no relationship to the product"
+    severity: 2
+    intentional_when: "The logos are real customers who agreed to be shown, ideally linked to a case study or quote, and the row changes as customers change"
+    detect:
+      - kind: text
+        pattern: '^\s*trusted by\b'
+        flags: im
+        scope: all
+        min: 1
+      - kind: dom
+        selector: 'img[class*="grayscale"]'
+        min: 4
+      - kind: judge
+        question: "Is each logo a customer the company can name a relationship with?"
+    sources:
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://www.sailop.com/blog/ai-slop-encyclopedia
+
+  - id: imagery-stock-filler
+    name: Illustration packs and stock office photos
+    looks_like: "People-at-laptops stock photos, flat vector characters from a free pack, isometric scenes or abstract 3D blobs unrelated to the product"
+    collapses_to: "Filler imagery that fits any company: unDraw, Storyset or Humaaans figures, a stock office shot, a floating 3D blob"
+    severity: 2
+    intentional_when: "The illustrations were commissioned or redrawn into one house style, or the photos are of the real team, place or product"
+    detect:
+      - kind: dom
+        selector: 'img[src*="undraw"], img[src*="storyset"], img[src*="humaaans"], img[src*="images.unsplash.com"], img[src*="images.pexels.com"]'
+        min: 3
+      - kind: judge
+        question: "Do the pictures show this company's real product, people or place, or imagery any company could use?"
+    sources:
+      - https://www.925studios.co/blog/ai-slop-web-design-guide
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/imagery.md

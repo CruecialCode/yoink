@@ -1,0 +1,6 @@
+{
+  "name": "postcard-drawer",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node check.cjs" }
+}

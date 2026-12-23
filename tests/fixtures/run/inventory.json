@@ -1,0 +1,11 @@
+{
+  "rows": [
+    {"id": "home.default", "screen": "home", "state": "default", "kind": "state", "how": "open /", "status": "captured", "reason": null},
+    {"id": "home.action", "screen": "home", "state": "action", "kind": "state", "how": "the primary button at rest", "status": "captured", "reason": null},
+    {"id": "home.empty", "screen": "home", "state": "empty", "kind": "state", "how": "open / with no toasts", "status": "captured", "reason": null},
+    {"id": "about.default", "screen": "about", "state": "default", "kind": "state", "how": "open /about", "status": "captured", "reason": null},
+    {"id": "toast-enter", "screen": "home", "state": "toast", "kind": "motion", "term": "Duration", "value": "400 ms ease, rising 60 px", "how": "press Render a toast", "status": "captured", "reason": null},
+    {"id": "toast-count", "screen": "home", "state": "toast", "kind": "interaction", "term": "other: how many toasts stay on the page", "value": "1 after one press, at most 3", "how": "count the list items", "status": "captured", "reason": null},
+    {"id": "home.error", "screen": "home", "state": "error", "kind": "state", "how": "", "status": "n/a", "reason": "the page makes one local read and shows nothing when it fails"}
+  ]
+}

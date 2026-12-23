@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "kind": "font",
+      "url": "http://127.0.0.1:4173/reference/inter-latin.woff2",
+      "bytes": 48752,
+      "used_by": "font"
+    },
+    {
+      "kind": "font",
+      "url": "http://127.0.0.1:4173/reference/mono.woff2",
+      "bytes": 24284,
+      "used_by": "font"
+    },
+    {
+      "kind": "image",
+      "url": "http://127.0.0.1:4173/reference/favicon.ico",
+      "bytes": 120015,
+      "used_by": null
+    },
+    {
+      "kind": "image",
+      "url": "http://127.0.0.1:4173/reference/author-avatar.jpeg",
+      "bytes": 6534,
+      "used_by": "img \"Emil's profile picture\""
+    }
+  ]
+}

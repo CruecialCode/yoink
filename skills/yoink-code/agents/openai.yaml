@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Code"
+  short_description: "Reproduce a software contract and test it"
+  default_prompt: "Use $yoink-code to implement the behavior these examples show and compare the results."
+  brand_color: "#FF4E13"

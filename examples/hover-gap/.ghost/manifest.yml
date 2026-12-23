@@ -1,0 +1,4 @@
+schema: ghost.package/v1
+id: hover-gap
+core:
+  - brand

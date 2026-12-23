@@ -1,0 +1,32 @@
+{
+  "range": {"from": "2026-01-01", "to": "2026-12-01"},
+  "searched": [
+    {"source": "github", "query": "sort:reactions-+1-desc", "found": 3},
+    {"source": "hn", "query": "toast fixture", "found": 3}
+  ],
+  "items": [
+    {
+      "id": "love-one-button", "kind": "love", "title": "One black button and nothing else",
+      "count": 3, "intensity": 2, "score": 6,
+      "quotes": [
+        {"text": "I love that there is exactly one thing to press.", "url": "https://example.org/u/1", "date": "2026-03-01"},
+        {"text": "The single black button is the whole interface and it works.", "url": "https://example.org/u/2", "date": "2026-03-04"},
+        {"text": "No clutter, one action, done.", "url": "https://example.org/u/3", "date": "2026-04-11"}
+      ],
+      "maps_to": {"screens": ["home.action"], "rows": ["state-home-action-desktop"], "note": "the primary button on the home page"},
+      "disposition": null, "reason": ""
+    },
+    {
+      "id": "complaint-no-dark-mode", "kind": "complaint", "title": "There is no dark mode",
+      "count": 3, "intensity": 1, "score": 3,
+      "quotes": [
+        {"text": "Wish it had a dark mode for late nights.", "url": "https://example.org/u/4", "date": "2026-05-02"},
+        {"text": "Bright white at midnight, please add dark mode.", "url": "https://example.org/u/5", "date": "2026-05-09"},
+        {"text": "A dark theme would be nice.", "url": "https://example.org/u/6", "date": "2026-06-20"}
+      ],
+      "maps_to": {"screens": [], "rows": [], "note": "the whole page"},
+      "disposition": null, "reason": ""
+    }
+  ],
+  "thin": []
+}

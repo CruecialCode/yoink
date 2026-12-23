@@ -1,0 +1,12 @@
+
+#### hover-during-exit (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 17 count≠ 0  l:0 t:1.19@96 w:0 h:0 o:0.02 ko:0
+    click Render a toast   n=224 count≠ 0  l:0.05 t:0.41 w:0.09 h:0.02 o:0.01 ko:0.01
+    hover 1238,838         n= 89 count≠ 0  l:0.05 t:0.59 w:0.09 h:0.02 o:0.01 ko:0.01
+    hover 700,450          n=275 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+  source vs clone:
+    click Render a toast   n= 17 count≠ 0  l:0 t:0.98@97 w:0 h:0 o:0.01 ko:0
+    click Render a toast   n=223 count≠ 0  l:0.08 t:0.66@131 w:0.15 h:0.03 o:0.01 ko:0.01
+    hover 1238,838         n= 88 count≠ 0  l:0.07 t:0.4 w:0.15 h:0.03 o:0.02 ko:0.01
+    hover 700,450          n=275 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0

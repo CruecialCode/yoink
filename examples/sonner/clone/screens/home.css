@@ -1,0 +1,35 @@
+/* Home screen single-column layout rhythm from tokens only. */
+/* evidence: taste/measure/styles.css, taste/tokens.json, taste/rules.md#rule-3 */
+
+.homepage-shell {
+  min-height: 100vh;
+  background: var(--color-ground);
+  color: var(--color-ink);
+}
+
+.homepage-wrapper {
+  background: var(--color-ground);
+  margin: 0;
+  padding: var(--space-page-top) 0 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.homepage-wrapper ::selection {
+  background: var(--color-line-active);
+}
+
+.homepage-container {
+  font-family: var(--font-sans);
+  max-width: 672px; /* yoink-allow: source single-column max width */
+  margin: 0 auto;
+  padding-left: max(var(--space-xl), env(safe-area-inset-left));
+  padding-right: max(var(--space-xl), env(safe-area-inset-right));
+}
+
+.homepage-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-section);
+  margin-top: var(--space-hero-to-content);
+}

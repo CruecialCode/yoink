@@ -1,0 +1,62 @@
+{
+ "copy": {
+  "source": {
+   "before": "423:1:0 0 24 24",
+   "changes": [
+    [
+     178,
+     "224:1:0 0 24 24"
+    ],
+    [
+     2175,
+     "423:1:0 0 24 24"
+    ]
+   ],
+   "bar": {
+    "cursor": "copy",
+    "x": 460,
+    "y": 527,
+    "tag": "CODE"
+   },
+   "barClickChanges": [
+    [
+     177,
+     "224:1:0 0 24 24"
+    ],
+    [
+     2171,
+     "423:1:0 0 24 24"
+    ]
+   ],
+   "barIconRightAfterClick": "423:1:0 0 24 24",
+   "toastsAfter": 0
+  },
+  "clone": {
+   "before": "442:1:0 0 24 24",
+   "changes": [
+    [
+     0,
+     "243:1:0 0 24 24"
+    ],
+    [
+     2007,
+     "442:1:0 0 24 24"
+    ]
+   ],
+   "bar": {
+    "cursor": "copy",
+    "x": 460,
+    "y": 527,
+    "tag": "CODE"
+   },
+   "barClickChanges": [
+    [
+     2014,
+     "442:1:0 0 24 24"
+    ]
+   ],
+   "barIconRightAfterClick": "243:1:0 0 24 24",
+   "toastsAfter": 0
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "footer": {
+  "source": {
+   "scrollY": 1751,
+   "docH": 2651,
+   "img": [
+    400,
+    856,
+    24,
+    24
+   ],
+   "complete": true,
+   "radius": "50%",
+   "shot": "parity/round-4/judge/footer-bottom.source.desktop.png"
+  },
+  "clone": {
+   "scrollY": 1751,
+   "docH": 2651,
+   "img": [
+    400,
+    856,
+    24,
+    24
+   ],
+   "complete": true,
+   "radius": "9999px",
+   "shot": "parity/round-4/judge/footer-bottom.clone.desktop.png"
+  }
+ }
+}

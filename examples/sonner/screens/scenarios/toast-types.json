@@ -1,0 +1,68 @@
+{
+  "id": "toast-types",
+  "start": "/",
+  "viewports": ["desktop", "phone"],
+  "aliases": {
+    "toast": {"source": "[data-sonner-toast]", "clone": "[data-toast-item]"},
+    "hero-cta": {"source": "role=button[name='Render a toast']", "clone": "role=button[name='Render a toast']"},
+    "action-btn": {"source": "[data-sonner-toast] [data-button][data-action]", "clone": "[data-toast-item] [data-button][data-action]"}
+  },
+  "steps": [
+    {"do": "wait", "for": "text=Render a toast"},
+    {"do": "wait", "ms": 1300},
+    {"do": "click", "on": "@hero-cta", "label": "trigger Hero default toast"},
+    {"do": "wait", "for": "@toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "hero-default"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "scroll", "to": "text=Types"},
+    {"do": "click", "on": "role=button[name='Default']", "label": "trigger Types Default toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-default"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Description']", "label": "trigger Types Description toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-description"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Success']", "label": "trigger Types Success toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-success"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Info']", "label": "trigger Types Info toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-info"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Warning']", "label": "trigger Types Warning toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-warning"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Error']", "label": "trigger Types Error toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-error"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Action']", "label": "trigger Types Action toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-action"},
+    {"do": "click", "on": "@action-btn", "label": "click Undo action button inside toast"},
+    {"do": "wait", "ms": 450},
+    {"do": "probe", "name": "action-dismiss", "js": "({ remaining: document.querySelectorAll('[data-sonner-toast],[data-toast-item]').length })"},
+
+    {"do": "click", "on": "role=button[name='Promise']", "label": "trigger Types Promise toast"},
+    {"do": "wait", "ms": 500},
+    {"do": "shot", "screen": "toast", "state": "type-promise-loading"},
+    {"do": "wait", "ms": 2000},
+    {"do": "shot", "screen": "toast", "state": "type-promise-success"},
+    {"do": "wait", "ms": 4200},
+
+    {"do": "click", "on": "role=button[name='Custom']", "label": "trigger Types Custom toast"},
+    {"do": "wait", "ms": 480},
+    {"do": "shot", "screen": "toast", "state": "type-custom"}
+  ]
+}

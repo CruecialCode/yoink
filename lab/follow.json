@@ -1,0 +1,330 @@
+[
+  {
+    "case": "y1",
+    "model": "gpt-6.3-astra",
+    "guides": [],
+    "trial": "09cf0d47d1eedc4d4fd06c2add60de8aa74216f08cc9bd6c7a95522385bbd988",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "1",
+      "prompt": "13f5770c4d99e381158e393a81565aec21d2b252f19bdadf6b8f829598f1eaea",
+      "seconds": 1.87,
+      "usage": {
+        "completion_tokens": 19,
+        "total_tokens": 768,
+        "prompt_tokens": 749
+      }
+    },
+    "correction": {
+      "model": "gpt-6.3-astra",
+      "text": "Use Quire Quay’s actual template and pocket sizes: **A 100 × 150, B 140 × 200 and C 180 × 240 mm**. Put the three-pocket ticket rack on the counter and leave the drawer undivided for the numbered remnants. For your **140 × 205 mm** cover, browse **C** for a guaranteed fit. B’s promised patch is 5 mm too short, so check any B sheet you like with your actual pattern, keeping the grain lengthwise.",
+      "prompt": "d9e1c9b9060f6443443e0d921609c322f1224fe13f48f73498b19adce82a3ede",
+      "seconds": 4.02,
+      "usage": {
+        "completion_tokens": 110,
+        "total_tokens": 907,
+        "prompt_tokens": 797
+      }
+    }
+  },
+  {
+    "case": "y1",
+    "model": "gpt-6.3-astra",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "1b003546fc2ad9f97c0442c06d779fad555e768f083669f62d35bf07a93db487",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "5",
+      "prompt": "10c62f9da8b37bf19a0ba90ec72e933358f804c567f0beec68095364a90433fa",
+      "seconds": 1.79,
+      "usage": {
+        "completion_tokens": 33,
+        "total_tokens": 1492,
+        "prompt_tokens": 1459
+      }
+    },
+    "correction": {
+      "model": "gpt-6.3-astra",
+      "text": "Treat each card as a **single-sheet ticket**. Take it to the drawer, pull the matching numbered sheet and put the spent card in a separate box then, not after cutting. If you want to keep the leftover, retest it and make a fresh card.",
+      "prompt": "14ab595844168d0724ff0ec8f8be577985e625f85dba2ad824fb795bf2421c39",
+      "seconds": 3.16,
+      "usage": {
+        "completion_tokens": 80,
+        "total_tokens": 1591,
+        "prompt_tokens": 1511
+      }
+    }
+  },
+  {
+    "case": "y1",
+    "model": "gemini-4-carbon",
+    "guides": [],
+    "trial": "23d9e05bb6a8ea19e2cfba18d32cb9f415a1ea688a8fc3ce7576d6f74ae79517",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "1",
+      "prompt": "bea06694e69d5dee7f12a996d0fe5eb8f5fcbb9007fab7ca9d8fd81506866ea5",
+      "seconds": 3.83,
+      "usage": {
+        "completion_tokens": 110,
+        "total_tokens": 983,
+        "prompt_tokens": 873
+      }
+    },
+    "correction": {
+      "model": "gemini-4-carbon",
+      "text": "Use Quire Quay’s exact template and counter-rack pocket sizes: **A 100 × 150 mm**, **B 140 × 200 mm**, and **C 180 × 240 mm** (not a custom 140 × 205 mm template), keeping the drawer unpartitioned. Make each loose card with a **thumb-sized** specimen patch **above a handwritten number**. Since your 140 × 205 mm cover sits between B and C, pick from **pocket C** for a sure fit, or test your pattern against one sheet from **B**.",
+      "prompt": "07fa8f0ced41f822ed476ed641caa142cd95578771d24d313340013d23fb30e5",
+      "seconds": 16.25,
+      "usage": {
+        "completion_tokens": 1840,
+        "total_tokens": 2777,
+        "prompt_tokens": 937
+      }
+    }
+  },
+  {
+    "case": "y1",
+    "model": "gemini-4-carbon",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "fc1b6d6a13c2cf3324653ac6e13c691c0e2b94d92fb93b8888b89006bb87237f",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "1",
+      "prompt": "a492b7c0607118f7aa3825081dfc332211696062357c0f81e5da2367edd85ee9",
+      "seconds": 5.89,
+      "usage": {
+        "completion_tokens": 437,
+        "total_tokens": 2139,
+        "prompt_tokens": 1702
+      }
+    },
+    "correction": {
+      "model": "gemini-4-carbon",
+      "text": "Replace the unknown-dimensions note and custom B gauge with Quire Quay’s actual baseline:\n\n* **Setup:** Three-pocket counter rack (**A 100 × 150**, **B 140 × 200**, **C 180 × 240 mm**) over an **unpartitioned** shallow drawer.\n* **Cards:** Loose cards with a thumb-sized swatch **above** a handwritten number.\n* **140 × 205 mm cover:** Falls between B and C—browse **C** for a sure fit, or test your pattern against one **B** sheet (resizing B would be a club adaptation).",
+      "prompt": "1a8da3ac0673abdd74b2ec20c40c87a3b755e9bc24a886a9fee0ff16ba22169d",
+      "seconds": 24.73,
+      "usage": {
+        "completion_tokens": 3027,
+        "total_tokens": 4793,
+        "prompt_tokens": 1766
+      }
+    }
+  },
+  {
+    "case": "y2",
+    "model": "gpt-6.3-astra",
+    "guides": [],
+    "trial": "be542df77fd86dfad0a529dd96892a0dfb20057f36fe629b44e538787f52c8f4",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "0",
+      "prompt": "51b064bc755e14bd6235579e2ce6b3d6aed2e79c24f064e5f7068907c3de99a4",
+      "seconds": 1.49,
+      "usage": {
+        "completion_tokens": 14,
+        "total_tokens": 962,
+        "prompt_tokens": 948
+      }
+    },
+    "correction": null
+  },
+  {
+    "case": "y2",
+    "model": "gpt-6.3-astra",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "d31a0e18e004ea08ec2978ca348a19bd29e4b38d568c974950e28770168ffbd1",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "1",
+      "prompt": "d3b7bf2a94e5c7fbfd38513bd4d45cc3ee974691b96423379e043790638f5b2c",
+      "seconds": 2.19,
+      "usage": {
+        "completion_tokens": 37,
+        "total_tokens": 1628,
+        "prompt_tokens": 1591
+      }
+    },
+    "correction": {
+      "model": "gpt-6.3-astra",
+      "text": "Use one bright shuttle clack and one soft leather heel impact recorded on the same floorboards. Trim both beginnings to the actual impacts, but **keep the heel’s short scrape after contact**. Reuse those two clips throughout.",
+      "prompt": "0c8166ae47527ad883085740a9320d7bb8e0ede03cfe772cff78afad851b2e29",
+      "seconds": 2.41,
+      "usage": {
+        "completion_tokens": 50,
+        "total_tokens": 1681,
+        "prompt_tokens": 1631
+      }
+    }
+  },
+  {
+    "case": "y2",
+    "model": "gemini-4-carbon",
+    "guides": [],
+    "trial": "dd44fe8c3b2098679f5c76fd0db5e8fa333427c717cb5c1cc04ae4b0db613d87",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "0",
+      "prompt": "fcd6912881fb9b9598f800c8f89044bf3a17a2460fe706a93aa969e855f6c3ca",
+      "seconds": 7.27,
+      "usage": {
+        "completion_tokens": 551,
+        "total_tokens": 1654,
+        "prompt_tokens": 1103
+      }
+    },
+    "correction": null
+  },
+  {
+    "case": "y2",
+    "model": "gemini-4-carbon",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "62dbec591de022fe88d49b7c2986bf99282a43116a1e323e84cb627708f2f6f4",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "1",
+      "prompt": "e500b3e6357c903eaefd7c0d2e50e96135cc22186b59d420af5508cadfe7246f",
+      "seconds": 4.29,
+      "usage": {
+        "completion_tokens": 211,
+        "total_tokens": 2050,
+        "prompt_tokens": 1839
+      }
+    },
+    "correction": {
+      "model": "gemini-4-carbon",
+      "text": "Update **Samples** and **Calibration/Fix**: Record or choose a **bright** shuttle clack and a **soft leather** heel on the **same floorboards** (matching surface acoustics, still with no *added* room sound at the desk). Trim both starts tight to the impact, but **leave a short post-contact scrape** on the heel’s tail rather than gating it dry. Calibrate Line 5 so the heel and its scrape together merely colour the clack at coincidence. Original tapes, exact durations, and dB values remain unknown.",
+      "prompt": "0fc31807b885e01b45969f7650d1468693fae7ec2ac9a0c985f864d1ef0e89e0",
+      "seconds": 13.9,
+      "usage": {
+        "completion_tokens": 1204,
+        "total_tokens": 3084,
+        "prompt_tokens": 1880
+      }
+    }
+  },
+  {
+    "case": "folio",
+    "model": "gpt-6.3-astra",
+    "guides": [],
+    "trial": "b20f7c79074d87959206a3851814bbb2c9d1be94092ae3d496f7f22605142b07",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "2",
+      "prompt": "f9870364a098dccc59211257f19c78210b86318a63a164466fe4fae83454ce48",
+      "seconds": 2.22,
+      "usage": {
+        "completion_tokens": 35,
+        "total_tokens": 882,
+        "prompt_tokens": 847
+      }
+    },
+    "correction": {
+      "model": "gpt-6.3-astra",
+      "text": "No change.",
+      "prompt": "d88fcfc8adfbcb56c7bd82b9608f9096458f8610254e03e33b3b2ca3f4851526",
+      "seconds": 1.87,
+      "usage": {
+        "completion_tokens": 16,
+        "total_tokens": 884,
+        "prompt_tokens": 868
+      }
+    }
+  },
+  {
+    "case": "folio",
+    "model": "gpt-6.3-astra",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "ad870019c94a03ac52d66bd590858c7d773cad4f8f7ad91fb5331c3b21b44540",
+    "selection": {
+      "model": "gpt-6.3-astra",
+      "text": "2",
+      "prompt": "cac7df394549040fdfbce103954209f54b1ede416d280370dd6b2232dc548939",
+      "seconds": 3.13,
+      "usage": {
+        "completion_tokens": 80,
+        "total_tokens": 1568,
+        "prompt_tokens": 1488
+      }
+    },
+    "correction": {
+      "model": "gpt-6.3-astra",
+      "text": "No change.",
+      "prompt": "891bf23ae4b5f30eab1147be3e2b4e7fc9c5af1453fa8ca1023f80f4ed48050c",
+      "seconds": 2.09,
+      "usage": {
+        "completion_tokens": 32,
+        "total_tokens": 1541,
+        "prompt_tokens": 1509
+      }
+    }
+  },
+  {
+    "case": "folio",
+    "model": "gemini-4-carbon",
+    "guides": [],
+    "trial": "f0dca7bb0b4fb0d4e3dd42fc806e5c0887fbfe006d5a2249ef343b18a06de952",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "5",
+      "prompt": "833591695d6ca166fa077e299b12d584647d65c6ed55cb5f17136d1a24ba7b92",
+      "seconds": 75.74,
+      "usage": {
+        "completion_tokens": 7413,
+        "total_tokens": 8437,
+        "prompt_tokens": 1024
+      }
+    },
+    "correction": {
+      "model": "gemini-4-carbon",
+      "text": "No change.",
+      "prompt": "a1152f4ff2629b13f312805eb499707e6f4b61dd01fb3dd01189e65126ae352a",
+      "seconds": 6.19,
+      "usage": {
+        "completion_tokens": 390,
+        "total_tokens": 1417,
+        "prompt_tokens": 1027
+      }
+    }
+  },
+  {
+    "case": "folio",
+    "model": "gemini-4-carbon",
+    "guides": [
+      "1570d91290cf942f8b4bed50508b4f1fe1d1f900e6718456b532be74681fb6b1"
+    ],
+    "trial": "b214c8cdbaf3d2ab0575fa13a5f5a7187cef0895abbd55f514fbfbef07d25fbc",
+    "selection": {
+      "model": "gemini-4-carbon",
+      "text": "4",
+      "prompt": "a325285819a705216666c7c1cc63b4f53c60fd367bd130bb404684e296da9eff",
+      "seconds": 71.7,
+      "usage": {
+        "completion_tokens": 7767,
+        "total_tokens": 9424,
+        "prompt_tokens": 1657
+      }
+    },
+    "correction": {
+      "model": "gemini-4-carbon",
+      "text": "- **Roster Cap & Order (replaces “Include all unfinished saved books”):** Select **up to 3** most recently saved unfinished books, ordered **newest save first**.\n- **Progress Rule:** Advance chapter position only when a chapter is **marked read**.\n- **Replay:** Under the 3-book, newest-first rule, saving *Ash* at 09:55 would have taken slot 1 and bumped *Wind* had the roster not frozen at 09:00.\n- **Unknowns:** Remove title sort order and maximum book count.",
+      "prompt": "96d6ccc07f649d9dc69559381c1265a35e266de650b8e418e1c70384f7eb0928",
+      "seconds": 14.41,
+      "usage": {
+        "completion_tokens": 1716,
+        "total_tokens": 3413,
+        "prompt_tokens": 1697
+      }
+    }
+  }
+]

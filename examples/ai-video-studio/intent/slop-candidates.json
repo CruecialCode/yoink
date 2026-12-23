@@ -1,0 +1,528 @@
+{
+  "scanned_at": "2026-12-10T16:34:12Z",
+  "side": "source",
+  "catalog": {
+    "entries": 98,
+    "version": "84da5068f193"
+  },
+  "inputs": {
+    "digest": "taste/measure/digest.json",
+    "copy": "taste/measure/copy.json",
+    "stylesheet": "taste/measure/styles.css",
+    "html": "taste/measure/dom.html",
+    "page": "https://ai-video-studio-landing-page.lovable.app"
+  },
+  "candidates": [
+    {
+      "id": "layout-cards-in-cards",
+      "area": "layout",
+      "severity": 3,
+      "name": "Cards inside cards",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "cards-in-cards",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "div.flex-shrink-0 inside div.relative",
+            "div.absolute inside div.flex-shrink-0",
+            "div.bg-gradient-to-br inside div.bg-gradient-to-br",
+            "div.bg-gradient-to-b inside div.bg-gradient-to-br",
+            "div.relative inside div.bg-gradient-to-b"
+          ],
+          "count": 46
+        }
+      ],
+      "questions": [
+        "Does each layer of containment group something, or could the inner boxes be plain layout?"
+      ],
+      "intentional_when": "The inner box is a different kind of object (an embedded document, a code sample, a draggable item in a lane) and the nesting mirrors a containment the user works with"
+    },
+    {
+      "id": "layout-eyebrow-every-heading",
+      "area": "layout",
+      "severity": 3,
+      "name": "An eyebrow label above every heading",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "eyebrow-headings",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "\"Featured Work\" above \"Creative Productions\"",
+            "\"Recognition & Achievement\" above \"Awards & Recognition\"",
+            "\"Behind the Scenes\" above \"How We Create Magic\"",
+            "\"Fresh from the Darkroom\" above \"What We Develop\"",
+            "\"Meet the Outlaws\" above \"These people areWANTED\""
+          ],
+          "count": 6,
+          "share": 0.857
+        }
+      ],
+      "questions": [
+        "Delete each label above a heading: is anything lost except a name for the section?"
+      ],
+      "intentional_when": "The small line carries a fact the reader lacks (a date, a category in a real taxonomy, a step in a real sequence, a filename) and removing it would lose information"
+    },
+    {
+      "id": "layout-icon-card-row",
+      "area": "layout",
+      "severity": 3,
+      "name": "Three icon cards in a row",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "icon-card-row",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "4 cards: \"BOUNTY: $8,500\", \"BOUNTY: $6,200\", \"BOUNTY: $11,800\", \"BOUNTY: $9,300\"",
+            "3 cards: \"BOUNTY: $13,700\", \"BOUNTY: $7,900\", \"BOUNTY: $10,400\""
+          ],
+          "count": 2
+        }
+      ],
+      "questions": [
+        "Are these items parallel and specific to this product, or three interchangeable benefits?"
+      ],
+      "intentional_when": "There really are three parallel things of equal weight (three plans, three audiences) and each card shows something real: a screenshot, a number the product knows, a link into the product"
+    },
+    {
+      "id": "motion-infinite-pulse",
+      "area": "motion",
+      "severity": 3,
+      "name": "Things that pulse forever",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "infinite-pulse",
+          "evidence": "taste/measure/digest.json#keyframes",
+          "found": [
+            "pulse 8000ms infinite on 15"
+          ],
+          "count": 15
+        },
+        {
+          "kind": "dom",
+          "selector": "[class*=\"animate-ping\"], [class*=\"animate-bounce\"], [class*=\"animate-pulse\"]:not([data-slot=\"skeleton\"])",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "15 elements match"
+          ],
+          "count": 15
+        }
+      ],
+      "questions": [
+        "Is each looping animation tied to something in flight, or does it loop on a static page?"
+      ],
+      "intentional_when": "The loop reports a live process that will end (recording, syncing three items, a call in progress) and stops when it does, or it is a skeleton shown while real content loads"
+    },
+    {
+      "id": "visual-dark-glow",
+      "area": "visual",
+      "severity": 3,
+      "name": "Blurred glows and aurora blobs",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "[class*=\"blur-3xl\"], [class*=\"blur-2xl\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "2 elements match"
+          ],
+          "count": 2
+        }
+      ],
+      "questions": [
+        "Does the glow show something about the product, or is it atmosphere added because the page looked plain?"
+      ],
+      "intentional_when": "Light is the subject (a camera, a display, a game, an audio visualiser), or the glow is a fixed part of an identity system the team built, used in one place and not animated"
+    },
+    {
+      "id": "imagery-stock-filler",
+      "area": "imagery",
+      "severity": 2,
+      "name": "Illustration packs and stock office photos",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "img[src*=\"undraw\"], img[src*=\"storyset\"], img[src*=\"humaaans\"], img[src*=\"images.unsplash.com\"], img[src*=\"images.pexels.com\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "6 elements match"
+          ],
+          "count": 6
+        }
+      ],
+      "questions": [
+        "Do the pictures show this company's real product, people or place, or imagery any company could use?"
+      ],
+      "intentional_when": "The illustrations were commissioned or redrawn into one house style, or the photos are of the real team, place or product"
+    },
+    {
+      "id": "interaction-hover-on-inert",
+      "area": "interaction",
+      "severity": 2,
+      "name": "Hover effects on things that do nothing",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "div[class*=\"hover:\"]:not(:has(a, button, input, [role], [tabindex])):not([role]):not([tabindex]):not(a *):not(button *)",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "24 elements match"
+          ],
+          "count": 24
+        }
+      ],
+      "questions": [
+        "Hover each card and image: does anything that reacts to the pointer fail to respond to a click?"
+      ],
+      "intentional_when": "The hover reveals information (a tooltip, a chart value) rather than promising a click, or the whole surface is a link whose handler is attached in script"
+    },
+    {
+      "id": "interaction-no-form-states",
+      "area": "interaction",
+      "severity": 2,
+      "name": "Forms with no states",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "form:has(textarea):not(:has([required], [aria-required=\"true\"], [aria-invalid], [aria-describedby]))",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "1 element matches"
+          ],
+          "count": 1
+        }
+      ],
+      "questions": [
+        "Submit each form empty and with bad input: does it say what is wrong, keep what was typed and mark what is required?"
+      ],
+      "intentional_when": "A single optional field (a search box, one newsletter input) where there is nothing to validate beyond the browser's own checks"
+    },
+    {
+      "id": "layout-numbered-markers",
+      "area": "layout",
+      "severity": 2,
+      "name": "01 / 02 / 03 markers on things that are not steps",
+      "hits": [
+        {
+          "kind": "text",
+          "scope": "all",
+          "evidence": "taste/measure/copy.json",
+          "found": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "count": 10
+        }
+      ],
+      "questions": [
+        "Would the numbered items still make sense in another order?"
+      ],
+      "intentional_when": "The content is a real sequence (setup steps, a timeline, a recipe, chapters) and the numbers are referred to elsewhere"
+    },
+    {
+      "id": "motion-hover-lift-every-card",
+      "area": "motion",
+      "severity": 2,
+      "name": "The same hover lift on every card",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "[class*=\"hover:-translate-y\"], [class*=\"hover:scale-10\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "18 elements match"
+          ],
+          "count": 18
+        }
+      ],
+      "questions": [
+        "Does hover feedback differ by what an element does, or does every card get the same lift?"
+      ],
+      "intentional_when": "Only cards that are links lift, the lift is the product's one hover signal, and surfaces that cannot be clicked stay still"
+    },
+    {
+      "id": "motion-unmotivated-effects",
+      "area": "motion",
+      "severity": 2,
+      "name": "Ambient effects with no motive",
+      "hits": [
+        {
+          "kind": "css",
+          "in": "stylesheet",
+          "evidence": "taste/measure/styles.css",
+          "found": [
+            "animation:float-gentle 6s ease-in-out infinite",
+            "animation:pulse-glow 3s ease-in-out infinite"
+          ],
+          "count": 2
+        }
+      ],
+      "questions": [
+        "For each ambient animation: does it communicate state or guide attention to an action, or would nothing be lost without it?"
+      ],
+      "intentional_when": "The effect is the single composed moment of the page, tied to the product's subject (depth for a 3D tool, light for a camera), and everything around it is still"
+    },
+    {
+      "id": "visual-bordered-everything",
+      "area": "visual",
+      "severity": 2,
+      "name": "A hairline box around everything",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "boxed-containers",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "div.relative 1152x967",
+            "div.relative 242x194",
+            "div.flex-shrink-0 320x208",
+            "div.bg-gradient-to-br 1184x1219",
+            "div.bg-gradient-to-br 1118x1153"
+          ],
+          "count": 26
+        }
+      ],
+      "questions": [
+        "Could spacing, a rule or type contrast replace most of these outlines without losing structure?"
+      ],
+      "intentional_when": "The product is a dense tool where borders separate regions that scroll or resize on their own (panes, tables, editors), and its reading or marketing surfaces are not boxed"
+    },
+    {
+      "id": "visual-glassmorphism",
+      "area": "visual",
+      "severity": 2,
+      "name": "Frosted glass panels",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "[class*=\"backdrop-blur\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "4 elements match"
+          ],
+          "count": 4
+        },
+        {
+          "kind": "css",
+          "in": "stylesheet",
+          "evidence": "taste/measure/styles.css",
+          "found": [
+            "backdrop-filter:blur("
+          ],
+          "count": 10
+        }
+      ],
+      "questions": [
+        "Is there real content moving under each blurred surface, or is glass the page's default card style?"
+      ],
+      "intentional_when": "A real layer sits over moving or scrolling content and the blur keeps it legible (a toolbar over a map, a sheet over a photo, chrome that follows the OS material), and only that layer is glass"
+    },
+    {
+      "id": "visual-indigo-accent",
+      "area": "visual",
+      "severity": 2,
+      "name": "Default indigo or violet accent",
+      "hits": [
+        {
+          "kind": "css",
+          "in": "colors",
+          "evidence": "taste/measure/digest.json#color",
+          "found": [
+            "#7c3aed"
+          ],
+          "count": 1
+        }
+      ],
+      "questions": [
+        "Does this violet appear in the logo and older brand material, or only in the interface chrome?"
+      ],
+      "intentional_when": "Violet is the established brand colour and predates the generated look (it is in the logo, the app icon and print), or the value is a custom mix rather than a stock palette step"
+    },
+    {
+      "id": "visual-pill-overload",
+      "area": "visual",
+      "severity": 2,
+      "name": "Pills on everything",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "pill-count",
+          "evidence": "taste/measure/digest.json#counts",
+          "found": [
+            "140 pill-shaped elements"
+          ],
+          "count": 140
+        }
+      ],
+      "questions": [
+        "Does the pill shape mark one kind of thing, or is it on buttons, tags, badges and nav alike?"
+      ],
+      "intentional_when": "The capsule is the brand's one shape and is reserved for a role (only primary actions, or only filters), or a platform convention calls for it (chips in a mobile filter bar)"
+    },
+    {
+      "id": "code-transition-all",
+      "area": "code",
+      "severity": 1,
+      "name": "transition-all on everything",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "[class*=\"transition-all\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "27 elements match"
+          ],
+          "count": 27
+        }
+      ],
+      "questions": [],
+      "intentional_when": "A few components animate several properties at once by design and none of them are layout properties; one utility on a small control is harmless"
+    },
+    {
+      "id": "copy-rule-of-three",
+      "area": "copy",
+      "severity": 1,
+      "name": "Everything in threes",
+      "hits": [
+        {
+          "kind": "test",
+          "name": "triplet-rate",
+          "evidence": "taste/measure/copy.json",
+          "found": [
+            "VFX, color grading, and audio mixing",
+            "\"Diverse scenarios, characters, and styles — all generated through our AI pipeline\"",
+            "Multi-platform video campaigns ready for every channel—YouTube, TikTok, Instagram, and beyond.",
+            "High-impact teasers that hook viewers instantly—perfect for launches, events, and announcements.",
+            "Festival-ready mini-movies up to 5 minutes—ideal for investors, events, and premium content."
+          ],
+          "count": 8,
+          "rate": 10.4
+        }
+      ],
+      "questions": [
+        "Are there really three items each time, or is three the rhythm the writer falls into?"
+      ],
+      "intentional_when": "There are in fact three things (three plans, three steps the product has), or a triad is used once as a deliberate rhetorical line"
+    },
+    {
+      "id": "layout-stock-email-close",
+      "area": "layout",
+      "severity": 1,
+      "name": "Newsletter sign-up as the closing section",
+      "hits": [
+        {
+          "kind": "dom",
+          "selector": "footer form input[type=\"email\"], main > section:last-of-type form input[type=\"email\"]",
+          "evidence": "https://ai-video-studio-landing-page.lovable.app",
+          "found": [
+            "1 element matches"
+          ],
+          "count": 1
+        }
+      ],
+      "questions": [
+        "Does the page end on what the visitor came to do, or on a generic email sign-up?"
+      ],
+      "intentional_when": "A mailing list is the product or the natural next step (a newsletter, a waitlist before launch, an event series), or the owner asked for it and the form is wired"
+    },
+    {
+      "id": "motion-one-easing-one-duration",
+      "area": "motion",
+      "severity": 1,
+      "name": "One easing and one duration for everything",
+      "hits": [
+        {
+          "kind": "css",
+          "in": "transitions",
+          "evidence": "taste/measure/digest.json#transition",
+          "found": [
+            "all 300ms cubic-bezier(0.4, 0, 0.2, 1) 0ms",
+            "all 500ms cubic-bezier(0.4, 0, 0.2, 1) 0ms",
+            "all 1000ms cubic-bezier(0.4, 0, 0.2, 1) 0ms",
+            "all 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms",
+            "all 1000ms cubic-bezier(0.4, 0, 0.2, 1) 200ms"
+          ],
+          "count": 50,
+          "share": 0.877
+        }
+      ],
+      "questions": [
+        "Do small and large movements, entrances and exits, differ in speed and curve, or is everything one setting?"
+      ],
+      "intentional_when": "A motion system with named tokens exists and one curve is a stated choice, with durations that still vary by distance and size"
+    },
+    {
+      "id": "visual-decorative-grid-background",
+      "area": "visual",
+      "severity": 1,
+      "name": "Decorative grid-line background",
+      "hits": [
+        {
+          "kind": "css",
+          "in": "gradients",
+          "evidence": "taste/measure/digest.json#gradient",
+          "found": [
+            "radial-gradient(circle at 30% 30%, rgba(71, 85, 105, 0.03) 1px, transparent 1px), radial-gradient(circle at 70% 70%, rg…"
+          ],
+          "count": 1
+        }
+      ],
+      "questions": [
+        "Is anything drawn, placed or measured on the grid, or is it only texture?"
+      ],
+      "intentional_when": "A canvas, map, chart or measuring tool sits on the grid, or the product is about drawing, layout or data and the grid is its working surface"
+    }
+  ],
+  "judge_only": [
+    {
+      "id": "code-component-drift",
+      "area": "code",
+      "severity": 2,
+      "name": "The same button in five stylings",
+      "questions": [
+        "Collect every primary button across the captured screens: is it one recipe, or several near-duplicates?"
+      ],
+      "intentional_when": "The variants are named in a design system (primary, secondary, destructive, compact) and each is used for its role"
+    },
+    {
+      "id": "imagery-crude-svg-illustration",
+      "area": "imagery",
+      "severity": 2,
+      "name": "Hand-coded SVG illustration",
+      "questions": [
+        "Is any illustration built from a handful of primitive SVG shapes, rather than drawn by an illustrator or captured from the product?"
+      ],
+      "intentional_when": "An illustrator's work exported as SVG in a style consistent across the brand, or a real diagram, chart or map of the product's data"
+    },
+    {
+      "id": "layout-hero-misses-screen",
+      "area": "layout",
+      "severity": 2,
+      "name": "A hero that misses its screen",
+      "questions": [
+        "At 1280 by 800 and 1440 by 900, are the headline, the supporting line, the primary action and the visual all inside the first screen, with no dead band below them?"
+      ],
+      "intentional_when": "The cut is a composed tease (the next section or a product image is meant to peek above the fold) and it holds at every common viewport"
+    }
+  ],
+  "skipped": [],
+  "score": {
+    "hits": 20,
+    "weighted": 40,
+    "by_area": {
+      "layout": 5,
+      "motion": 4,
+      "visual": 6,
+      "imagery": 1,
+      "interaction": 2,
+      "code": 1,
+      "copy": 1
+    }
+  }
+}

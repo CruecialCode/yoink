@@ -1,0 +1,7 @@
+{
+  "name": "toast-hotkey-escape",
+  "viewport": "desktop",
+  "value": {
+    "collapsedOnEscape": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "initial": [
+    [
+      [
+        "execCommand",
+        "npm install sonner"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "import { Toaster, toast } from 'sonner'\n\n// ...\n\nfunction App() {\n  return (\n    <div>\n      <Toaster />\n      <button onClick={() => toast('My first toast')}>\n        Give me a toast\n      </button>\n    </div>\n  )\n}"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast('Event has been created')"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster position=\"bottom-right\" />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster expand={false} />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast.success('Event has been created')\n\n// ...\n\n<Toaster richColors  />"
+      ]
+    ]
+  ],
+  "after-action-topleft-expand-headless": [
+    [
+      [
+        "execCommand",
+        "npm install sonner"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "import { Toaster, toast } from 'sonner'\n\n// ...\n\nfunction App() {\n  return (\n    <div>\n      <Toaster />\n      <button onClick={() => toast('My first toast')}>\n        Give me a toast\n      </button>\n    </div>\n  )\n}"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast('Event has been created', {\n  action: {\n    label: 'Undo',\n    onClick: () => console.log('Undo')\n  },\n})"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster position=\"top-left\" />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster expand={true} />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast.custom((t) => (\n  <div>\n    <h1>Custom toast</h1>\n     <button onClick={() => toast.dismiss(t)}>Dismiss</button>\n  </div>\n));\n\n// ...\n\n<Toaster  />"
+      ]
+    ]
+  ],
+  "after-promise-custom-richinfo-closebutton": [
+    [
+      [
+        "execCommand",
+        "npm install sonner"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "import { Toaster, toast } from 'sonner'\n\n// ...\n\nfunction App() {\n  return (\n    <div>\n      <Toaster />\n      <button onClick={() => toast('My first toast')}>\n        Give me a toast\n      </button>\n    </div>\n  )\n}"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast(<div>A custom toast with default styling</div>)"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster position=\"top-left\" />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "<Toaster expand={true} />"
+      ]
+    ],
+    [
+      [
+        "execCommand",
+        "toast('Event has been created', {\n  description: 'Monday, January 3rd at 6:00pm',\n})\n\n// ...\n\n<Toaster  closeButton />"
+      ]
+    ]
+  ]
+}

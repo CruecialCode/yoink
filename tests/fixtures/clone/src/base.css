@@ -1,0 +1,3 @@
+/* Page defaults that carry no value of their own. */
+* { box-sizing: border-box; }
+html, body { margin: 0; }

@@ -1,0 +1,518 @@
+{
+  "rows": [
+    {
+      "id": "home.default",
+      "screen": "home",
+      "state": "default",
+      "kind": "state",
+      "how": "open / and wait for banner spring settle",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.full",
+      "screen": "home",
+      "state": "full",
+      "kind": "state",
+      "how": "full-page screenshot of /",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.cta-hover",
+      "screen": "home",
+      "state": "cta-hover",
+      "kind": "state",
+      "how": "hover Render a toast button (desktop)",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.github-hover",
+      "screen": "home",
+      "state": "github-hover",
+      "kind": "state",
+      "how": "hover GitHub button to capture :after sheen (desktop)",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.first-focus",
+      "screen": "home",
+      "state": "first-focus",
+      "kind": "state",
+      "how": "keyboard Tab focus ring on hero CTA (desktop)",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.install-copied",
+      "screen": "home",
+      "state": "install-copied",
+      "kind": "state",
+      "how": "click npm install sonner copy button to show check icon",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.banner-dismissed",
+      "screen": "home",
+      "state": "banner-dismissed",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Live source replaced the announcement banner after Dec 10 with a 40px non-dismissible link with no Close button"
+    },
+    {
+      "id": "home.reduced-motion",
+      "screen": "home",
+      "state": "reduced-motion",
+      "kind": "state",
+      "how": "emulate prefers-reduced-motion: reduce and trigger a toast",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "home.dark",
+      "screen": "home",
+      "state": "dark",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Homepage is forced light-only (.homepage-wrapper.light); verified by Y measure --dark ('dark: the palette does not change')"
+    },
+    {
+      "id": "home.empty",
+      "screen": "home",
+      "state": "empty",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Static demo page; zero-toast empty state is home.default"
+    },
+    {
+      "id": "home.error",
+      "screen": "home",
+      "state": "error",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Static page with no network requests or form submissions that can fail"
+    },
+    {
+      "id": "home.offline",
+      "screen": "home",
+      "state": "offline",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Static client-side demo with no API or sync layer"
+    },
+    {
+      "id": "home.auth",
+      "screen": "home",
+      "state": "signed-out",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Public site with no accounts, onboarding, or login"
+    },
+    {
+      "id": "docs.pages",
+      "screen": "docs",
+      "state": "default",
+      "kind": "state",
+      "how": "",
+      "status": "n/a",
+      "reason": "Documentation pages (/getting-started, /toaster, etc.) are explicitly out of scope"
+    },
+    {
+      "id": "toast.hero-default",
+      "screen": "toast",
+      "state": "hero-default",
+      "kind": "state",
+      "how": "click Render a toast in Hero",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-default",
+      "screen": "toast",
+      "state": "type-default",
+      "kind": "state",
+      "how": "click Types -> Default",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-description",
+      "screen": "toast",
+      "state": "type-description",
+      "kind": "state",
+      "how": "click Types -> Description",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-success",
+      "screen": "toast",
+      "state": "type-success",
+      "kind": "state",
+      "how": "click Types -> Success",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-info",
+      "screen": "toast",
+      "state": "type-info",
+      "kind": "state",
+      "how": "click Types -> Info",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-warning",
+      "screen": "toast",
+      "state": "type-warning",
+      "kind": "state",
+      "how": "click Types -> Warning",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-error",
+      "screen": "toast",
+      "state": "type-error",
+      "kind": "state",
+      "how": "click Types -> Error",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-action",
+      "screen": "toast",
+      "state": "type-action",
+      "kind": "state",
+      "how": "click Types -> Action",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-promise-loading",
+      "screen": "toast",
+      "state": "type-promise-loading",
+      "kind": "state",
+      "how": "click Types -> Promise and capture Loading... state",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-promise-success",
+      "screen": "toast",
+      "state": "type-promise-success",
+      "kind": "state",
+      "how": "wait 2200ms after Types -> Promise for resolved success state",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.type-custom",
+      "screen": "toast",
+      "state": "type-custom",
+      "kind": "state",
+      "how": "click Types -> Custom",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-top-left",
+      "screen": "toast",
+      "state": "pos-top-left",
+      "kind": "state",
+      "how": "click Position -> top-left",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-top-center",
+      "screen": "toast",
+      "state": "pos-top-center",
+      "kind": "state",
+      "how": "click Position -> top-center",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-top-right",
+      "screen": "toast",
+      "state": "pos-top-right",
+      "kind": "state",
+      "how": "click Position -> top-right",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-bottom-left",
+      "screen": "toast",
+      "state": "pos-bottom-left",
+      "kind": "state",
+      "how": "click Position -> bottom-left",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-bottom-center",
+      "screen": "toast",
+      "state": "pos-bottom-center",
+      "kind": "state",
+      "how": "click Position -> bottom-center",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.pos-bottom-right",
+      "screen": "toast",
+      "state": "pos-bottom-right",
+      "kind": "state",
+      "how": "click Position -> bottom-right",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.rich-success",
+      "screen": "toast",
+      "state": "rich-success",
+      "kind": "state",
+      "how": "click Other -> Rich Colors Success",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.rich-error",
+      "screen": "toast",
+      "state": "rich-error",
+      "kind": "state",
+      "how": "click Other -> Rich Colors Error",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.rich-info",
+      "screen": "toast",
+      "state": "rich-info",
+      "kind": "state",
+      "how": "click Other -> Rich Colors Info",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.rich-warning",
+      "screen": "toast",
+      "state": "rich-warning",
+      "kind": "state",
+      "how": "click Other -> Rich Colors Warning",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.close-button",
+      "screen": "toast",
+      "state": "close-button",
+      "kind": "state",
+      "how": "click Other -> Close Button",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.headless",
+      "screen": "toast",
+      "state": "headless",
+      "kind": "state",
+      "how": "click Other -> Headless",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.stack-collapsed",
+      "screen": "toast",
+      "state": "stack-collapsed",
+      "kind": "state",
+      "how": "trigger 4 toasts rapidly to capture 3-deep stack + 4th hidden",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.stack-expanded",
+      "screen": "toast",
+      "state": "stack-expanded",
+      "kind": "state",
+      "how": "hover 3-deep stack to fan out all toasts (desktop)",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast.expand-prop",
+      "screen": "toast",
+      "state": "expand-prop",
+      "kind": "state",
+      "how": "click Expand -> Expand 3 times to show always-expanded mode",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-enter",
+      "screen": "toast",
+      "state": "enter",
+      "kind": "motion",
+      "term": "duration",
+      "value": "400ms ease, translateY(100%) to translateY(0), opacity 0 to 1 (exact trace, fit error 0.0014)",
+      "how": "trace toast enter transform and opacity",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-enter-interrupt-early",
+      "screen": "toast",
+      "state": "enter-interrupt-early",
+      "kind": "motion",
+      "term": "interruptible animation",
+      "value": "400ms ease, interrupted at 150ms (0.3), jump 0.095 (retargets smoothly without reset)",
+      "how": "trace toast retargeting when second toast triggers at 0.3 of duration",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-enter-interrupt-late",
+      "screen": "toast",
+      "state": "enter-interrupt-late",
+      "kind": "motion",
+      "term": "interruptible animation",
+      "value": "400ms ease, interrupted at 301ms (0.7), jump 0.095 (retargets smoothly without reset)",
+      "how": "trace toast retargeting when second toast triggers at 0.7 of duration",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-expand",
+      "screen": "toast",
+      "state": "expand",
+      "kind": "motion",
+      "term": "layout animation",
+      "value": "400ms ease, second toast expands from y=-14px scale(0.95) to full height + 14px gap (fit error 0.0011)",
+      "how": "trace second toast fanning out on hover",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-collapse",
+      "screen": "toast",
+      "state": "collapse",
+      "kind": "motion",
+      "term": "layout animation",
+      "value": "400ms ease, second toast collapses back to y=-14px scale(0.95) (fit error 0.0012)",
+      "how": "trace second toast collapsing on pointer leave",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-swipe-out",
+      "screen": "toast",
+      "state": "swipe-out",
+      "kind": "motion",
+      "term": "enter and exit asymmetry",
+      "value": "200ms ease-out CSSAnimation swipe-out-down (desktop & phone exact trace)",
+      "how": "trace swipe-out dismissal animation",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "banner-dismissed",
+      "screen": "home",
+      "state": "banner-dismissed",
+      "kind": "interaction",
+      "term": "affordance",
+      "value": "n/a (live source removed banner Close button after Dec 10)",
+      "how": "",
+      "status": "n/a",
+      "reason": "Live source replaced the announcement banner after Dec 10 with a 40px non-dismissible link with no Close button"
+    },
+    {
+      "id": "action-dismiss",
+      "screen": "toast",
+      "state": "action-dismiss",
+      "kind": "interaction",
+      "term": "undo window",
+      "value": "Undo action button dismisses toast immediately (remaining: 0 on desktop & phone)",
+      "how": "probe Undo action button dismisses toast",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "close-btn-dismiss",
+      "screen": "toast",
+      "state": "close-btn-dismiss",
+      "kind": "interaction",
+      "term": "hit target",
+      "value": "20x20 circular close button dismisses toast (remaining: 0 on desktop & phone)",
+      "how": "probe close button dismisses toast",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "headless-dismiss",
+      "screen": "toast",
+      "state": "headless-dismiss",
+      "kind": "interaction",
+      "term": "toast",
+      "value": "headless custom close button calls toast.dismiss(id) (remaining: 0 on desktop & phone)",
+      "how": "probe headless custom toast close button calls toast.dismiss(id)",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-stack-metrics",
+      "screen": "toast",
+      "state": "stack-metrics",
+      "kind": "interaction",
+      "term": "other: 3-deep stack depth and hidden overflow",
+      "value": "4 toasts -> 3 visible, 1 hidden; idx0 74px scale(1) y=0, idx1 70px scale(0.95) y=-14px, idx2 66px scale(0.9) y=-28px",
+      "how": "probe 4-toast stack visibility, scale, offset, and front-height matching",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-timer-pause",
+      "screen": "toast",
+      "state": "timer-pause",
+      "kind": "interaction",
+      "term": "toast",
+      "value": "4000ms timer stays alive at 5000ms while hovered (aliveWhileHoveredAt5s: true) and auto-dismisses within 3500ms after unhover",
+      "how": "probe 4000ms timer pauses on hover past 4000ms and auto-dismisses after leave",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-swipe-behaviors",
+      "screen": "toast",
+      "state": "swipe-behaviors",
+      "kind": "interaction",
+      "term": "swipe threshold",
+      "value": "swipe-down 55px dismisses (0), swipe-right 100px dismisses (0), flick 36px/40ms (>0.11px/ms) dismisses (0), slow 16px/500ms cancels (1), upward -60px rubber-bands to -13.3px",
+      "how": "probe swipe down, swipe right, fast short flick (>0.11 px/ms), slow short cancel, and opposite-axis rubber banding",
+      "status": "captured",
+      "reason": null
+    },
+    {
+      "id": "toast-hotkey",
+      "screen": "toast",
+      "state": "hotkey",
+      "kind": "interaction",
+      "term": "focus trap and return",
+      "value": "Alt+T expands 2 stacked toasts (data-expanded=true within 200ms); Escape collapses 2 toasts (data-expanded=false)",
+      "how": "probe Alt+T expands/focuses toaster and Escape collapses",
+      "status": "captured",
+      "reason": null
+    }
+  ]
+}

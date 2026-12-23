@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Distill"
+  short_description: "Turn real corrections into a teachable skill"
+  default_prompt: "Use $yoink-distill to teach a new builder from these edits. Keep an unfamiliar job aside."
+  brand_color: "#FF4E13"

@@ -1,0 +1,4528 @@
+{
+  "meta": {
+    "url": "https://ai-video-studio-landing-page.lovable.app/",
+    "title": "AI video landing page",
+    "at": "2026-12-10T16:33:49Z",
+    "scheme": "light",
+    "viewport": {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1
+    },
+    "perf": {
+      "ttfb_ms": 413,
+      "fcp_ms": 900,
+      "lcp_ms": 3440,
+      "load_ms": 747,
+      "requests": 15,
+      "transfer_bytes": 427134,
+      "script_bytes": 112072
+    }
+  },
+  "fonts": {
+    "families": [
+      {
+        "family": "ui-sans-serif",
+        "generic": "sans-serif",
+        "declared": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "share": 0.72,
+        "count": 121
+      },
+      {
+        "family": "serif",
+        "generic": "serif",
+        "declared": "serif",
+        "share": 0.208,
+        "count": 35
+      },
+      {
+        "family": "ui-monospace",
+        "generic": "monospace",
+        "declared": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+        "share": 0.054,
+        "count": 9
+      },
+      {
+        "family": "Bagel Fat One",
+        "generic": "cursive",
+        "declared": "\"Bagel Fat One\", cursive",
+        "share": 0.012,
+        "count": 2
+      },
+      {
+        "family": "system-ui",
+        "generic": "sans-serif",
+        "declared": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+        "share": 0.006,
+        "count": 1
+      }
+    ],
+    "faces": [
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": true
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": false
+      },
+      {
+        "family": "Bagel Fat One",
+        "weight": "400",
+        "style": "normal",
+        "url": null,
+        "loaded": true
+      }
+    ]
+  },
+  "type": [
+    {
+      "family": "serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 700,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#dc2626",
+      "count": 14,
+      "sample": "BOUNTY: $8,500",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 12,
+      "sample": "Latest Project",
+      "tags": [
+        "span",
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 11,
+      "sample": "01",
+      "tags": [
+        "div",
+        "button"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 22.75,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 10,
+      "sample": "Scene‑by‑scene draft with dialogues and ",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 20,
+      "line_px": 25,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 10,
+      "sample": "Concept & Script",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 9,
+      "sample": "Client: Hampton",
+      "tags": [
+        "span",
+        "p"
+      ]
+    },
+    {
+      "family": "serif",
+      "size_px": 14,
+      "line_px": 22.75,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#1f2937",
+      "count": 7,
+      "sample": "Notorious for stealing ordinary footage ",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "serif",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#000000",
+      "count": 7,
+      "sample": "Marcus 'The Pixel Bandit'",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "serif",
+      "size_px": 30,
+      "line_px": 36,
+      "weight": 900,
+      "tracking_em": 0.1,
+      "transform": "none",
+      "color": "#000000",
+      "count": 7,
+      "sample": "WANTED",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "ui-monospace",
+      "size_px": 12,
+      "line_px": 16,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#9ca3af",
+      "count": 6,
+      "sample": "MOJJU LAB",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 6,
+      "sample": "24 FPS",
+      "tags": [
+        "span",
+        "label"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 22.75,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#4b5563",
+      "count": 6,
+      "sample": "Multi-platform video campaigns ready for",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 18,
+      "line_px": 22.5,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#1f2937",
+      "count": 6,
+      "sample": "Campaign & Ad Content",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 72,
+      "line_px": 72,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 6,
+      "sample": "Creative Productions",
+      "tags": [
+        "span",
+        "h2"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 5,
+      "sample": "Featured Work",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 5,
+      "sample": "Work",
+      "tags": [
+        "a"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 4,
+      "sample": "Community Platform",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-monospace",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 400,
+      "tracking_em": 0.05,
+      "transform": "none",
+      "color": "#9ca3af",
+      "count": 3,
+      "sample": "● START",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 3,
+      "sample": "Project Discussion",
+      "tags": [
+        "h4"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 30,
+      "line_px": 36,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 3,
+      "sample": "Our latest commercial for Hampton - expl",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 60,
+      "line_px": 60,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 3,
+      "sample": "AI FILM",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 2,
+      "sample": "© 2025 MOJJU. All rights reserved.",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 26,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 2,
+      "sample": "Revolutionizing video production with in",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 20,
+      "line_px": 32.5,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 2,
+      "sample": "Celebrated excellence in AI-powered film",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "system-ui",
+      "size_px": 12,
+      "line_px": 12,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#c5c1b9",
+      "count": 1,
+      "sample": "Edit with",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.8)",
+      "count": 1,
+      "sample": "Sound On",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#7c3aed",
+      "count": 1,
+      "sample": "Commercial",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "rgba(253, 230, 138, 0.8)",
+      "count": 1,
+      "sample": "Fresh from the Darkroom",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 22.75,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "rgba(253, 230, 138, 0.7)",
+      "count": 1,
+      "sample": "Each piece is carefully developed in our",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 14,
+      "line_px": 20,
+      "weight": 500,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 1,
+      "sample": "Available now",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 1,
+      "sample": "Your browser does not support the video ",
+      "tags": [
+        "video"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 600,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "Book a Call",
+      "tags": [
+        "button"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 16,
+      "line_px": 24,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 1,
+      "sample": "Fill out the form and we'll respond with",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 18,
+      "line_px": 28,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.8)",
+      "count": 1,
+      "sample": "↗",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 18,
+      "line_px": 29.25,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 1,
+      "sample": "A powerful commercial exploring the isol",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 18,
+      "line_px": 28.8,
+      "weight": 400,
+      "tracking_em": 0.01,
+      "transform": "none",
+      "color": "#71717a",
+      "count": 1,
+      "sample": "A glimpse into our storyboard developmen",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "Bagel Fat One",
+      "size_px": 20,
+      "line_px": 28,
+      "weight": 400,
+      "tracking_em": 0.05,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "MOJJU",
+      "tags": [
+        "span"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 20,
+      "line_px": 32.5,
+      "weight": 400,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "rgba(253, 230, 138, 0.9)",
+      "count": 1,
+      "sample": "Developed with precision, delivered with",
+      "tags": [
+        "p"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 20,
+      "line_px": 28,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 1,
+      "sample": "Get In Touch",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 24,
+      "line_px": 32,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "TOOLS WE USE",
+      "tags": [
+        "h4"
+      ]
+    },
+    {
+      "family": "Bagel Fat One",
+      "size_px": 30,
+      "line_px": 36,
+      "weight": 400,
+      "tracking_em": 0.05,
+      "transform": "none",
+      "color": "#ffffff",
+      "count": 1,
+      "sample": "MOJJU",
+      "tags": [
+        "div"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 36,
+      "line_px": 40,
+      "weight": 700,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#0a0a0a",
+      "count": 1,
+      "sample": "The Lonely Journey",
+      "tags": [
+        "h3"
+      ]
+    },
+    {
+      "family": "ui-sans-serif",
+      "size_px": 72,
+      "line_px": 72,
+      "weight": 900,
+      "tracking_em": 0,
+      "transform": "none",
+      "color": "#fef3c7",
+      "count": 1,
+      "sample": "What We Develop",
+      "tags": [
+        "h2"
+      ]
+    }
+  ],
+  "color": {
+    "text": [
+      {
+        "value": "#ffffff",
+        "count": 39
+      },
+      {
+        "value": "#71717a",
+        "count": 33
+      },
+      {
+        "value": "#0a0a0a",
+        "count": 32
+      },
+      {
+        "value": "#000000",
+        "count": 14
+      },
+      {
+        "value": "#1f2937",
+        "count": 13
+      },
+      {
+        "value": "#9ca3af",
+        "count": 9
+      },
+      {
+        "value": "#dc2626",
+        "count": 7
+      },
+      {
+        "value": "#4b5563",
+        "count": 6
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.8)",
+        "count": 2
+      },
+      {
+        "value": "#7c3aed",
+        "count": 1
+      },
+      {
+        "value": "#c5c1b9",
+        "count": 1
+      },
+      {
+        "value": "#fef3c7",
+        "count": 1
+      },
+      {
+        "value": "rgba(253, 230, 138, 0.7)",
+        "count": 1
+      },
+      {
+        "value": "rgba(253, 230, 138, 0.8)",
+        "count": 1
+      },
+      {
+        "value": "rgba(253, 230, 138, 0.9)",
+        "count": 1
+      }
+    ],
+    "fill": [
+      {
+        "value": "#1f2937",
+        "count": 85
+      },
+      {
+        "value": "rgba(209, 213, 219, 0.2)",
+        "count": 40
+      },
+      {
+        "value": "#ffffff",
+        "count": 30
+      },
+      {
+        "value": "#0a0a0a",
+        "count": 12
+      },
+      {
+        "value": "#9ca3af",
+        "count": 12
+      },
+      {
+        "value": "#000000",
+        "count": 10
+      },
+      {
+        "value": "#059669",
+        "count": 7
+      },
+      {
+        "value": "#2563eb",
+        "count": 7
+      },
+      {
+        "value": "#f3f4f6",
+        "count": 7
+      },
+      {
+        "value": "rgba(209, 213, 219, 0.3)",
+        "count": 7
+      },
+      {
+        "value": "rgba(226, 232, 240, 0.4)",
+        "count": 7
+      },
+      {
+        "value": "rgba(249, 250, 251, 0.5)",
+        "count": 7
+      },
+      {
+        "value": "rgba(127, 29, 29, 0.05)",
+        "count": 6
+      },
+      {
+        "value": "rgba(254, 249, 195, 0.2)",
+        "count": 6
+      },
+      {
+        "value": "rgba(254, 249, 195, 0.3)",
+        "count": 6
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.2)",
+        "count": 6
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.3)",
+        "count": 5
+      },
+      {
+        "value": "#111827",
+        "count": 4
+      },
+      {
+        "value": "#d1d5db",
+        "count": 4
+      },
+      {
+        "value": "#fafafa",
+        "count": 4
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.6)",
+        "count": 4
+      },
+      {
+        "value": "#7c3aed",
+        "count": 3
+      },
+      {
+        "value": "#e4e4e7",
+        "count": 2
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.5)",
+        "count": 2
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.08)",
+        "count": 2
+      },
+      {
+        "value": "#1b1b1b",
+        "count": 1
+      },
+      {
+        "value": "#dc2626",
+        "count": 1
+      },
+      {
+        "value": "#ef4444",
+        "count": 1
+      },
+      {
+        "value": "#f59e0b",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.25)",
+        "count": 1
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.4)",
+        "count": 1
+      },
+      {
+        "value": "rgba(120, 53, 15, 0.15)",
+        "count": 1
+      },
+      {
+        "value": "rgba(127, 29, 29, 0.2)",
+        "count": 1
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.04)",
+        "count": 1
+      }
+    ],
+    "border": [
+      {
+        "value": "#374151",
+        "count": 85
+      },
+      {
+        "value": "#e4e4e7",
+        "count": 23
+      },
+      {
+        "value": "#000000",
+        "count": 21
+      },
+      {
+        "value": "#b91c1c",
+        "count": 14
+      },
+      {
+        "value": "rgba(253, 186, 116, 0.3)",
+        "count": 12
+      },
+      {
+        "value": "#9ca3af",
+        "count": 4
+      },
+      {
+        "value": "#4b5563",
+        "count": 2
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.15)",
+        "count": 2
+      },
+      {
+        "value": "rgba(203, 213, 225, 0.5)",
+        "count": 1
+      },
+      {
+        "value": "rgba(31, 41, 55, 0.5)",
+        "count": 1
+      }
+    ],
+    "ground_shares": [
+      {
+        "value": "#c9c8be",
+        "share": 0.032
+      },
+      {
+        "value": "#232320",
+        "share": 0.031
+      },
+      {
+        "value": "#bbbbb7",
+        "share": 0.028
+      },
+      {
+        "value": "#cecdc5",
+        "share": 0.026
+      },
+      {
+        "value": "#a6adaf",
+        "share": 0.025
+      },
+      {
+        "value": "#ffffff",
+        "share": 0.022
+      },
+      {
+        "value": "#35281f",
+        "share": 0.022
+      },
+      {
+        "value": "#27221d",
+        "share": 0.019
+      }
+    ]
+  },
+  "border": [
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#374151",
+      "count": 82
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#e4e4e7",
+      "count": 15
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#b91c1c",
+      "count": 14
+    },
+    {
+      "width_px": 2,
+      "style": "solid",
+      "color": "#000000",
+      "count": 14
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "rgba(253, 186, 116, 0.3)",
+      "count": 12
+    },
+    {
+      "width_px": 4,
+      "style": "solid",
+      "color": "#e4e4e7",
+      "count": 8
+    },
+    {
+      "width_px": 4,
+      "style": "solid",
+      "color": "#000000",
+      "count": 7
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "#9ca3af",
+      "count": 4
+    },
+    {
+      "width_px": 2,
+      "style": "solid",
+      "color": "#374151",
+      "count": 3
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "rgba(255, 255, 255, 0.15)",
+      "count": 2
+    },
+    {
+      "width_px": 4,
+      "style": "solid",
+      "color": "#4b5563",
+      "count": 2
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "rgba(203, 213, 225, 0.5)",
+      "count": 1
+    },
+    {
+      "width_px": 1,
+      "style": "solid",
+      "color": "rgba(31, 41, 55, 0.5)",
+      "count": 1
+    }
+  ],
+  "radius": [
+    {
+      "px": 9999,
+      "count": 223
+    },
+    {
+      "px": 8,
+      "count": 45
+    },
+    {
+      "px": 12,
+      "count": 26
+    },
+    {
+      "px": 10,
+      "count": 25
+    },
+    {
+      "px": 16,
+      "count": 13
+    },
+    {
+      "px": 24,
+      "count": 3
+    },
+    {
+      "px": 6,
+      "count": 3
+    }
+  ],
+  "shadow": [
+    {
+      "value": "rgba(0, 0, 0, 0.8) 0px 1px 2px 0px inset",
+      "count": 80
+    },
+    {
+      "value": "transparent 0px 0px 0px 0px, transparent 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+      "count": 23
+    },
+    {
+      "value": "transparent 0px 0px 0px 0px, transparent 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "count": 12
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.3) 0px 8px 16px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+      "count": 10
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.4) 0px 6px 12px 0px",
+      "count": 10
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.08) 0px 8px 24px 0px",
+      "count": 6
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.6) 0px 20px 40px 0px, rgba(0, 0, 0, 0.4) 0px 8px 16px 0px, rgba(255, 255, 255, 0.9) 0px 1px 0px 0px inset",
+      "count": 6
+    },
+    {
+      "value": "transparent 0px 0px 0px 0px, transparent 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "count": 6
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+      "count": 4
+    },
+    {
+      "value": "transparent 0px 0px 0px 0px, transparent 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px",
+      "count": 4
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.4) 0px 2px 4px 0px inset",
+      "count": 3
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "count": 2
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.3) 0px 8px 32px 0px, rgba(255, 255, 255, 0.2) 0px 1px 0px 0px inset",
+      "count": 2
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.5) 0px 25px 50px 0px, rgba(255, 255, 255, 0.05) 0px 2px 0px 0px inset",
+      "count": 1
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.88) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 1px 0px 0px, rgba(0, 0, 0, 0.08) 0px 2px 2px -1px, rgba(0, 0, 0, 0.08) 0px 4px 4px -2px, rgba(0, 0, 0, 0.08) 0px 8px 8px -4px, rgba(0, 0, 0, 0.08) 0px 16px 16px -8px",
+      "count": 1
+    },
+    {
+      "value": "transparent 0px 0px 0px 0px, transparent 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+      "count": 1
+    }
+  ],
+  "gradient": [
+    {
+      "value": "linear-gradient(to right bottom, #ef4444, #dc2626)",
+      "stops": [
+        "#ef4444",
+        "#dc2626"
+      ],
+      "on": "background",
+      "count": 14
+    },
+    {
+      "value": "linear-gradient(#fed7aa, #fdba74)",
+      "stops": [
+        "#fed7aa",
+        "#fdba74"
+      ],
+      "on": "background",
+      "count": 12
+    },
+    {
+      "value": "linear-gradient(0deg, rgba(139, 69, 19, 0.2) 0%, transparent 20%, rgba(160, 82, 45, 0.15) 40%, transparent 60%, rgba(139, 69, 19, 0.2) 80%, transparent 100%)",
+      "stops": [
+        "rgba(139, 69, 19, 0.2)",
+        "rgba(160, 82, 45, 0.15)",
+        "rgba(139, 69, 19, 0.2)"
+      ],
+      "on": "background",
+      "count": 12
+    },
+    {
+      "value": "linear-gradient(#ffffff, #f9fafb)",
+      "stops": [
+        "#ffffff",
+        "#f9fafb"
+      ],
+      "on": "background",
+      "count": 7
+    },
+    {
+      "value": "linear-gradient(to right bottom, rgba(248, 250, 252, 0.3), transparent, rgba(243, 244, 246, 0.2))",
+      "stops": [
+        "rgba(248, 250, 252, 0.3)",
+        "rgba(243, 244, 246, 0.2)"
+      ],
+      "on": "background",
+      "count": 7
+    },
+    {
+      "value": "linear-gradient(to top, rgba(241, 245, 249, 0.1), transparent)",
+      "stops": [
+        "rgba(241, 245, 249, 0.1)"
+      ],
+      "on": "background",
+      "count": 7
+    },
+    {
+      "value": "linear-gradient(#d1d5db, #6b7280)",
+      "stops": [
+        "#d1d5db",
+        "#6b7280"
+      ],
+      "on": "background",
+      "count": 6
+    },
+    {
+      "value": "linear-gradient(to left, #fef08a, #fed7aa)",
+      "stops": [
+        "#fef08a",
+        "#fed7aa"
+      ],
+      "on": "background",
+      "count": 6
+    },
+    {
+      "value": "linear-gradient(to right, #fef08a, #fed7aa)",
+      "stops": [
+        "#fef08a",
+        "#fed7aa"
+      ],
+      "on": "background",
+      "count": 6
+    },
+    {
+      "value": "radial-gradient(circle at 1px 1px, rgba(139, 69, 19, 0.8) 1px, transparent 0px)",
+      "stops": [
+        "rgba(139, 69, 19, 0.8)"
+      ],
+      "on": "background",
+      "count": 6
+    },
+    {
+      "value": "linear-gradient(to right bottom, #6b7280, #1f2937)",
+      "stops": [
+        "#6b7280",
+        "#1f2937"
+      ],
+      "on": "background",
+      "count": 4
+    },
+    {
+      "value": "linear-gradient(#854d0e, #78350f, #713f12)",
+      "stops": [
+        "#854d0e",
+        "#78350f",
+        "#713f12"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "linear-gradient(#ffffff, #ffffff)",
+      "stops": [
+        "#ffffff",
+        "#ffffff"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "linear-gradient(to right, transparent, #422006, transparent)",
+      "stops": [
+        "#422006"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "linear-gradient(to right, transparent, #a16207, transparent)",
+      "stops": [
+        "#a16207"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "radial-gradient(at 20% 30%, rgba(218, 165, 32, 0.8) 0%, transparent 30%), radial-gradient(at 60% 20%, rgba(205, 133, 63, 0.6) 0%, transparent 25%), radial-gradient(at 80% 70%, rgba(210, 180, 140, 0.7) 0%, transparent 35%), radial-gradient(at 40% 80%, rgba(222, 184, 135, 0.5) 0%, transparent 30%)",
+      "stops": [
+        "rgba(218, 165, 32, 0.8)",
+        "rgba(205, 133, 63, 0.6)",
+        "rgba(210, 180, 140, 0.7)",
+        "rgba(222, 184, 135, 0.5)"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "repeating-conic-gradient(#8b4513 0deg, #a0522d 30deg, #654321 60deg, #8b4513 90deg, #a0522d 120deg, #654321 150deg, #8b4513 180deg, #a0522d 210deg, #654321 240deg, #8b4513 270deg, #a0522d 300deg, #654321 330deg), repeating-linear-gradient(45deg, rgba(139, 69, 19, 0.6) 0px, rgba(160, 82, 45, 0.4) 2px, transparent 4px, rgba(101, 67, 33, 0.6) 6px, transparent 8px), repeating-linear-gradient(-45deg, rgba(160, 82, 45, 0.5) 0px, transparent 2px, rgba(139, 69, 19, 0.6) 4px, rgba(101, 67, 33, 0.4) 6px, transparent 8px)",
+      "stops": [
+        "#8b4513",
+        "#a0522d",
+        "#654321",
+        "#8b4513",
+        "#a0522d",
+        "#654321",
+        "#8b4513",
+        "#a0522d",
+        "#654321",
+        "#8b4513",
+        "#a0522d",
+        "#654321",
+        "rgba(139, 69, 19, 0.6)",
+        "rgba(160, 82, 45, 0.4)",
+        "rgba(101, 67, 33, 0.6)",
+        "rgba(160, 82, 45, 0.5)",
+        "rgba(139, 69, 19, 0.6)",
+        "rgba(101, 67, 33, 0.4)"
+      ],
+      "on": "background",
+      "count": 2
+    },
+    {
+      "value": "linear-gradient(135deg, #2d1810 0%, #1a0f08 30%, #0f0704 60%, #1a0f08 100%)",
+      "stops": [
+        "#2d1810",
+        "#1a0f08",
+        "#0f0704",
+        "#1a0f08"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(135deg, rgba(37, 99, 235, 0.03) 0%, transparent 20%, transparent 80%, rgba(124, 58, 237, 0.03) 100%)",
+      "stops": [
+        "rgba(37, 99, 235, 0.03)",
+        "rgba(124, 58, 237, 0.03)"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(135deg, rgba(55, 65, 81, 0.1) 0%, transparent 50%, rgba(0, 0, 0, 0.2) 100%), radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.03) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(0, 0, 0, 0.15) 0%, transparent 50%)",
+      "stops": [
+        "rgba(55, 65, 81, 0.1)",
+        "rgba(0, 0, 0, 0.2)",
+        "rgba(255, 255, 255, 0.03)",
+        "rgba(0, 0, 0, 0.15)"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(to right bottom, #000000, #111827, #000000)",
+      "stops": [
+        "#000000",
+        "#111827",
+        "#000000"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(to right bottom, #111827, #1f2937, #111827)",
+      "stops": [
+        "#111827",
+        "#1f2937",
+        "#111827"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(to right bottom, #f1f5f9, #f9fafb, #e2e8f0)",
+      "stops": [
+        "#f1f5f9",
+        "#f9fafb",
+        "#e2e8f0"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(to right, #030712, #111827, #030712)",
+      "stops": [
+        "#030712",
+        "#111827",
+        "#030712"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.8) 1px, transparent 0px)",
+      "stops": [
+        "rgba(0, 0, 0, 0.8)"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.8) 1px, transparent 0px)",
+      "stops": [
+        "rgba(255, 255, 255, 0.8)"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(circle at 30% 30%, rgba(71, 85, 105, 0.03) 1px, transparent 1px), radial-gradient(circle at 70% 70%, rgba(148, 163, 184, 0.02) 1px, transparent 1px), linear-gradient(135deg, rgba(226, 232, 240, 0.1) 0%, transparent 50%, rgba(241, 245, 249, 0.1) 100%)",
+      "stops": [
+        "rgba(71, 85, 105, 0.03)",
+        "rgba(148, 163, 184, 0.02)",
+        "rgba(226, 232, 240, 0.1)",
+        "rgba(241, 245, 249, 0.1)"
+      ],
+      "on": "background",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.4) 20%, rgba(255, 255, 0, 0.2) 40%, transparent 60%)",
+      "stops": [
+        "rgba(255, 255, 255, 0.9)",
+        "rgba(255, 255, 255, 0.4)",
+        "rgba(255, 255, 0, 0.2)"
+      ],
+      "on": "background",
+      "count": 1
+    }
+  ],
+  "space": {
+    "unit": 8,
+    "values": [
+      {
+        "px": 24,
+        "kind": "padding",
+        "count": 110
+      },
+      {
+        "px": 12,
+        "kind": "padding",
+        "count": 42
+      },
+      {
+        "px": 16,
+        "kind": "padding",
+        "count": 40
+      },
+      {
+        "px": 8,
+        "kind": "margin",
+        "count": 39
+      },
+      {
+        "px": 16,
+        "kind": "margin",
+        "count": 35
+      },
+      {
+        "px": 24,
+        "kind": "margin",
+        "count": 29
+      },
+      {
+        "px": 32,
+        "kind": "padding",
+        "count": 25
+      },
+      {
+        "px": 48,
+        "kind": "padding",
+        "count": 24
+      },
+      {
+        "px": 80,
+        "kind": "margin",
+        "count": 16
+      },
+      {
+        "px": 32,
+        "kind": "margin",
+        "count": 10
+      },
+      {
+        "px": 80,
+        "kind": "padding",
+        "count": 10
+      },
+      {
+        "px": 12,
+        "kind": "gap",
+        "count": 9
+      },
+      {
+        "px": 144,
+        "kind": "margin",
+        "count": 8
+      },
+      {
+        "px": 208,
+        "kind": "margin",
+        "count": 8
+      },
+      {
+        "px": 27.5,
+        "kind": "margin",
+        "count": 8
+      },
+      {
+        "px": 12,
+        "kind": "margin",
+        "count": 7
+      },
+      {
+        "px": 64,
+        "kind": "margin",
+        "count": 7
+      },
+      {
+        "px": 128,
+        "kind": "padding",
+        "count": 6
+      },
+      {
+        "px": 68,
+        "kind": "margin",
+        "count": 6
+      },
+      {
+        "px": 32,
+        "kind": "gap",
+        "count": 4
+      },
+      {
+        "px": 8,
+        "kind": "padding",
+        "count": 4
+      },
+      {
+        "px": 89.67,
+        "kind": "margin",
+        "count": 4
+      },
+      {
+        "px": 24,
+        "kind": "gap",
+        "count": 3
+      },
+      {
+        "px": 4,
+        "kind": "padding",
+        "count": 3
+      },
+      {
+        "px": 14,
+        "kind": "margin",
+        "count": 2
+      },
+      {
+        "px": 16,
+        "kind": "gap",
+        "count": 2
+      },
+      {
+        "px": 256,
+        "kind": "margin",
+        "count": 2
+      },
+      {
+        "px": 48,
+        "kind": "gap",
+        "count": 2
+      },
+      {
+        "px": 48,
+        "kind": "margin",
+        "count": 2
+      },
+      {
+        "px": 64,
+        "kind": "gap",
+        "count": 2
+      },
+      {
+        "px": 89.66,
+        "kind": "margin",
+        "count": 2
+      },
+      {
+        "px": 4,
+        "kind": "margin",
+        "count": 1
+      },
+      {
+        "px": 6,
+        "kind": "gap",
+        "count": 1
+      },
+      {
+        "px": 96,
+        "kind": "margin",
+        "count": 1
+      }
+    ]
+  },
+  "width": [
+    {
+      "px": 1280,
+      "what": "max-width",
+      "count": 12
+    },
+    {
+      "px": 1296,
+      "what": "max-width",
+      "count": 6
+    },
+    {
+      "px": 192,
+      "what": "max-width",
+      "count": 6
+    },
+    {
+      "px": 768,
+      "what": "max-width",
+      "count": 4
+    },
+    {
+      "px": 896,
+      "what": "max-width",
+      "count": 4
+    },
+    {
+      "px": 1152,
+      "what": "max-width",
+      "count": 2
+    },
+    {
+      "px": 672,
+      "what": "max-width",
+      "count": 2
+    },
+    {
+      "px": 1024,
+      "what": "max-width",
+      "count": 1
+    },
+    {
+      "px": 1440,
+      "what": "max-width",
+      "count": 1
+    },
+    {
+      "px": 24,
+      "what": "min-width",
+      "count": 1
+    }
+  ],
+  "transition": [
+    {
+      "property": "all",
+      "duration_ms": 300,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "a",
+      "count": 22
+    },
+    {
+      "property": "all",
+      "duration_ms": 500,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 13
+    },
+    {
+      "property": "all",
+      "duration_ms": 1000,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 3
+    },
+    {
+      "property": "all",
+      "duration_ms": 150,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "input",
+      "count": 3
+    },
+    {
+      "property": "background-color",
+      "duration_ms": 200,
+      "delay_ms": 0,
+      "easing": "ease",
+      "sample": "a",
+      "count": 2
+    },
+    {
+      "property": "transform",
+      "duration_ms": 100,
+      "delay_ms": 0,
+      "easing": "ease",
+      "sample": "a",
+      "count": 2
+    },
+    {
+      "property": "all",
+      "duration_ms": 1000,
+      "delay_ms": 200,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "h2",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 300,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 1000,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 1200,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 1400,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 1600,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 1800,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "all",
+      "duration_ms": 700,
+      "delay_ms": 800,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    },
+    {
+      "property": "color",
+      "duration_ms": 200,
+      "delay_ms": 0,
+      "easing": "ease",
+      "sample": "a",
+      "count": 1
+    },
+    {
+      "property": "opacity",
+      "duration_ms": 150,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "button",
+      "count": 1
+    },
+    {
+      "property": "opacity",
+      "duration_ms": 200,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.16, 1, 0.32, 1)",
+      "sample": "aside",
+      "count": 1
+    },
+    {
+      "property": "transform",
+      "duration_ms": 1000,
+      "delay_ms": 0,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "sample": "div",
+      "count": 1
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "pulse",
+      "duration_ms": 8000,
+      "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+      "iteration": "infinite",
+      "count": 15,
+      "rule": "@keyframes pulse { \n  50% { opacity: 0.5; }\n}"
+    },
+    {
+      "name": "float-gentle",
+      "duration_ms": 6000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 6,
+      "rule": "@keyframes float-gentle { \n  0%, 100% { transform: translateY(0px) rotate(0deg); }\n  50% { transform: translateY(-10px) rotate(1deg); }\n}"
+    },
+    {
+      "name": "perforationsScroll",
+      "duration_ms": 28000,
+      "easing": "linear",
+      "iteration": "infinite",
+      "count": 2,
+      "rule": "@keyframes perforationsScroll { \n  0% { transform: translate(0px); }\n  100% { transform: translate(-50%); }\n}"
+    },
+    {
+      "name": "photoSway1",
+      "duration_ms": 8000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 2,
+      "rule": "@keyframes photoSway1 { \n  0%, 100% { transform: rotate(2deg) translateY(0px); }\n  50% { transform: rotate(-1deg) translateY(-3px); }\n}"
+    },
+    {
+      "name": "photoSway2",
+      "duration_ms": 9000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 2,
+      "rule": "@keyframes photoSway2 { \n  0%, 100% { transform: rotate(-1deg) translateY(0px); }\n  50% { transform: rotate(3deg) translateY(-2px); }\n}"
+    },
+    {
+      "name": "photoSway3",
+      "duration_ms": 7000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 2,
+      "rule": "@keyframes photoSway3 { \n  0%, 100% { transform: rotate(1deg) translateY(0px); }\n  50% { transform: rotate(-2deg) translateY(-4px); }\n}"
+    },
+    {
+      "name": "ropeSlackSway",
+      "duration_ms": 12000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 2,
+      "rule": "@keyframes ropeSlackSway { \n  0%, 100% { transform: scaleY(1) translateY(0px); }\n  50% { transform: scaleY(1.02) translateY(1px); }\n}"
+    },
+    {
+      "name": "filmGrain",
+      "duration_ms": 8000,
+      "easing": "ease",
+      "iteration": "infinite",
+      "count": 1,
+      "rule": "@keyframes filmGrain { \n  0%, 100% { transform: translate(0px) translateY(0px); }\n  25% { transform: translate(1px) translateY(1px); }\n  50% { transform: translate(-1px) translateY(1px); }\n  75% { transform: translate(1px) translateY(-1px); }\n}"
+    },
+    {
+      "name": "filmScroll",
+      "duration_ms": 28000,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "iteration": "infinite",
+      "count": 1,
+      "rule": "@keyframes filmScroll { \n  0% { transform: translate(0px); }\n  100% { transform: translate(-2272px); }\n}"
+    },
+    {
+      "name": "projectorLight",
+      "duration_ms": 12000,
+      "easing": "ease-in-out",
+      "iteration": "infinite",
+      "count": 1,
+      "rule": "@keyframes projectorLight { \n  0%, 100% { opacity: 0.05; transform: translate(-50%, -50%) scale(1); }\n  50% { opacity: 0.15; transform: translate(-50%, -50%) scale(1.1); }\n}"
+    }
+  ],
+  "vars": [
+    {
+      "name": "--accent",
+      "value": "#f4f4f5"
+    },
+    {
+      "name": "--accent-blue",
+      "value": "#2563eb"
+    },
+    {
+      "name": "--accent-emerald",
+      "value": "#059669"
+    },
+    {
+      "name": "--accent-foreground",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--accent-purple",
+      "value": "#7c3aed"
+    },
+    {
+      "name": "--background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "--border",
+      "value": "#e4e4e7"
+    },
+    {
+      "name": "--card",
+      "value": "#fafafa"
+    },
+    {
+      "name": "--card-foreground",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--destructive",
+      "value": "#ef4444"
+    },
+    {
+      "name": "--destructive-foreground",
+      "value": "#ffffff"
+    },
+    {
+      "name": "--font-size",
+      "value": "16px"
+    },
+    {
+      "name": "--font-weight-medium",
+      "value": "500"
+    },
+    {
+      "name": "--font-weight-normal",
+      "value": "400"
+    },
+    {
+      "name": "--foreground",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--input",
+      "value": "#f4f4f5"
+    },
+    {
+      "name": "--input-background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "--muted",
+      "value": "#f4f4f5"
+    },
+    {
+      "name": "--muted-foreground",
+      "value": "#71717a"
+    },
+    {
+      "name": "--popover",
+      "value": "#ffffff"
+    },
+    {
+      "name": "--popover-foreground",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--primary",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--primary-foreground",
+      "value": "#ffffff"
+    },
+    {
+      "name": "--radius",
+      "value": ".75rem"
+    },
+    {
+      "name": "--ring",
+      "value": "#a1a1aa"
+    },
+    {
+      "name": "--secondary",
+      "value": "#f4f4f5"
+    },
+    {
+      "name": "--secondary-foreground",
+      "value": "#0a0a0a"
+    },
+    {
+      "name": "--switch-background",
+      "value": "#e4e4e7"
+    }
+  ],
+  "classes": [
+    {
+      "name": "absolute",
+      "count": 254
+    },
+    {
+      "name": "rounded-sm",
+      "count": 131
+    },
+    {
+      "name": "rounded-full",
+      "count": 125
+    },
+    {
+      "name": "w-4",
+      "count": 114
+    },
+    {
+      "name": "border",
+      "count": 109
+    },
+    {
+      "name": "relative",
+      "count": 102
+    },
+    {
+      "name": "h-3",
+      "count": 97
+    },
+    {
+      "name": "flex-shrink-0",
+      "count": 93
+    },
+    {
+      "name": "bg-gray-800",
+      "count": 85
+    },
+    {
+      "name": "border-gray-700",
+      "count": 85
+    },
+    {
+      "name": "text-sm",
+      "count": 59
+    },
+    {
+      "name": "inset-0",
+      "count": 57
+    },
+    {
+      "name": "font-black",
+      "count": 53
+    },
+    {
+      "name": "flex",
+      "count": 48
+    },
+    {
+      "name": "items-center",
+      "count": 44
+    },
+    {
+      "name": "w-full",
+      "count": 41
+    },
+    {
+      "name": "bg-gray-300/20",
+      "count": 40
+    },
+    {
+      "name": "mx-auto",
+      "count": 40
+    },
+    {
+      "name": "-translate-x-1/2",
+      "count": 36
+    },
+    {
+      "name": "left-1/2",
+      "count": 36
+    },
+    {
+      "name": "leading-relaxed",
+      "count": 33
+    },
+    {
+      "name": "text-muted-foreground",
+      "count": 33
+    },
+    {
+      "name": "transform",
+      "count": 33
+    },
+    {
+      "name": "h-4",
+      "count": 32
+    },
+    {
+      "name": "mb-4",
+      "count": 32
+    },
+    {
+      "name": "bottom-1",
+      "count": 30
+    },
+    {
+      "name": "h-full",
+      "count": 30
+    },
+    {
+      "name": "left-1",
+      "count": 30
+    },
+    {
+      "name": "right-1",
+      "count": 30
+    },
+    {
+      "name": "top-1",
+      "count": 30
+    },
+    {
+      "name": "bg-gradient-to-b",
+      "count": 29
+    },
+    {
+      "name": "text-foreground",
+      "count": 29
+    },
+    {
+      "name": "w-3",
+      "count": 29
+    },
+    {
+      "name": "bg-gradient-to-br",
+      "count": 28
+    },
+    {
+      "name": "right-0",
+      "count": 28
+    },
+    {
+      "name": "h-2",
+      "count": 27
+    },
+    {
+      "name": "left-0",
+      "count": 27
+    },
+    {
+      "name": "transition-all",
+      "count": 27
+    },
+    {
+      "name": "p-6",
+      "count": 26
+    },
+    {
+      "name": "text-lg",
+      "count": 26
+    },
+    {
+      "name": "font-medium",
+      "count": 24
+    },
+    {
+      "name": "text-center",
+      "count": 24
+    },
+    {
+      "name": "w-2.5",
+      "count": 24
+    },
+    {
+      "name": "bg-background",
+      "count": 23
+    },
+    {
+      "name": "leading-tight",
+      "count": 23
+    },
+    {
+      "name": "mb-2",
+      "count": 23
+    },
+    {
+      "name": "mb-6",
+      "count": 23
+    },
+    {
+      "name": "shadow-lg",
+      "count": 23
+    },
+    {
+      "name": "gentle-animation",
+      "count": 22
+    },
+    {
+      "name": "h-10",
+      "count": 22
+    },
+    {
+      "name": "w-px",
+      "count": 22
+    },
+    {
+      "name": "border-black",
+      "count": 21
+    },
+    {
+      "name": "h-6",
+      "count": 21
+    },
+    {
+      "name": "z-10",
+      "count": 21
+    },
+    {
+      "name": "h-px",
+      "count": 20
+    },
+    {
+      "name": "h-0.5",
+      "count": 19
+    },
+    {
+      "name": "hover:scale-105",
+      "count": 18
+    },
+    {
+      "name": "justify-center",
+      "count": 18
+    },
+    {
+      "name": "shadow-md",
+      "count": 18
+    },
+    {
+      "name": "border-4",
+      "count": 17
+    },
+    {
+      "name": "flex-col",
+      "count": 17
+    },
+    {
+      "name": "top-0",
+      "count": 17
+    },
+    {
+      "name": "rounded-lg",
+      "count": 16
+    },
+    {
+      "name": "w-6",
+      "count": 16
+    },
+    {
+      "name": "animate-pulse",
+      "count": 15
+    },
+    {
+      "name": "justify-between",
+      "count": 15
+    },
+    {
+      "name": "text-xl",
+      "count": 15
+    },
+    {
+      "name": "-top-2",
+      "count": 14
+    },
+    {
+      "name": "block",
+      "count": 14
+    },
+    {
+      "name": "border-red-700",
+      "count": 14
+    },
+    {
+      "name": "bottom-0",
+      "count": 14
+    },
+    {
+      "name": "from-red-500",
+      "count": 14
+    },
+    {
+      "name": "left-4",
+      "count": 14
+    },
+    {
+      "name": "object-cover",
+      "count": 14
+    },
+    {
+      "name": "opacity-100",
+      "count": 14
+    },
+    {
+      "name": "right-4",
+      "count": 14
+    },
+    {
+      "name": "text-background",
+      "count": 14
+    },
+    {
+      "name": "text-black",
+      "count": 14
+    },
+    {
+      "name": "to-red-600",
+      "count": 14
+    },
+    {
+      "name": "top-2",
+      "count": 14
+    },
+    {
+      "name": "w-12",
+      "count": 14
+    },
+    {
+      "name": "cursor-pointer",
+      "count": 13
+    },
+    {
+      "name": "duration-500",
+      "count": 13
+    },
+    {
+      "name": "font-semibold",
+      "count": 13
+    },
+    {
+      "name": "group",
+      "count": 13
+    },
+    {
+      "name": "h-12",
+      "count": 13
+    },
+    {
+      "name": "h-52",
+      "count": 13
+    },
+    {
+      "name": "opacity-30",
+      "count": 13
+    },
+    {
+      "name": "opacity-80",
+      "count": 13
+    },
+    {
+      "name": "rounded-2xl",
+      "count": 13
+    },
+    {
+      "name": "text-gray-800",
+      "count": 13
+    },
+    {
+      "name": "w-80",
+      "count": 13
+    },
+    {
+      "name": "bg-foreground",
+      "count": 12
+    },
+    {
+      "name": "bg-gray-400",
+      "count": 12
+    },
+    {
+      "name": "border-orange-300/30",
+      "count": 12
+    },
+    {
+      "name": "from-orange-200",
+      "count": 12
+    },
+    {
+      "name": "from-yellow-200",
+      "count": 12
+    },
+    {
+      "name": "right-2",
+      "count": 12
+    },
+    {
+      "name": "rounded-b-md",
+      "count": 12
+    },
+    {
+      "name": "rounded-l-md",
+      "count": 12
+    },
+    {
+      "name": "rounded-r-md",
+      "count": 12
+    },
+    {
+      "name": "to-orange-200",
+      "count": 12
+    },
+    {
+      "name": "to-orange-300",
+      "count": 12
+    },
+    {
+      "name": "bg-gradient-to-r",
+      "count": 11
+    },
+    {
+      "name": "hover:text-background",
+      "count": 11
+    },
+    {
+      "name": "opacity-60",
+      "count": 11
+    },
+    {
+      "name": "text-background/80",
+      "count": 11
+    },
+    {
+      "name": "to-transparent",
+      "count": 11
+    },
+    {
+      "name": "top-4",
+      "count": 11
+    },
+    {
+      "name": "-left-4",
+      "count": 10
+    },
+    {
+      "name": "-top-4",
+      "count": 10
+    },
+    {
+      "name": "bg-black",
+      "count": 10
+    },
+    {
+      "name": "border-2",
+      "count": 10
+    },
+    {
+      "name": "border-3",
+      "count": 10
+    },
+    {
+      "name": "border-white",
+      "count": 10
+    },
+    {
+      "name": "overflow-hidden",
+      "count": 10
+    },
+    {
+      "name": "pointer-events-none",
+      "count": 10
+    },
+    {
+      "name": "text-3xl",
+      "count": 10
+    },
+    {
+      "name": "text-white",
+      "count": 10
+    },
+    {
+      "name": "font-mono",
+      "count": 9
+    },
+    {
+      "name": "gap-3",
+      "count": 9
+    },
+    {
+      "name": "px-6",
+      "count": 9
+    },
+    {
+      "name": "rounded-xl",
+      "count": 9
+    },
+    {
+      "name": "text-gray-400",
+      "count": 9
+    },
+    {
+      "name": "w-2",
+      "count": 9
+    },
+    {
+      "name": "border-border",
+      "count": 8
+    },
+    {
+      "name": "bottom-8",
+      "count": 8
+    },
+    {
+      "name": "font-bold",
+      "count": 8
+    },
+    {
+      "name": "grid",
+      "count": 8
+    },
+    {
+      "name": "lg:px-12",
+      "count": 8
+    },
+    {
+      "name": "p-3",
+      "count": 8
+    },
+    {
+      "name": "sm:px-8",
+      "count": 8
+    },
+    {
+      "name": "text-base",
+      "count": 8
+    },
+    {
+      "name": "w-32",
+      "count": 8
+    },
+    {
+      "name": "z-20",
+      "count": 8
+    },
+    {
+      "name": "bg-accent-blue",
+      "count": 7
+    },
+    {
+      "name": "bg-accent-emerald",
+      "count": 7
+    },
+    {
+      "name": "bg-gradient-to-t",
+      "count": 7
+    },
+    {
+      "name": "bg-gray-100",
+      "count": 7
+    },
+    {
+      "name": "bg-gray-300/30",
+      "count": 7
+    },
+    {
+      "name": "bg-gray-50/50",
+      "count": 7
+    },
+    {
+      "name": "bg-slate-200/40",
+      "count": 7
+    },
+    {
+      "name": "border-l-2",
+      "count": 7
+    },
+    {
+      "name": "bottom-4",
+      "count": 7
+    },
+    {
+      "name": "bottom-6",
+      "count": 7
+    },
+    {
+      "name": "container",
+      "count": 7
+    },
+    {
+      "name": "from-slate-100/10",
+      "count": 7
+    },
+    {
+      "name": "from-slate-50/30",
+      "count": 7
+    },
+    {
+      "name": "from-white",
+      "count": 7
+    },
+    {
+      "name": "h-32",
+      "count": 7
+    },
+    {
+      "name": "h-48",
+      "count": 7
+    },
+    {
+      "name": "h-8",
+      "count": 7
+    },
+    {
+      "name": "h-auto",
+      "count": 7
+    },
+    {
+      "name": "hover:rotate-0",
+      "count": 7
+    },
+    {
+      "name": "hover:z-20",
+      "count": 7
+    },
+    {
+      "name": "inline-flex",
+      "count": 7
+    },
+    {
+      "name": "opacity-[0.03]",
+      "count": 7
+    },
+    {
+      "name": "p-4",
+      "count": 7
+    },
+    {
+      "name": "shadow-2xl",
+      "count": 7
+    },
+    {
+      "name": "space-y-2",
+      "count": 7
+    },
+    {
+      "name": "text-left",
+      "count": 7
+    },
+    {
+      "name": "text-red-600",
+      "count": 7
+    },
+    {
+      "name": "to-gray-100/20",
+      "count": 7
+    },
+    {
+      "name": "to-gray-50",
+      "count": 7
+    },
+    {
+      "name": "via-transparent",
+      "count": 7
+    },
+    {
+      "name": "-top-8",
+      "count": 6
+    },
+    {
+      "name": "bg-gradient-to-l",
+      "count": 6
+    },
+    {
+      "name": "bg-red-900/5",
+      "count": 6
+    },
+    {
+      "name": "bg-white",
+      "count": 6
+    },
+    {
+      "name": "bg-white/20",
+      "count": 6
+    },
+    {
+      "name": "bg-yellow-100/20",
+      "count": 6
+    },
+    {
+      "name": "bg-yellow-100/30",
+      "count": 6
+    },
+    {
+      "name": "border-l",
+      "count": 6
+    },
+    {
+      "name": "border-r",
+      "count": 6
+    },
+    {
+      "name": "bottom-0.5",
+      "count": 6
+    },
+    {
+      "name": "bottom-2",
+      "count": 6
+    },
+    {
+      "name": "clean-border",
+      "count": 6
+    },
+    {
+      "name": "duration-700",
+      "count": 6
+    },
+    {
+      "name": "float-gentle",
+      "count": 6
+    },
+    {
+      "name": "from-gray-300",
+      "count": 6
+    },
+    {
+      "name": "left-3",
+      "count": 6
+    },
+    {
+      "name": "lg:text-7xl",
+      "count": 6
+    },
+    {
+      "name": "max-w-[90vw]",
+      "count": 6
+    },
+    {
+      "name": "max-w-48",
+      "count": 6
+    },
+    {
+      "name": "mb-3",
+      "count": 6
+    },
+    {
+      "name": "mb-8",
+      "count": 6
+    },
+    {
+      "name": "pb-8",
+      "count": 6
+    },
+    {
+      "name": "px-4",
+      "count": 6
+    },
+    {
+      "name": "right-3",
+      "count": 6
+    },
+    {
+      "name": "rotate-15",
+      "count": 6
+    },
+    {
+      "name": "rotate-45",
+      "count": 6
+    },
+    {
+      "name": "scale-100",
+      "count": 6
+    },
+    {
+      "name": "shadow-sm",
+      "count": 6
+    },
+    {
+      "name": "sm:text-6xl",
+      "count": 6
+    },
+    {
+      "name": "sm:w-[280px]",
+      "count": 6
+    },
+    {
+      "name": "text-5xl",
+      "count": 6
+    },
+    {
+      "name": "text-gray-600",
+      "count": 6
+    },
+    {
+      "name": "text-xs",
+      "count": 6
+    },
+    {
+      "name": "to-gray-500",
+      "count": 6
+    },
+    {
+      "name": "top-0.5",
+      "count": 6
+    },
+    {
+      "name": "top-3",
+      "count": 6
+    },
+    {
+      "name": "w-[260px]",
+      "count": 6
+    },
+    {
+      "name": "w-5",
+      "count": 6
+    },
+    {
+      "name": "-translate-y-1/2",
+      "count": 5
+    },
+    {
+      "name": "bg-black/30",
+      "count": 5
+    },
+    {
+      "name": "duration-1000",
+      "count": 5
+    },
+    {
+      "name": "grid-cols-1",
+      "count": 5
+    },
+    {
+      "name": "hover:text-white/80",
+      "count": 5
+    },
+    {
+      "name": "max-w-7xl",
+      "count": 5
+    },
+    {
+      "name": "mb-16",
+      "count": 5
+    },
+    {
+      "name": "top-1/2",
+      "count": 5
+    },
+    {
+      "name": "tracking-wider",
+      "count": 5
+    },
+    {
+      "name": "bg-black/60",
+      "count": 4
+    },
+    {
+      "name": "bg-card",
+      "count": 4
+    },
+    {
+      "name": "bg-gray-300",
+      "count": 4
+    },
+    {
+      "name": "bg-gray-900",
+      "count": 4
+    },
+    {
+      "name": "border-accent-blue",
+      "count": 4
+    },
+    {
+      "name": "border-gray-400",
+      "count": 4
+    },
+    {
+      "name": "bottom-1.5",
+      "count": 4
+    },
+    {
+      "name": "from-gray-500",
+      "count": 4
+    },
+    {
+      "name": "from-transparent",
+      "count": 4
+    },
+    {
+      "name": "gap-4",
+      "count": 4
+    },
+    {
+      "name": "gap-8",
+      "count": 4
+    },
+    {
+      "name": "h-1.5",
+      "count": 4
+    },
+    {
+      "name": "h-1",
+      "count": 4
+    },
+    {
+      "name": "hover:scale-110",
+      "count": 4
+    },
+    {
+      "name": "left-1.5",
+      "count": 4
+    },
+    {
+      "name": "max-w-3xl",
+      "count": 4
+    },
+    {
+      "name": "max-w-4xl",
+      "count": 4
+    },
+    {
+      "name": "p-8",
+      "count": 4
+    },
+    {
+      "name": "py-20",
+      "count": 4
+    },
+    {
+      "name": "py-3",
+      "count": 4
+    },
+    {
+      "name": "right-1.5",
+      "count": 4
+    },
+    {
+      "name": "shadow-xl",
+      "count": 4
+    },
+    {
+      "name": "subtle-shadow",
+      "count": 4
+    },
+    {
+      "name": "text-2xl",
+      "count": 4
+    },
+    {
+      "name": "text-background/70",
+      "count": 4
+    },
+    {
+      "name": "to-gray-800",
+      "count": 4
+    },
+    {
+      "name": "top-1.5",
+      "count": 4
+    },
+    {
+      "name": "translate-y-0",
+      "count": 4
+    },
+    {
+      "name": "w-1.5",
+      "count": 4
+    },
+    {
+      "name": "w-1",
+      "count": 4
+    },
+    {
+      "name": "w-10",
+      "count": 4
+    },
+    {
+      "name": "bg-accent-purple",
+      "count": 3
+    },
+    {
+      "name": "blur-xl",
+      "count": 3
+    },
+    {
+      "name": "bottom-12",
+      "count": 3
+    },
+    {
+      "name": "focus:outline-none",
+      "count": 3
+    },
+    {
+      "name": "focus:ring-2",
+      "count": 3
+    },
+    {
+      "name": "focus:ring-accent-blue/50",
+      "count": 3
+    },
+    {
+      "name": "gap-6",
+      "count": 3
+    },
+    {
+      "name": "hidden",
+      "count": 3
+    },
+    {
+      "name": "lg:text-3xl",
+      "count": 3
+    },
+    {
+      "name": "md:grid-cols-2",
+      "count": 3
+    },
+    {
+      "name": "placeholder:text-muted-foreground",
+      "count": 3
+    },
+    {
+      "name": "px-8",
+      "count": 3
+    },
+    {
+      "name": "py-32",
+      "count": 3
+    },
+    {
+      "name": "py-4",
+      "count": 3
+    },
+    {
+      "name": "rotate-3",
+      "count": 3
+    },
+    {
+      "name": "-bottom-1",
+      "count": 2
+    },
+    {
+      "name": "-bottom-3",
+      "count": 2
+    },
+    {
+      "name": "-rotate-1",
+      "count": 2
+    },
+    {
+      "name": "-rotate-2",
+      "count": 2
+    },
+    {
+      "name": "backdrop-blur-sm",
+      "count": 2
+    },
+    {
+      "name": "bg-accent-purple/10",
+      "count": 2
+    },
+    {
+      "name": "bg-black/50",
+      "count": 2
+    },
+    {
+      "name": "bg-border",
+      "count": 2
+    },
+    {
+      "name": "blur-sm",
+      "count": 2
+    },
+    {
+      "name": "border-accent-emerald",
+      "count": 2
+    },
+    {
+      "name": "border-accent-purple",
+      "count": 2
+    },
+    {
+      "name": "border-gray-600",
+      "count": 2
+    },
+    {
+      "name": "col-span-12",
+      "count": 2
+    },
+    {
+      "name": "elevated-shadow",
+      "count": 2
+    },
+    {
+      "name": "flex-wrap",
+      "count": 2
+    },
+    {
+      "name": "font-bagel",
+      "count": 2
+    },
+    {
+      "name": "from-background",
+      "count": 2
+    },
+    {
+      "name": "from-yellow-800",
+      "count": 2
+    },
+    {
+      "name": "glass-effect",
+      "count": 2
+    },
+    {
+      "name": "grid-cols-2",
+      "count": 2
+    },
+    {
+      "name": "h-64",
+      "count": 2
+    },
+    {
+      "name": "left-1/4",
+      "count": 2
+    },
+    {
+      "name": "lg:gap-16",
+      "count": 2
+    },
+    {
+      "name": "lg:grid-cols-4",
+      "count": 2
+    },
+    {
+      "name": "max-w-2xl",
+      "count": 2
+    },
+    {
+      "name": "max-w-6xl",
+      "count": 2
+    },
+    {
+      "name": "md:grid-cols-3",
+      "count": 2
+    },
+    {
+      "name": "mt-12",
+      "count": 2
+    },
+    {
+      "name": "mt-16",
+      "count": 2
+    },
+    {
+      "name": "opacity-70",
+      "count": 2
+    },
+    {
+      "name": "opacity-90",
+      "count": 2
+    },
+    {
+      "name": "perforations-scroll-animation",
+      "count": 2
+    },
+    {
+      "name": "photo-sway-1",
+      "count": 2
+    },
+    {
+      "name": "photo-sway-2",
+      "count": 2
+    },
+    {
+      "name": "photo-sway-3",
+      "count": 2
+    },
+    {
+      "name": "pt-20",
+      "count": 2
+    },
+    {
+      "name": "px-12",
+      "count": 2
+    },
+    {
+      "name": "py-6",
+      "count": 2
+    },
+    {
+      "name": "right-1/4",
+      "count": 2
+    },
+    {
+      "name": "rope-sway",
+      "count": 2
+    },
+    {
+      "name": "rotate-1",
+      "count": 2
+    },
+    {
+      "name": "rotate-2",
+      "count": 2
+    }
+  ],
+  "breakpoints": [
+    640,
+    768,
+    1024,
+    1280,
+    1536,
+    2560
+  ],
+  "icons": {
+    "svg_count": 14,
+    "sizes": [
+      {
+        "px": 25,
+        "count": 5
+      },
+      {
+        "px": 20,
+        "count": 4
+      },
+      {
+        "px": 16,
+        "count": 2
+      },
+      {
+        "px": 24,
+        "count": 2
+      },
+      {
+        "px": 52,
+        "count": 1
+      }
+    ],
+    "stroke_widths": [
+      {
+        "value": 2,
+        "count": 1
+      }
+    ],
+    "libraries": [
+      {
+        "name": "lucide",
+        "count": 1
+      }
+    ],
+    "icon_fonts": []
+  },
+  "counts": {
+    "elements": 794,
+    "text_nodes": 168,
+    "words": 772,
+    "bordered": 165,
+    "pills": 140,
+    "text_styles": 43,
+    "text_sizes": 10,
+    "min_text_px": 12,
+    "colors": 48,
+    "shadows": 16,
+    "animations": 28
+  },
+  "warnings": [
+    "the network never went quiet for 500 ms within 10 s",
+    "cross-origin stylesheet https://fonts.googleapis.com/css2 could not be read in the page; searched its text instead"
+  ]
+}

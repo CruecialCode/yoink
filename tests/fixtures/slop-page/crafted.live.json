@@ -1,0 +1,60 @@
+{
+  "layout": {
+    "eyebrows": {
+      "headings": 5,
+      "with": 0,
+      "samples": []
+    },
+    "iconCardRows": [],
+    "nestedCards": [],
+    "centeredHero": {
+      "fires": false,
+      "why": "h1 \"Tide times and streams for 412 stations around Britain and Ireland\" not centred, 1 paragraph(s), 1 button(s), 0 large image(s), 0 input(s)"
+    },
+    "accentWords": [],
+    "emojiIcons": [],
+    "ctas": [
+      {
+        "text": "download for iphone, £4.99",
+        "sections": 1
+      }
+    ],
+    "counters": [],
+    "deadControls": [],
+    "boxedContainers": []
+  },
+  "dom": {
+    "[class*=\"blur-3xl\"], [class*=\"blur-2xl\"]": 0,
+    "[class*=\"backdrop-blur\"]": 0,
+    "[class*=\"uppercase\"][class*=\"tracking-wide\"]": 0,
+    "[class*=\"font-mono\"][class*=\"uppercase\"]:not(code):not(pre):not(kbd)": 0,
+    "[class*=\"rounded-full\"] + h1, [class*=\"badge\"] + h1, [class*=\"pill\"] + h1": 0,
+    "section[class*=\"py-24\"]": 0,
+    "section[class*=\"py-20\"]": 0,
+    "footer form input[type=\"email\"], main > section:last-of-type form input[type=\"email\"]": 0,
+    "li > strong:first-child, li > b:first-child, li > p:first-child > strong:first-child": 0,
+    "p strong, p b": 0,
+    "[class*=\"animate-ping\"], [class*=\"animate-bounce\"], [class*=\"animate-pulse\"]:not([data-slot=\"skeleton\"])": 0,
+    "[class*=\"hover:-translate-y\"], [class*=\"hover:scale-10\"]": 0,
+    "[class*=\"delay-100\"] ~ [class*=\"delay-200\"] ~ [class*=\"delay-300\"]": 0,
+    "marquee, [class*=\"marquee\"], [class*=\"animate-scroll\"]": 0,
+    "[data-parallax], [class*=\"parallax\"], [data-scroll-speed]": 0,
+    "a[href=\"#\"], a[href=\"\"], a[href^=\"javascript:\"]": 0,
+    "form[action=\"#\"], form[action=\"\"]": 0,
+    "label[class*=\"peer-placeholder-shown\"], label[class*=\"peer-focus:-translate-y\"]": 0,
+    "form:has(textarea):not(:has([required], [aria-required=\"true\"], [aria-invalid], [aria-describedby]))": 0,
+    "div[class*=\"hover:\"]:not(:has(a, button, input, [role], [tabindex])):not([role]):not([tabindex]):not(a *):not(button *)": 0,
+    "div[class*=\"rounded\"][class*=\"bg-\"][class*=\"/10\"]:has(> svg:only-child), div[class*=\"rounded\"][class*=\"bg-\"][class*=\"-50\"]:has(> svg:only-child), div[class*=\"rounded\"][class*=\"bg-\"][class*=\"-100\"]:has(> svg:only-child)": 0,
+    "svg[class*=\"lucide-sparkle\"], svg[class*=\"lucide-wand-sparkles\"]": 0,
+    "img[src*=\"pravatar.cc\"], img[src*=\"randomuser.me\"], img[src*=\"ui-avatars.com\"]": 0,
+    "[class*=\"bg-red-\"][class*=\"rounded-full\"] + [class*=\"bg-yellow-\"][class*=\"rounded-full\"] + [class*=\"bg-green-\"][class*=\"rounded-full\"]": 0,
+    "div[class*=\"aspect-\"][class*=\"bg-gradient\"]:not(:has(img, video, canvas, picture)), div[class*=\"h-64\"][class*=\"bg-gradient\"]:not(:has(img, video, canvas, picture))": 0,
+    "img[class*=\"grayscale\"]": 0,
+    "img[src*=\"undraw\"], img[src*=\"storyset\"], img[src*=\"humaaans\"], img[src*=\"images.unsplash.com\"], img[src*=\"images.pexels.com\"]": 0,
+    "[class*=\"transition-all\"]": 0,
+    "main, [role=\"main\"]": 1,
+    "div[onclick], span[onclick], div[role=\"button\"]:not([tabindex])": 0,
+    "script[src*=\"cdn.gpteng.co\"], meta[name=\"lovable-tagger\"], img[src*=\"/lovable-uploads/\"]": 0,
+    "a[href*=\"utm_source=chatgpt.com\"], a[href*=\"utm_source=openai\"], a[href*=\"utm_source=copilot.com\"], a[href*=\"referrer=grok.com\"]": 0
+  }
+}

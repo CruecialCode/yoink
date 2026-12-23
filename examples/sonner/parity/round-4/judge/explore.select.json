@@ -1,0 +1,42 @@
+{
+ "select": {
+  "source": {
+   "us": {
+    "userSelect": "auto",
+    "touchAction": "none",
+    "cursor": "auto",
+    "willChange": "auto"
+   },
+   "sel": "custom",
+   "held": {
+    "x": "0px",
+    "swiping": "true",
+    "sel": "m toast "
+   },
+   "after": {
+    "present": true,
+    "x": "0px",
+    "swiping": "false"
+   }
+  },
+  "clone": {
+   "us": {
+    "userSelect": "auto",
+    "touchAction": "none",
+    "cursor": "auto",
+    "willChange": "auto"
+   },
+   "sel": "custom",
+   "held": {
+    "x": "0px",
+    "swiping": "true",
+    "sel": "m toast "
+   },
+   "after": {
+    "present": true,
+    "x": "0px",
+    "swiping": "false"
+   }
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "built_at": "2026-12-10T10:03:50Z",
+  "sources": [
+    "raw/net/home.source.jsonl",
+    "raw/net/toast-positions.source.jsonl",
+    "raw/net/toast-stack-motion.source.jsonl",
+    "raw/net/toast-swipe.source.jsonl",
+    "raw/net/toast-types.source.jsonl"
+  ],
+  "requests": 345,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/getting-started",
+      "origin": "https://sonner.emilkowal.ski",
+      "count": 15,
+      "query": [
+        "_rsc"
+      ],
+      "statuses": [
+        200
+      ],
+      "content_types": [
+        "text/x-component"
+      ],
+      "types": [
+        "Fetch"
+      ],
+      "request_headers": [
+        "next-router-prefetch",
+        "next-router-state-tree",
+        "next-url",
+        "referer",
+        "rsc",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "sec-ch-ua-platform",
+        "user-agent"
+      ],
+      "request_shape": null,
+      "response_shape": null,
+      "scenarios": [
+        "home",
+        "toast-positions",
+        "toast-stack-motion",
+        "toast-swipe",
+        "toast-types"
+      ]
+    }
+  ]
+}

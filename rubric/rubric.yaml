@@ -1,0 +1,187 @@
+# The Yoink rubric. Scored in stage 8 by `Y rubric`.
+#
+# Each dimension has computed metrics and a judged score. A metric's `direction` is `min` (higher
+# is better) or `max` (lower is better); its score runs linearly from 0 at `floor` to 10 at `full`.
+# A dimension's computed score is its lowest metric; its final score is the lower of the computed
+# score and the judge's. So fidelity 9 needs 90 percent of unchanged hard rows matched, and human
+# signal 9 needs 95 percent of protected rows matched and none changed. The judge scores against the source and its soul,
+# never against abstract beauty.
+#
+# Two modes. `parity` (the default once a parity round exists) scores a built clone with each
+# dimension's `question` and `computed`. `spec` scores a run that stops after the spec and plan,
+# before any clone is built, with the dimension's `spec` block: it judges whether the spec would
+# produce a faithful, restrained clone, never whether one exists.
+
+version: 1
+
+pass:
+  min_every_dimension: 8
+  ledger_min_share: 0.9         # rows matched, improved or diverged, over all rows
+
+dimensions:
+  - id: fidelity
+    name: Fidelity
+    question: "Do the rows the plan leaves unchanged match the source in stills, timing and behaviour?"
+    min: 9
+    computed:
+      - metric: unchanged_hard_matched_share
+        direction: min
+        full: 1
+        floor: 0
+    spec:
+      question: "Could a builder who has never seen the product rebuild each screen and behaviour from the ledger and its evidence alone, without guessing a value?"
+      computed:
+        - metric: ledger_measured_share      # rows measured or read from code, over all rows; by-eye is the rest
+          direction: min
+          full: 0.95
+          floor: 0.45
+        - metric: manifest_covered_share     # captures in the source manifest that some row checks
+          direction: min
+          full: 1
+          floor: 0.5
+        - metric: inventory_planned_count    # inventory rows still planned
+          direction: max
+          full: 0
+          floor: 10
+
+  - id: human-signal
+    name: Human signal preserved
+    question: "Is every decision in soul.md present in the clone at its measured values?"
+    min: 9
+    computed:
+      - metric: protected_matched_share
+        direction: min
+        full: 1
+        floor: 0.5
+      - metric: protected_changed_count
+        direction: max
+        full: 0
+        floor: 1
+    spec:
+      question: "Does soul.md name the decisions that actually make this product itself, each with exact values, and does a protected row guard each one?"
+      computed:
+        - metric: soul_protected_share       # soul decisions with at least one protected row
+          direction: min
+          full: 1
+          floor: 0.5
+        - metric: planned_protected_changes  # protected rows named by any planned change
+          direction: max
+          full: 0
+          floor: 1
+
+  - id: slop
+    name: Slop down-weighted
+    question: "Is each confirmed slop item removed or quieted, and is the clone free of slop the source did not have?"
+    min: 8
+    computed:
+      - metric: slop_addressed_share
+        direction: min
+        full: 1
+        floor: 0
+      - metric: new_slop_candidates
+        direction: max
+        full: 0
+        floor: 5
+      - metric: slop_weight_ratio      # clone weighted score over source weighted score
+        direction: max
+        full: 1
+        floor: 2
+    spec:
+      question: "Is each slop ruling supported by its evidence, and is anything the product chose on purpose being treated as slop?"
+      computed:
+        - metric: intent_problems            # problems from Y intent check
+          direction: max
+          full: 0
+          floor: 5
+        - metric: slop_planned_share         # slop items cited by a planned change, or deferred with a reason
+          direction: min
+          full: 1
+          floor: 0
+
+  - id: complaints
+    name: Complaints addressed
+    question: "Is each complaint marked fix resolved in the clone, shown side by side with the source?"
+    min: 8
+    computed:
+      - metric: fix_complaints_resolved_share
+        direction: min
+        full: 1
+        floor: 0
+    spec:
+      question: "Does each planned fix address what users actually said, without touching what they love?"
+      computed:
+        - metric: fix_complaints_planned_share   # fix complaints cited by a planned change
+          direction: min
+          full: 1
+          floor: 0
+        - metric: undisposed_complaints
+          direction: max
+          full: 0
+          floor: 3
+
+  - id: loved
+    name: Loved kept
+    question: "Is each thing users love intact: same behaviour, same values, same feel?"
+    min: 8
+    computed:
+      - metric: loved_intact_share
+        direction: min
+        full: 1
+        floor: 0
+    spec:
+      question: "Is every loved thing captured in rows that would fail if it were lost?"
+      computed:
+        - metric: loved_mapped_share         # loved items whose maps_to rows exist and are all P0 or protected
+          direction: min
+          full: 1
+          floor: 0
+
+  - id: restraint
+    name: Restraint
+    question: "Would a person who loves the source recognise this instantly as the original on a good day, with nothing that reads as a redesign?"
+    min: 8
+    computed:
+      - metric: changed_share_over_budget   # changed rows over the budget's share; 1 is exactly on budget
+        direction: max
+        full: 1
+        floor: 2
+      - metric: restraint_breaches
+        direction: max
+        full: 0
+        floor: 5
+    spec:
+      question: "Read idealize.md as someone who loves the product: does any planned change read as a redesign, or reach for generic taste instead of the product's own?"
+      computed:
+        - metric: planned_share_over_budget  # rows named by planned changes over the budget's share
+          direction: max
+          full: 1
+          floor: 2
+        - metric: idealize_problems          # problems from Y idealize check
+          direction: max
+          full: 0
+          floor: 5
+
+  - id: evidence
+    name: Evidence
+    question: "Is every row, ruling, complaint and change linked to evidence that exists and says what is claimed?"
+    min: 8
+    computed:
+      - metric: ledger_problems
+        direction: max
+        full: 0
+        floor: 10
+      - metric: gate_failures
+        direction: max
+        full: 0
+        floor: 10
+    spec:
+      question: "Is every row, ruling, complaint and planned change linked to evidence that exists and says what is claimed?"
+      computed:
+        - metric: ledger_problems
+          direction: max
+          full: 0
+          floor: 10
+        - metric: gate_failures
+          direction: max
+          full: 0
+          floor: 10

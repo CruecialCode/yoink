@@ -1,0 +1,222 @@
+[
+  {
+    "text": "Enrollment for AI for UI is open",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "!",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Position",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Swipe direction changes depending on the position.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "top-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "top-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-left",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-center",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "bottom-right",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "position",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "bottom-right",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "\"",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Expand",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "You can change the amount of toasts visible through the prop.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "visibleToasts",
+    "tag": "code",
+    "role": null
+  },
+  {
+    "text": "Expand",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Default",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "expand",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "=",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "{",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "true",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "}",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Other",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Rich Colors Success",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Error",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Info",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Warning",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Close Button",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Headless",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Event has been created",
+    "tag": "div",
+    "role": null
+  },
+  {
+    "text": "Monday, January 3rd at 6:00pm",
+    "tag": "div",
+    "role": null
+  },
+  {
+    "text": "Event has been created",
+    "tag": "div",
+    "role": null
+  },
+  {
+    "text": "Monday, January 3rd at 6:00pm",
+    "tag": "div",
+    "role": null
+  },
+  {
+    "text": "Event has been created",
+    "tag": "div",
+    "role": null
+  },
+  {
+    "text": "Monday, January 3rd at 6:00pm",
+    "tag": "div",
+    "role": null
+  }
+]

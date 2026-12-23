@@ -1,0 +1,32 @@
+{
+  "name": "toast-stack-metrics",
+  "viewport": "phone",
+  "value": {
+    "total": 4,
+    "visible": 3,
+    "hiddenCount": 1,
+    "rects": [
+      {
+        "idx": 0,
+        "expanded": "false",
+        "front": "true",
+        "h": 74,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "idx": 1,
+        "expanded": "false",
+        "front": "false",
+        "h": 70,
+        "transform": "matrix(0.95, 0, 0, 0.95, 0, -14)"
+      },
+      {
+        "idx": 2,
+        "expanded": "false",
+        "front": "false",
+        "h": 66,
+        "transform": "matrix(0.9, 0, 0, 0.9, 0, -28)"
+      }
+    ]
+  }
+}

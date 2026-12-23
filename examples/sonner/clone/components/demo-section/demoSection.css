@@ -1,0 +1,156 @@
+/* Showcase section pills, inline code, headless custom toast card, and course CTA styles. */
+/* evidence: taste/measure/styles.css, taste/tokens.json, intent/soul.md#7 */
+
+.demo-section h2 {
+  font-size: var(--type-section-heading-size);
+  line-height: var(--type-section-heading-line);
+  font-weight: var(--type-section-heading-weight);
+  letter-spacing: var(--type-section-heading-tracking);
+  color: var(--color-ink);
+  margin: var(--space-lg) 0;
+}
+
+.demo-section h2 + p {
+  margin-top: calc(-1 * var(--space-xs));
+}
+
+.demo-section p {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-body-tracking);
+  color: var(--color-ink);
+  margin-bottom: var(--space-xl);
+}
+
+.inline-code {
+  font-size: var(--type-code-size);
+  line-height: 28px; /* yoink-allow: source inline code chip line-height */
+  padding: var(--space-xxs) 3.6px; /* yoink-allow: source 3.6px inline code horizontal padding */
+  border: var(--border-hairline);
+  border-color: var(--color-line);
+  background: var(--color-surface-code);
+  font-family: var(--font-mono);
+  border-radius: var(--radius-control);
+}
+
+.demo-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  overflow: auto;
+  margin: 0 calc(-1 * var(--space-xl));
+  padding: var(--space-unit) var(--space-xl);
+  position: relative;
+}
+
+.demo-btn {
+  padding: var(--space-md) var(--space-lg);
+  margin: 0;
+  background: var(--color-surface);
+  border: var(--border-hairline);
+  white-space: nowrap;
+  border-radius: var(--radius-control);
+  font-size: var(--type-control-size);
+  line-height: var(--type-control-line);
+  font-weight: var(--type-control-weight);
+  letter-spacing: var(--type-control-tracking);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  color: var(--color-ink);
+  transition:
+    border-color var(--motion-control-duration) var(--motion-control-easing),
+    background var(--motion-control-duration) var(--motion-control-easing),
+    box-shadow var(--motion-control-duration) var(--motion-control-easing);
+}
+
+.demo-btn:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-line-control);
+}
+
+.demo-btn[data-active='true'] {
+  background: var(--color-surface-active);
+  border: var(--border-active);
+  border-color: var(--color-line-active);
+}
+
+.demo-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-button-focus);
+}
+
+@media (max-width: 600px) {
+  .demo-buttons {
+    -webkit-mask-image: linear-gradient(90deg, transparent, var(--color-ink) var(--space-xl), var(--color-ink) calc(100% - var(--space-xl)), transparent);
+    mask-image: linear-gradient(90deg, transparent, var(--color-ink) var(--space-xl), var(--color-ink) calc(100% - var(--space-xl)), transparent);
+  }
+}
+
+/* Headless custom toast rendered inside ToastHost */
+.headless-card {
+  padding: var(--space-xl);
+  width: 356px; /* yoink-allow: matches source 356px toast card width */
+  box-sizing: border-box;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  border: var(--border-control);
+  position: relative;
+}
+
+.headless-title {
+  font-size: var(--type-banner-size);
+  margin: 0 0 var(--space-md);
+  color: var(--color-ink);
+  font-weight: var(--type-banner-weight);
+  line-height: var(--type-banner-size);
+}
+
+.headless-desc {
+  margin: 0;
+  color: var(--color-ink-underline);
+  font-size: var(--type-banner-size);
+  line-height: var(--type-banner-size);
+}
+
+.headless-close {
+  position: absolute;
+  cursor: pointer;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  height: var(--space-edge);
+  width: var(--space-edge);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-ink-underline);
+  padding: 0;
+  background: transparent;
+  border: none;
+  transition: color var(--motion-control-duration) var(--motion-control-easing);
+}
+
+.headless-close:hover {
+  color: var(--color-ink);
+}
+
+/* Course CTA link */
+.course-link {
+  margin-top: var(--space-edge);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-weight: var(--type-section-heading-weight);
+  line-height: var(--type-section-heading-line);
+  color: var(--color-ink);
+}
+
+.course-link-text {
+  text-decoration: underline;
+  text-decoration-color: #d4d4d8; /* yoink-allow: source Tailwind gray-300 course link underline color */
+  transition: all var(--motion-fast-duration) var(--motion-fast-easing);
+}
+
+.course-link:hover .course-link-text {
+  text-decoration-color: #a1a1aa; /* yoink-allow: source Tailwind gray-400 course link hover underline */
+}

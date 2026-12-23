@@ -1,0 +1,6 @@
+interface:
+  display_name: "Yoink"
+  short_description: "Study a reference and build a faithful copy"
+  default_prompt: "Use $yoink to reproduce this reference. Show me the detail that makes the difference and how close the copy gets."
+  brand_color: "#FF4E13"
+  icon_large: "./assets/mark.svg"

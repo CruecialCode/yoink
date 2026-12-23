@@ -1,0 +1,574 @@
+{
+  "strings": [
+    {
+      "text": "Nimbus",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.flex"
+    },
+    {
+      "text": "Features",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "How it works",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "Pricing",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "FAQ",
+      "tag": "a",
+      "role": "link",
+      "selector": "a"
+    },
+    {
+      "text": "Get started",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.inline-flex"
+    },
+    {
+      "text": "✨ Now with GPT-powered drafts",
+      "tag": "span",
+      "role": "text",
+      "selector": "span.inline-flex"
+    },
+    {
+      "text": "Write faster with AI-powered insights",
+      "tag": "h1",
+      "role": "heading",
+      "selector": "h1.hero-title"
+    },
+    {
+      "text": "Nimbus is the all-in-one AI workspace that helps you write, edit, and publish content effortlessly. Unlock your team's full potential and streamline your workflow — all in one place.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-6"
+    },
+    {
+      "text": "Get started",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.inline-flex"
+    },
+    {
+      "text": "Learn more →",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.inline-flex"
+    },
+    {
+      "text": "10K+",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-4xl"
+    },
+    {
+      "text": "Active users",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "99.9%",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-4xl"
+    },
+    {
+      "text": "Uptime",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "3x",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-4xl"
+    },
+    {
+      "text": "Faster writing",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "50+",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-4xl"
+    },
+    {
+      "text": "Integrations",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "FEATURES",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-xs"
+    },
+    {
+      "text": "Everything you need to write better",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.mt-2"
+    },
+    {
+      "text": "In today's fast-paced world, content teams need tools that keep up. Nimbus empowers you to create, collaborate, and ship — without the busywork.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-4"
+    },
+    {
+      "text": "Lightning Fast",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-6"
+    },
+    {
+      "text": "Generate polished drafts in seconds, not hours — powered by cutting-edge AI.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Seamless Integration",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-6"
+    },
+    {
+      "text": "Connect seamlessly with the tools you already love, from Slack to Notion to Google Docs.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Enterprise-Grade Security",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-6"
+    },
+    {
+      "text": "Your data stays yours, ensuring peace of mind for teams of every size.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "HOW IT WORKS",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-xs"
+    },
+    {
+      "text": "From idea to published in minutes",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.mt-2"
+    },
+    {
+      "text": "01",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "Connect your sources",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-2"
+    },
+    {
+      "text": "Import your docs, notes, and brand guidelines in one click.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Docs · Notes · Guidelines",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "02",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "Generate with AI",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-2"
+    },
+    {
+      "text": "Let Nimbus draft, rewrite, and polish — it's not just autocomplete, it's a writing partner.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Draft · Rewrite · Polish",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "03",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "Publish everywhere",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-2"
+    },
+    {
+      "text": "Ship to your blog, newsletter, and socials effortlessly.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Blog · Newsletter · Social",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-sm"
+    },
+    {
+      "text": "TESTIMONIALS",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-xs"
+    },
+    {
+      "text": "Loved by thousands of teams",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.mt-2"
+    },
+    {
+      "text": "\"Nimbus has completely transformed how our team writes. It's not a tool, it's a superpower.\"",
+      "tag": "blockquote",
+      "role": "text",
+      "selector": "blockquote.quote"
+    },
+    {
+      "text": "Sarah Johnson, CEO at Acme",
+      "tag": "figcaption",
+      "role": "text",
+      "selector": "figcaption.mt-4"
+    },
+    {
+      "text": "\"We cut our content production time in half. Truly a game-changing platform.\"",
+      "tag": "blockquote",
+      "role": "text",
+      "selector": "blockquote.quote"
+    },
+    {
+      "text": "Marcus Lee, Head of Marketing at Northwind",
+      "tag": "figcaption",
+      "role": "text",
+      "selector": "figcaption.mt-4"
+    },
+    {
+      "text": "\"The best investment we made this year. Our writers feel empowered, not replaced.\"",
+      "tag": "blockquote",
+      "role": "text",
+      "selector": "blockquote.quote"
+    },
+    {
+      "text": "Priya Shah, Founder at Lumen",
+      "tag": "figcaption",
+      "role": "text",
+      "selector": "figcaption.mt-4"
+    },
+    {
+      "text": "PRICING",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-xs"
+    },
+    {
+      "text": "Simple, transparent pricing",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.mt-2"
+    },
+    {
+      "text": "Starter",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.text-xl"
+    },
+    {
+      "text": "$0",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-4"
+    },
+    {
+      "text": "✅ 5 documents",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Basic AI drafts",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Community support",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "Get started",
+      "tag": "a",
+      "role": "button",
+      "selector": "a.mt-8"
+    },
+    {
+      "text": "Most popular",
+      "tag": "span",
+      "role": "text",
+      "selector": "span.px-3"
+    },
+    {
+      "text": "Pro",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-4"
+    },
+    {
+      "text": "$29",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-4"
+    },
+    {
+      "text": "✅ Unlimited documents",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Advanced AI models",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Priority support",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "Get started",
+      "tag": "a",
+      "role": "button",
+      "selector": "a.mt-8"
+    },
+    {
+      "text": "Enterprise",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.text-xl"
+    },
+    {
+      "text": "Custom",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-4"
+    },
+    {
+      "text": "✅ SSO and audit logs",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Dedicated manager",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "✅ Custom integrations",
+      "tag": "li",
+      "role": "text",
+      "selector": "li"
+    },
+    {
+      "text": "Book a demo",
+      "tag": "a",
+      "role": "button",
+      "selector": "a.mt-8"
+    },
+    {
+      "text": "FAQ",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.text-xs"
+    },
+    {
+      "text": "Frequently asked questions",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.mt-2"
+    },
+    {
+      "text": "Is my data secure?",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.text-lg"
+    },
+    {
+      "text": "Absolutely. We use bank-level encryption, ensuring your content stays private and protected.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Can I cancel anytime?",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-8"
+    },
+    {
+      "text": "Yes. No contracts, no hidden fees, just simple monthly billing.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Who is Nimbus for?",
+      "tag": "h3",
+      "role": "heading",
+      "selector": "h3.mt-8"
+    },
+    {
+      "text": "Whether you're a solo creator or a global enterprise, Nimbus scales with you — seamlessly.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Ready to transform your workflow?",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "h2.text-4xl"
+    },
+    {
+      "text": "Join 10,000+ teams who elevate their content with Nimbus.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-4"
+    },
+    {
+      "text": "Get started",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.inline-flex"
+    },
+    {
+      "text": "Nimbus",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.font-bold"
+    },
+    {
+      "text": "Built with Next.js and Tailwind CSS.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.mt-2"
+    },
+    {
+      "text": "Product",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.font-semibold"
+    },
+    {
+      "text": "Features",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Pricing",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Changelog",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Company",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.font-semibold"
+    },
+    {
+      "text": "About",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Privacy",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Terms",
+      "tag": "a",
+      "role": "link",
+      "selector": "a.footer-link"
+    },
+    {
+      "text": "Stay in the loop",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.font-semibold"
+    },
+    {
+      "text": "Subscribe",
+      "tag": "button",
+      "role": "button",
+      "selector": "button.px-3"
+    },
+    {
+      "text": "© 2026 Nimbus Inc. All rights reserved.",
+      "tag": "p",
+      "role": "text",
+      "selector": "p.container"
+    }
+  ]
+}

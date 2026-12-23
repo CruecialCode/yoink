@@ -1,0 +1,7 @@
+{
+  "name": "toast-timer-resumed",
+  "viewport": "desktop",
+  "value": {
+    "dismissedAfterResume": true
+  }
+}

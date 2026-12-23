@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Workflow"
+  short_description: "Find the decision behind a working process"
+  default_prompt: "Use $yoink-workflow to recover how the team chooses the next step and try the rule on a new case."
+  brand_color: "#FF4E13"

@@ -1,0 +1,17 @@
+{
+  "name": "yoink",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Clone software: research, taste, build, capture, parity ledger, layered clone.",
+  "license": "MIT",
+  "bin": {
+    "yoink": "scripts/yoink.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

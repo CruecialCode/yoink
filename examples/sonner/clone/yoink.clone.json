@@ -1,0 +1,17 @@
+{
+  "stack": "react",
+  "run": "../",
+  "slug": "sonner",
+  "layers": {
+    "tokens": "tokens",
+    "components": "components",
+    "copy": "copy",
+    "assets": "assets",
+    "behavior": "behavior",
+    "screens": "screens"
+  },
+  "names_forbidden": [
+    "emilkowal",
+    "sonner"
+  ]
+}

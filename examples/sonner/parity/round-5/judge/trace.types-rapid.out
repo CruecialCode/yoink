@@ -1,0 +1,44 @@
+
+#### types-rapid (desktop)
+  clone vs clone (noise):
+    click Default          n=  5 count≠ 0  l:0 t:0.63@96 w:0 h:0 o:0.01 ko:0
+      END source ["Event has been|1060,854.14,356x53.5|o0.41|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)"]
+    click Description      n=  6 count≠ 0  l:0.21 t:1.77@129 w:0.43 h:0.41 o:0.03 ko:0.03
+      END source ["Event has been|1060,845.91,356x73.69|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,823.72,347.16x60.2|o0.87|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,845.89,356x73.69|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,823.71,347.16x60.2|o0.87|nb0|rgb(255, 255, 255)"]
+    click Success          n=  6 count≠ 0  l:0.08 t:0.4 w:0.18 h:0.17 o:0.01 ko:0.01
+      END source ["Event has been|1060,854.13,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,821,347.16x63.8|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,810.32,333.15x51.88|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,854.15,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,821,347.16x63.81|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,810.33,333.16x51.88|o1|nb0|rgb(255, 255, 255)"]
+    click Info             n=  7 count≠ 0  l:0.08 t:0.29 w:0.14 h:0.12 o:0.01 ko:0.01
+      END source ["Be at the area|1060,854.14,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,829.76,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,809.8,333.16x52.45|o1|nb0|rgb(255, 255, 255)","Event has been|1079.52,797.17,316.97x47.63|o0.5|nb0|rgb(255, 255, 255)"]
+      END clone  ["Be at the area|1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,809.81,333.16x52.45|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.18,316.98x47.64|o0.5|nb0|rgb(255, 255, 255)"]
+    click Warning          n=  6 count≠ 0  l:0.21 t:0.66@81 w:0.41 h:0.08 o:0.01 ko:0.01
+      END source ["Event start ti|1060,854.15,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Be at the area|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,812,333.16x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.11,316.98x47.71|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.07,783.6,299.86x45.06|o0.1|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event start ti|1060,854.14,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Be at the area|1064.42,829.76,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,812,333.16x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.52,797.1,316.97x47.7|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.08,783.59,299.85x45.06|o0.1|nb0|rgb(255, 255, 255)"]
+    click Error            n=  6 count≠ 0  l:0.26 t:0.8@82 w:0.5 h:0.08 o:0.02 ko:0.01
+      END source ["Event has not |1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event start ti|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Be at the area|1071.42,812.01,333.17x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.18,316.98x47.64|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.07,783.6,299.86x45.06|o0.1|nb0|rgb(255, 255, 255)","Event has been|1096.82,770.55,282.35x42.43|o0|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has not |1060,854.14,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event start ti|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Be at the area|1071.42,812,333.16x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.18,316.98x47.64|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.07,783.6,299.86x45.06|o0.1|nb0|rgb(255, 255, 255)","Event has been|1096.83,770.55,282.35x42.43|o0|nb0|rgb(255, 255, 255)"]
+    click Action           n= 53 count≠ 0  l:0.2 t:0.77@128 w:0.39 h:0.02 o:0.01 ko:0.01
+    hover 1238,838         n= 48 count≠ 0  l:0.63@131 t:4.2@131 w:1.29@131 h:0.35 o:0 ko:0.01
+    hover 700,450          n=304 count≠ 0  l:0.67@113 t:4.44@113 w:1.36@113 h:2.16@3113 o:0.03 ko:0.01
+  source vs clone:
+    click Default          n=  5 count≠ 0  l:0 t:0.32 w:0 h:0 o:0.01 ko:0
+      END source ["Event has been|1060,854.13,356x53.5|o0.41|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)"]
+    click Description      n=  6 count≠ 0  l:0.2 t:1.54@112 w:0.41 h:0.35 o:0.02 ko:0.02
+      END source ["Event has been|1060,845.93,356x73.69|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,823.73,347.16x60.2|o0.87|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,845.89,356x73.69|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,823.71,347.16x60.2|o0.87|nb0|rgb(255, 255, 255)"]
+    click Success          n=  6 count≠ 0  l:0.1 t:0.41 w:0.21 h:0.2 o:0.01 ko:0.01
+      END source ["Event has been|1060,854.15,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,821,347.16x63.81|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,810.34,333.16x51.88|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|1060,854.15,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,821,347.16x63.81|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,810.33,333.16x51.88|o1|nb0|rgb(255, 255, 255)"]
+    click Info             n=  6 count≠ 0  l:0.21 t:0.77@98 w:0.42 h:0.17 o:0.01 ko:0.01
+      END source ["Be at the area|1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,809.82,333.17x52.45|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.18,316.98x47.64|o0.5|nb0|rgb(255, 255, 255)"]
+      END clone  ["Be at the area|1060,854.16,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Event has been|1064.42,829.77,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,809.81,333.16x52.45|o1|nb0|rgb(255, 255, 255)","Event has been|1079.51,797.18,316.98x47.64|o0.5|nb0|rgb(255, 255, 255)"]
+    click Warning          n=  6 count≠ 0  l:0.11 t:0.33 w:0.23 h:0.07 o:0.01 ko:0.01
+      END source ["Event start ti|1060,854.13,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Be at the area|1064.42,829.76,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,811.99,333.16x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.52,797.1,316.97x47.7|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.07,783.59,299.85x45.06|o0.1|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event start ti|1060,854.14,356x53.5|o0.41|nb0|rgb(255, 255, 255)","Be at the area|1064.42,829.76,347.16x52.17|o0.87|nb0|rgb(255, 255, 255)","Event has been|1071.42,812,333.16x50.07|o1|nb0|rgb(255, 255, 255)","Event has been|1079.52,797.1,316.97x47.7|o0.5|nb0|rgb(255, 255, 255)","Event has been|1088.08,783.59,299.85x45.06|o0.1|nb0|rgb(255, 255, 255)"]
+    click Error            n=  6 count≠ 0  l:0.17 t:0.59 w:0.35 h:0.05 o:0.01 ko:0.01
+    click Action           n= 53 count≠ 0  l:0.22 t:0.93@116 w:0.45 h:0.04 o:0.02 ko:0.02
+    hover 1238,838         n= 49 count≠ 0  l:0.37 t:2.42@34 w:0.74@34 h:0.18 o:0 ko:0.01
+    hover 700,450          n=304 count≠ 0  l:0.87@2401 t:4.86@118 w:1.75@2401 h:3.56@3100 o:0.02 ko:0.01

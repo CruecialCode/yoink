@@ -1,0 +1,48 @@
+# Places to re-check for new tells. `Y slop refresh` fetches each one.
+# Every URL here was fetched and read on 2026-12-10.
+sources:
+  - url: https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+    kind: repo
+    note: "Numbered lint gates for machine tells in three tiers (Floor, Reflex, Finish); revised often, retired numbers are listed"
+  - url: https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+    kind: repo
+    note: "Anthropic's design skill; names the clusters generated design currently falls into and is rewritten as the defaults shift"
+  - url: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+    kind: wiki
+    note: "Field guide to AI writing tells with words to watch by model era; moves fading tells to a historical section"
+  - url: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style
+    kind: wiki
+    note: "Style subpage with examples for title case, boldface, inline-header lists and emoji"
+  - url: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+    kind: repo
+    note: "LLM UI Smells: eight named smells with causes and fixes, plus a comment thread where readers add more"
+  - url: https://impeccable.style/slop/
+    kind: article
+    note: "Living catalogue of 68 tells behind a detector, grouped by area, with per-model whole-site looks"
+  - url: https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/copy-tells.md
+    kind: repo
+    note: "Dated list of copy tells by model generation, including the habits that over-correction breeds"
+  - url: https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+    kind: repo
+    note: "Ban list for app and dashboard UI defaults: panels, pills, eyebrows, KPI grids, decorative copy"
+  - url: https://dashremover.com/blog/ai-writing-tells.md
+    kind: article
+    note: "Machine-readable list of words, phrases, punctuation and structural writing tells, with an update date"
+  - url: https://www.sailop.com/blog/ai-slop-encyclopedia
+    kind: article
+    note: "87 patterns across colour, type, layout, animation, components, structure and spacing, with class names; vendor blog, read critically"
+  - url: https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+    kind: article
+    note: "15 tells with a root cause for each (which Tailwind or shadcn default it comes from); updated as vendor guidance changes"
+  - url: https://falia.co/en/insights/web-design/spot-ai-built-website/
+    kind: article
+    note: "Tracks which tells each model vendor documents and how they change between versions"
+  - url: https://www.adriankrebs.ch/blog/design-slop/
+    kind: article
+    note: "The 16-pattern rubric designers gave for scoring 1,590 Show HN pages; links to the scanner and its source"
+  - url: https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+    kind: article
+    note: "OpenAI's frontend guide and skill; its hard rules list the defaults the vendor tells its own model to avoid"
+  - url: https://news.ycombinator.com/item?id=48504912
+    kind: forum
+    note: "Discussion thread where builders say what reads as slop to them; a pattern for finding similar threads"

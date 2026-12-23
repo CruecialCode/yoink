@@ -1,0 +1,14 @@
+
+#### swipe-during-enter (desktop)
+  clone vs clone (noise):
+    click Render a toast   n=  9 count≠ 0  l:0 t:1@150 w:0 h:0 o:0.01 ko:0
+    down                   n=  9 count≠ 0  l:0 t:1.16@134 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 52 count≠ 0  l:0 t:9.29@15 w:0 h:0 o:0.12 ko:0
+  source vs clone:
+    click Render a toast   n=  9 count≠ 0  l:0 t:0.38 w:0 h:0 o:0.01 ko:0
+      END source ["SonnerAn opini|1060,828.45,356x73.69|o0.65|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,828.43,356x73.69|o0.65|nb0|rgb(255, 255, 255)"]
+    down                   n= 10 count≠ 0  l:0 t:0.98@18 w:0 h:0 o:0 ko:0
+    held                   n=  5 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 52 count≠ 0  l:0 t:1.02@34 w:0 h:0 o:0.02 ko:0

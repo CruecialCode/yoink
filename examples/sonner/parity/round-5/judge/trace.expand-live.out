@@ -1,0 +1,20 @@
+
+#### expand-live (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 12 count≠ 0  l:0 t:0.64@165 w:0 h:0 o:0.01 ko:0
+      END source ["SonnerAn opini|1060,816.87,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.86,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 12 count≠ 0  l:0.17 t:1.57@135 w:0.34 h:0.07 o:0.02 ko:0.02
+    click Render a toast   n= 41 count≠ 0  l:0.12 t:0.89@114 w:0.25 h:0.05 o:0.02 ko:0.02
+    click Expand           n= 78 count≠ 0  l:0.81@80 t:10.91@80 w:1.63@80 h:0.34 o:0.04 ko:0.05
+    click Default          n= 76 count≠ 0  l:0.84@97 t:5.06@97 w:1.68@97 h:0.35 o:0.02 ko:0.02
+  source vs clone:
+    click Render a toast   n= 12 count≠ 0  l:0 t:1.13@112 w:0 h:0 o:0.02 ko:0
+      END source ["SonnerAn opini|1060,816.89,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.86,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 12 count≠ 0  l:0.14 t:1.14@113 w:0.28 h:0.06 o:0.01 ko:0.01
+      END source ["SonnerAn opini|1060,816.87,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.04x70.59|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.87,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.03x70.59|o1|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 41 count≠ 0  l:0.25 t:1.89@112 w:0.52 h:0.11 o:0.02 ko:0.02
+    click Expand           n= 78 count≠ 0  l:0.83@96 t:11.13@96 w:1.66@96 h:0.35 o:0.04 ko:0.05
+    click Default          n= 76 count≠ 0  l:0.31 t:1.85@94 w:0.62@94 h:0.13 o:0.01 ko:0.01

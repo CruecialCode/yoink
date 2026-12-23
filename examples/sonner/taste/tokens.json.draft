@@ -1,0 +1,231 @@
+{
+  "color": {
+    "ground": {
+      "value": "#ffffff",
+      "role": "page background",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.ground_shares[0]"
+    },
+    "ink": {
+      "value": "#171717",
+      "role": "primary text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.text[0]"
+    },
+    "ink-soft": {
+      "value": "#8f8f8f",
+      "role": "secondary text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.text[1]"
+    },
+    "line": {
+      "value": "#f3f3f3",
+      "role": "borders and dividers",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.border[0]"
+    },
+    "surface": {
+      "value": "#fcfcfc",
+      "role": "raised surface",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.fill[0]"
+    },
+    "surface-2": {
+      "value": "#f3f3f3",
+      "role": "surface, level 2",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.fill[2]"
+    },
+    "surface-3": {
+      "value": "#171717",
+      "role": "surface, level 3",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#color.fill[3]"
+    }
+  },
+  "font": {
+    "mono": {
+      "value": "Mono, ui-monospace, monospace",
+      "role": "code and figures",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#fonts.families[0]",
+      "swap": null
+    },
+    "sans": {
+      "value": "Inter, system-ui, sans-serif",
+      "role": "interface text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#fonts.families[1]",
+      "swap": null
+    }
+  },
+  "type": {
+    "display": {
+      "value": {
+        "size": "48px",
+        "line": "25px",
+        "weight": 700,
+        "tracking": "0"
+      },
+      "role": "display text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#type[16]"
+    },
+    "display-2": {
+      "value": {
+        "size": "17px",
+        "line": "25px",
+        "weight": 400,
+        "tracking": "0"
+      },
+      "role": "display text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#type[15]"
+    },
+    "title": {
+      "value": {
+        "size": "16px",
+        "line": "24px",
+        "weight": 500,
+        "tracking": "0"
+      },
+      "role": "title text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#type[4]"
+    },
+    "heading": {
+      "value": {
+        "size": "14px",
+        "line": "20px",
+        "weight": 500,
+        "tracking": "0"
+      },
+      "role": "heading text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#type[9]"
+    },
+    "body": {
+      "value": {
+        "size": "13px",
+        "line": "18.2px",
+        "weight": 400,
+        "tracking": "0"
+      },
+      "role": "body text",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#type[0]"
+    }
+  },
+  "radius": {
+    "control": {
+      "value": "5px",
+      "role": "buttons and inputs",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#radius[1]"
+    },
+    "panel": {
+      "value": "6px",
+      "role": "cards and panels",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#radius[0]"
+    },
+    "panel-2": {
+      "value": "8px",
+      "role": "cards and panels",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#radius[2]"
+    },
+    "pill": {
+      "value": "9999px",
+      "role": "fully rounded",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#radius[3]"
+    }
+  },
+  "space": {
+    "unit": {
+      "value": "4px",
+      "role": "base spacing unit",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.unit"
+    },
+    "step-1": {
+      "value": "4px",
+      "role": "spacing step 1",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[5]"
+    },
+    "step-2": {
+      "value": "6px",
+      "role": "spacing step 2",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[17]"
+    },
+    "step-3": {
+      "value": "8px",
+      "role": "spacing step 3",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[1]"
+    },
+    "step-4": {
+      "value": "12px",
+      "role": "spacing step 4",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[0]"
+    },
+    "step-5": {
+      "value": "16px",
+      "role": "spacing step 5",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[2]"
+    },
+    "step-6": {
+      "value": "20px",
+      "role": "spacing step 6",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[13]"
+    },
+    "step-7": {
+      "value": "30px",
+      "role": "spacing step 7",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[8]"
+    },
+    "step-8": {
+      "value": "384px",
+      "role": "spacing step 8",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#space.values[9]"
+    }
+  },
+  "border": {},
+  "shadow": {
+    "raised": {
+      "value": "rgba(0, 0, 0, 0.1) 0px 4px 12px 0px",
+      "role": "raised surfaces",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#shadow[0]"
+    }
+  },
+  "motion": {
+    "fast": {
+      "value": {
+        "duration": "150ms",
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      "role": "fast transitions",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#transition[3]"
+    },
+    "slow": {
+      "value": {
+        "duration": "200ms",
+        "easing": "ease"
+      },
+      "role": "slow transitions",
+      "how": "measured",
+      "evidence": "taste/measure/digest.json#transition[0]"
+    }
+  },
+  "sound": {}
+}

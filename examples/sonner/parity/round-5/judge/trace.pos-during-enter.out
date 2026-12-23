@@ -1,0 +1,12 @@
+
+#### pos-during-enter (desktop)
+  clone vs clone (noise):
+    click Render a toast   n=  6 count≠ 0  l:0 t:0.34 w:0 h:0 o:0 ko:0
+      END source ["SonnerAn opini|1060,852.85,356x73.69|o0.31|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,852.83,356x73.69|o0.31|nb0|rgb(255, 255, 255)"]
+    click bottom-left      n= 92 count≠ 0  l:0 t:0.49 w:0 h:0 o:0.01 ko:0.01
+  source vs clone:
+    click Render a toast   n=  4 count≠ 0  l:0 t:0.2 w:0 h:0 o:0 ko:0
+      END source ["SonnerAn opini|1060,852.84,356x73.69|o0.31|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,852.83,356x73.69|o0.31|nb0|rgb(255, 255, 255)"]
+    click bottom-left      n= 93 count≠ 0  l:0 t:0.29 w:0 h:0 o:0 ko:0

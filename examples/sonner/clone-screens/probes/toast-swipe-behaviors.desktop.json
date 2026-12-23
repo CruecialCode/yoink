@@ -1,0 +1,8 @@
+{
+  "name": "toast-swipe-behaviors",
+  "viewport": "desktop",
+  "value": {
+    "dampedUpY": -13.3,
+    "isDamped": true
+  }
+}

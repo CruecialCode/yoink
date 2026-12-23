@@ -1,0 +1,60 @@
+home.cta-hover.desktop no band over 2/255
+home.default.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-718 x581-696 n=71 max=58 over2=69
+home.default.phone y1416-1436 x270-609 n=417 max=58 over2=390
+home.first-focus.desktop no band over 2/255
+home.full.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-718 x581-696 n=71 max=58 over2=69
+home.full.phone y1416-1436 x270-609 n=417 max=58 over2=390
+home.github-hover.desktop no band over 2/255
+home.install-copied.desktop no band over 2/255
+home.reduced-motion.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-718 x581-696 n=71 max=58 over2=69
+toast.close-button.desktop y14-25 x539-880 n=565 max=217 over2=547 | y892-899 x400-423 n=142 max=7 over2=64
+toast.close-button.phone no band over 2/255
+toast.expand-prop.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.expand-prop.phone no band over 2/255
+toast.headless.desktop y14-25 x539-880 n=565 max=217 over2=547 | y416-423 x652-657 n=41 max=58 over2=36
+toast.headless.phone no band over 2/255
+toast.hero-default.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-718 x581-696 n=71 max=58 over2=69
+toast.hero-default.phone y1416-1436 x270-609 n=417 max=58 over2=390
+toast.pos-bottom-center.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.pos-bottom-center.phone no band over 2/255
+toast.pos-bottom-left.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.pos-bottom-left.phone no band over 2/255
+toast.pos-bottom-right.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.pos-bottom-right.phone no band over 2/255
+toast.pos-top-center.desktop y14-24 x539-880 n=493 max=214 over2=478
+toast.pos-top-center.phone no band over 2/255
+toast.pos-top-left.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.pos-top-left.phone no band over 2/255
+toast.pos-top-right.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.pos-top-right.phone no band over 2/255
+toast.rich-error.desktop y14-25 x539-880 n=565 max=217 over2=547 | y841-879 x400-1415 n=977 max=10 over2=311
+toast.rich-error.phone no band over 2/255
+toast.rich-info.desktop y14-25 x539-880 n=565 max=217 over2=547 | y844-879 x400-1415 n=930 max=10 over2=311
+toast.rich-info.phone y1641-1683 x32-747 n=1190 max=8 over2=714
+toast.rich-success.desktop y14-25 x539-880 n=565 max=217 over2=547 | y845-879 x400-1415 n=600 max=10 over2=311
+toast.rich-success.phone no band over 2/255
+toast.rich-warning.desktop y14-25 x539-880 n=565 max=217 over2=547 | y844-879 x400-1415 n=862 max=10 over2=311
+toast.rich-warning.phone y1648-1683 x32-743 n=1170 max=8 over2=714
+toast.stack-collapsed.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-718 x581-696 n=71 max=58 over2=69
+toast.stack-collapsed.phone y1416-1436 x270-609 n=417 max=58 over2=390
+toast.stack-expanded.desktop y14-25 x539-880 n=565 max=217 over2=547 | y711-720 x581-1415 n=77 max=58 over2=69
+toast.type-action.desktop y14-25 x539-880 n=565 max=217 over2=547 | y279-290 x653-697 n=75 max=36 over2=69
+toast.type-action.phone y700-725 x411-559 n=258 max=58 over2=237
+toast.type-custom.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-custom.phone no band over 2/255
+toast.type-default.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-default.phone no band over 2/255
+toast.type-description.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-description.phone no band over 2/255
+toast.type-error.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-error.phone no band over 2/255
+toast.type-info.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-info.phone no band over 2/255
+toast.type-promise-loading.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-promise-loading.phone no band over 2/255
+toast.type-promise-success.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-promise-success.phone no band over 2/255
+toast.type-success.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-success.phone no band over 2/255
+toast.type-warning.desktop y14-25 x539-880 n=565 max=217 over2=547
+toast.type-warning.phone no band over 2/255

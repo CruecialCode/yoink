@@ -1,0 +1,96 @@
+{
+ "links": {
+  "source": [
+   {
+    "text": "Enrollment for AI for UI is open, 3 days",
+    "href": "https://aiforui.dev/?utm_source=sonner&utm_medium=banner&utm_campaign=dec2026",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "GitHub",
+    "href": "https://github.com/emilkowalski/sonner",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Documentation",
+    "href": "/getting-started",
+    "target": null,
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Check out my animations course",
+    "href": "https://animations.dev/",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Emil Kowalski",
+    "href": "https://emilkowal.ski/",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "img": true,
+    "alt": "Emil's profile picture",
+    "loading": "lazy",
+    "w": "24",
+    "h": "24",
+    "nat": "0x0",
+    "shown": "24x24"
+   }
+  ],
+  "clone": [
+   {
+    "text": "Enrollment for AI for UI is open, 3 days",
+    "href": "https://aiforui.dev/?utm_source=sonner&utm_medium=banner&utm_campaign=dec2026",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "GitHub",
+    "href": "https://github.com/emilkowalski/sonner",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Documentation",
+    "href": "/getting-started",
+    "target": null,
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Check out my animations course",
+    "href": "https://animations.dev/",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "text": "Emil Kowalski",
+    "href": "https://emilkowal.ski/",
+    "target": "_blank",
+    "cursor": "pointer",
+    "title": null
+   },
+   {
+    "img": true,
+    "alt": "Emil's profile picture",
+    "loading": null,
+    "w": "24",
+    "h": "24",
+    "nat": "400x400",
+    "shown": "24x24"
+   }
+  ]
+ }
+}

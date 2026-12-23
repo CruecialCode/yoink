@@ -1,0 +1,2268 @@
+{
+  "ruled_by": "Gemini 4 Neon",
+  "items": [
+    {
+      "id": "token-color-ground",
+      "kind": "token",
+      "subject": "color.ground #ffffff",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.ground_shares[0]",
+          "note": "98.1% pure white page ground framing the monochrome demo"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface",
+      "kind": "token",
+      "subject": "color.surface #fcfcfc",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.fill[0]",
+          "note": "#fcfcfc off-white used consistently on controls, code blocks, and footer"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface-hover",
+      "kind": "token",
+      "subject": "color.surface-hover #f8f8f8",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#gradient[0]",
+          "note": "Subtle #f8f8f8-to-#fcfcfc 16px bottom gradient across all code blocks"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface-active",
+      "kind": "token",
+      "subject": "color.surface-active #f3f3f3",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface-code",
+      "kind": "token",
+      "subject": "color.surface-code #ededed",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface-sheen",
+      "kind": "token",
+      "subject": "color.surface-sheen #f0f0f0",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#gradient[1]",
+          "note": "156deg #fff to #f0f0f0 diagonal gradient on secondary hero button"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-surface-sheen-hover",
+      "kind": "token",
+      "subject": "color.surface-sheen-hover #e8e8e8",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#.hero_button__qYlMs:after",
+          "note": "16-stop eased #e8e8e8 sheen rising on hover"
+        },
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#.hero_button__qYlMs:after",
+          "note": "Hand-tuned 16-stop easing gradient pseudo-element"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink",
+      "kind": "token",
+      "subject": "color.ink #171717",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.text[0]",
+          "note": "Near-black #171717 primary text and single dark CTA across entire page; never #000000 on copy"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-banner",
+      "kind": "token",
+      "subject": "color.ink-banner #18181b",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-hover",
+      "kind": "token",
+      "subject": "color.ink-hover #282828",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/hover/index.json#controls[2]",
+          "note": "Softens #171717 primary CTA to #282828 on hover"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-description",
+      "kind": "token",
+      "subject": "color.ink-description #3f3f3f",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-muted",
+      "kind": "token",
+      "subject": "color.ink-muted #6f6f6f",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.text[2]",
+          "note": "Monochrome #6f6f6f used for Documentation link and syntax keywords"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-subtle",
+      "kind": "token",
+      "subject": "color.ink-subtle #8f8f8f",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.text[1]",
+          "note": "Monochrome #8f8f8f used for syntax punctuation across all code blocks"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-underline",
+      "kind": "token",
+      "subject": "color.ink-underline #858585",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-ink-on-dark",
+      "kind": "token",
+      "subject": "color.ink-on-dark #fcfcfc",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#color.text[4]",
+          "note": "Soft #fcfcfc text on #171717 CTA instead of harsh #ffffff"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-line",
+      "kind": "token",
+      "subject": "color.line #f3f3f3",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color.border[0]",
+          "note": "1px #f3f3f3 hairlines across 31 controls, code blocks, hero cards, and footer"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-line-control",
+      "kind": "token",
+      "subject": "color.line-control #ededed",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-sonner-toast]",
+          "note": "1px #ededed border framing every notification card and hovered button"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-line-banner",
+      "kind": "token",
+      "subject": "color.line-banner #ebebeb",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-line-active",
+      "kind": "token",
+      "subject": "color.line-active #dbdbdb",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-line-close-hover",
+      "kind": "token",
+      "subject": "color.line-close-hover #e8e8e8",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-cancel-bg",
+      "kind": "token",
+      "subject": "color.cancel-bg rgba(0, 0, 0, 0.08)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-banner-close-hover",
+      "kind": "token",
+      "subject": "color.banner-close-hover #f4f4f5",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-success-bg",
+      "kind": "token",
+      "subject": "color.success-bg #ecfdf3",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-success-border",
+      "kind": "token",
+      "subject": "color.success-border #bffcd9",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-success-ink",
+      "kind": "token",
+      "subject": "color.success-ink #008a2e",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-info-bg",
+      "kind": "token",
+      "subject": "color.info-bg #f0f8ff",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-info-border",
+      "kind": "token",
+      "subject": "color.info-border #dde7fd",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-info-ink",
+      "kind": "token",
+      "subject": "color.info-ink #0973dc",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-warning-bg",
+      "kind": "token",
+      "subject": "color.warning-bg #fffcf0",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-warning-border",
+      "kind": "token",
+      "subject": "color.warning-border #fbeeb1",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-warning-ink",
+      "kind": "token",
+      "subject": "color.warning-ink #dc7609",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-error-bg",
+      "kind": "token",
+      "subject": "color.error-bg #fff0f0",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-error-border",
+      "kind": "token",
+      "subject": "color.error-border #ffe0e1",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-color-error-ink",
+      "kind": "token",
+      "subject": "color.error-ink #e60000",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Calibrated HSL pastel/border/ink semantic triad for opt-in richColors notifications"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-rich-colors=true]",
+          "note": "Applied symmetrically across success, info, warning, and error states"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-font-sans",
+      "kind": "token",
+      "subject": "font.sans Inter, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-s…",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-font-mono",
+      "kind": "token",
+      "subject": "font.mono Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "costly",
+          "ref": "taste/measure/assets.json",
+          "note": "Custom self-hosted Mono woff2 bundled specifically for install and code snippets"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#fonts.families[0]",
+          "note": "Used across all inline code and interactive code previews"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-display",
+      "kind": "token",
+      "subject": "type.display size 48px, line 25px, weight 700, tracking 0",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#type[16]",
+          "note": "48px bold title overlapping the masked 3-card hero toast stack with -20px top margin"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-lead",
+      "kind": "token",
+      "subject": "type.lead size 17px, line 25px, weight 400, tracking 0",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#type[15]",
+          "note": "Off-scale 17px subtitle directly below 48px hero title"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-section-heading",
+      "kind": "token",
+      "subject": "type.section-heading size 16px, line 24px, weight 500, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-body",
+      "kind": "token",
+      "subject": "type.body size 16px, line 25px, weight 400, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-banner",
+      "kind": "token",
+      "subject": "type.banner size 14px, line 20px, weight 500, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-cta",
+      "kind": "token",
+      "subject": "type.cta size 13px, line 19.5px, weight 600, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-control",
+      "kind": "token",
+      "subject": "type.control size 13px, line 19.5px, weight 500, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-code",
+      "kind": "token",
+      "subject": "type.code size 13px, line 18.2px, weight 400, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-type-action",
+      "kind": "token",
+      "subject": "type.action size 12px, line 16px, weight 500, tracking 0",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-radius-action",
+      "kind": "token",
+      "subject": "radius.action 4px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-radius-copy",
+      "kind": "token",
+      "subject": "radius.copy 5px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-radius-control",
+      "kind": "token",
+      "subject": "radius.control 6px",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#radius[0]",
+          "note": "6px radius applied uniformly to 35 buttons, code blocks, and hero stack cards"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-radius-card",
+      "kind": "token",
+      "subject": "radius.card 8px",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#--border-radius",
+          "note": "8px radius on every styled notification card"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-radius-round",
+      "kind": "token",
+      "subject": "radius.round 9999px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-unit",
+      "kind": "token",
+      "subject": "space.unit 4px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-xxs",
+      "kind": "token",
+      "subject": "space.xxs 2px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-xs",
+      "kind": "token",
+      "subject": "space.xs 4px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-sm",
+      "kind": "token",
+      "subject": "space.sm 6px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-md",
+      "kind": "token",
+      "subject": "space.md 8px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-lg",
+      "kind": "token",
+      "subject": "space.lg 12px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-stack-gap",
+      "kind": "token",
+      "subject": "space.stack-gap 14px",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "team.md",
+          "note": "14px stack gap off the 4px page grid"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Explicit vertical step in Building a toast component"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-xl",
+      "kind": "token",
+      "subject": "space.xl 16px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-2xl",
+      "kind": "token",
+      "subject": "space.2xl 20px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-cta-x",
+      "kind": "token",
+      "subject": "space.cta-x 30px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-edge",
+      "kind": "token",
+      "subject": "space.edge 24px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-section",
+      "kind": "token",
+      "subject": "space.section 56px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-hero-to-content",
+      "kind": "token",
+      "subject": "space.hero-to-content 96px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-page-top",
+      "kind": "token",
+      "subject": "space.page-top 100px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-space-footer-top",
+      "kind": "token",
+      "subject": "space.footer-top 164px",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-border-hairline",
+      "kind": "token",
+      "subject": "border.hairline 1px solid #f3f3f3",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#border[0]",
+          "note": "1px solid #f3f3f3 used across 31 elements"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-border-control",
+      "kind": "token",
+      "subject": "border.control 1px solid #ededed",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-sonner-toast]",
+          "note": "1px solid #ededed border on notification cards"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-border-banner",
+      "kind": "token",
+      "subject": "border.banner 1px solid #ebebeb",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-border-active",
+      "kind": "token",
+      "subject": "border.active 1px solid #dbdbdb",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-card",
+      "kind": "token",
+      "subject": "shadow.card 0px 4px 12px rgba(0, 0, 0, 0.1)",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#shadow[0]",
+          "note": "0 4px 12px rgba(0,0,0,0.1) elevation shared by live toasts and decorative hero stack"
+        },
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-beautiful-defaults-feel",
+          "note": "Users praise default toast look and polish"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-primary-ring",
+      "kind": "token",
+      "subject": "shadow.primary-ring 0px 0px 0px 1px #171717",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#shadow[1]",
+          "note": "1px #171717 box-shadow ring matches height with shadowed secondary CTA"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-button",
+      "kind": "token",
+      "subject": "shadow.button 0px 0px 0px 1px rgba(0, 0, 0, 0.06), 0px 1px 0px 0px rgba(0, 0, 0, 0.08), 0px 2…",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#shadow[2]",
+          "note": "Hand-crafted 5-layer elevation shadow on GitHub CTA"
+        },
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#.hero_button__qYlMs",
+          "note": "5 calibrated rgba layers for physical keycap feel"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-button-focus",
+      "kind": "token",
+      "subject": "shadow.button-focus 0px 0px 0px 1px rgba(0, 0, 0, 0.06), 0px 1px 0px 0px rgba(0, 0, 0, 0.08), 0px 2…",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/hover/index.json#controls[2]",
+          "note": "Preserves 5-layer button shadow while adding a 2px rgba(0,0,0,0.15) focus ring"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-card-focus",
+      "kind": "token",
+      "subject": "shadow.card-focus 0px 4px 12px rgba(0, 0, 0, 0.1), 0px 0px 0px 2px rgba(0, 0, 0, 0.2)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-shadow-action-focus",
+      "kind": "token",
+      "subject": "shadow.action-focus 0px 0px 0px 2px rgba(0, 0, 0, 0.4)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-enter",
+      "kind": "token",
+      "subject": "motion.enter duration 400ms, easing ease",
+      "class": "human-signal",
+      "soul": "soul-interruptible-ease",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Emil explicitly defends 400ms ease as slightly slower and more elegant than ease-out"
+        },
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-sonner-toast]",
+          "note": "transition: transform .4s, opacity .4s, height .4s"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-exit-swipe",
+      "kind": "token",
+      "subject": "motion.exit-swipe duration 200ms, easing ease-out",
+      "class": "human-signal",
+      "soul": "soul-interruptible-ease",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-swipe-out=true]",
+          "note": "200ms ease-out swipe exit—half the 400ms enter duration"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Spatial consistency with swipe-to-dismiss gesture"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-exit-back",
+      "kind": "token",
+      "subject": "motion.exit-back duration 500ms, easing ease",
+      "class": "human-signal",
+      "soul": "soul-interruptible-ease",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-removed=true][data-front=false]",
+          "note": "500ms transform / 200ms opacity transition for collapsed back card exit"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-control",
+      "kind": "token",
+      "subject": "motion.control duration 200ms, easing ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-fast",
+      "kind": "token",
+      "subject": "motion.fast duration 150ms, easing cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-icon-fade",
+      "kind": "token",
+      "subject": "motion.icon-fade duration 300ms, easing ease",
+      "class": "human-signal",
+      "soul": "soul-promise-and-dx",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#sonner-fade-in",
+          "note": "300ms ease scale(0.8)->1 icon reveal on promise resolve"
+        },
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-simple-api-and-promise",
+          "note": "Users specifically notice the subtle spinner-to-checkmark transition"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-spinner",
+      "kind": "token",
+      "subject": "motion.spinner duration 1200ms, easing linear",
+      "class": "human-signal",
+      "soul": "soul-promise-and-dx",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#.sonner-loading-bar",
+          "note": "12-bar iOS-style radial CSS spinner with -0.1s staggered 1.2s cycle"
+        },
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#.sonner-loading-bar",
+          "note": "12 individually rotated and delayed bars instead of a generic rotating ring"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "token-motion-close-fade",
+      "kind": "token",
+      "subject": "motion.close-fade duration 100ms, easing ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-1",
+      "kind": "rule",
+      "subject": "Monochrome page: #ffffff ground (98.1% share), #fcfcfc controls, #171717 ink (never #000000), 1px #f3f3f3 hairlines",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#color",
+          "note": "Monochrome palette across entire homepage"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Cohesive page design matching the toast library vibe"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-2",
+      "kind": "rule",
+      "subject": "Compact single column capped at 672px with 56px section gaps, 96px hero-to-body gap, and 16px side padding",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#width",
+          "note": "672px single-column layout throughout"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-3",
+      "kind": "rule",
+      "subject": "Five text sizes only on the page (48/25 bold hero, 17/25 lead, 16/24 medium h2, 14/20 meta, 13/19.5 controls); none below 13px",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#counts",
+          "note": "5 sizes, min_text_px 13, zero micro-copy"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-4",
+      "kind": "rule",
+      "subject": "Monochrome syntax highlighting using only #171717, #6f6f6f, and #8f8f8f over a subtle #f8f8f8-to-#fcfcfc 16px bottom gradient",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#type",
+          "note": "Monochrome syntax highlighting using only #171717, #6f6f6f, #8f8f8f"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#gradient[0]",
+          "note": "Applied identically across all 5 code blocks"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-5",
+      "kind": "rule",
+      "subject": "Interruptible CSS transitions at 400ms ease for stack enter, collapse, and expand; faster 200ms ease-out for swipe-out exit",
+      "class": "human-signal",
+      "soul": "soul-interruptible-ease",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "CSS transitions at 400ms ease instead of keyframes for interruptibility"
+        },
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#[data-sonner-toast]",
+          "note": "400ms enter vs 200ms swipe-out asymmetry"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-6",
+      "kind": "rule",
+      "subject": "Stacked deck scales back cards by 0.05 per index (1, 0.95, 0.9) at 14px vertical steps and matches the front card height",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "0.05 scale step, 14px offset, and front-toast height matching"
+        },
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-beautiful-defaults-feel",
+          "note": "Signature stacking look praised by users"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-7",
+      "kind": "rule",
+      "subject": "Tactile 6px buttons (8px cards) with 200ms hover transitions, layered 5-stop shadow on secondary CTA, and 0 4px 12px 10% card shadow",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/digest.json#shadow",
+          "note": "5-stop button shadow and 0 4px 12px 10% card shadow"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "rule-8",
+      "kind": "rule",
+      "subject": "Rich-colour accents appear only inside opt-in status notifications (4 soft pastel/ink pairs); zero audio or sound effects",
+      "class": "human-signal",
+      "soul": "soul-silence-and-absence",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/assets.json",
+          "note": "Zero audio assets; rich colours strictly opt-in inside toasts only"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "motion-background-200ms-ease",
+      "kind": "motion",
+      "subject": "transition background 200ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "motion-box-shadow-200ms-ease",
+      "kind": "motion",
+      "subject": "transition box-shadow 200ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "motion-border-color-200ms-ease",
+      "kind": "motion",
+      "subject": "transition border-color 200ms ease",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "motion-all-150ms-cubic-bezier-0-4-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition all 150ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "motion-transform-150ms-cubic-bezier-0-0-0-2-1",
+      "kind": "motion",
+      "subject": "transition transform 150ms cubic-bezier(0, 0, 0.2, 1)",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json",
+          "note": "Standard web UI value or structural spacing/typography/transition default"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "pattern-interaction-celebratory-toast",
+      "kind": "interaction",
+      "subject": "the behaviour: Success",
+      "class": "human-signal",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "catalog",
+          "ref": "intent/slop-candidates.json#interaction-celebratory-toast",
+          "note": "Text matcher hit \"Success\" button and toast.success() snippet"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Interactive demo site built explicitly so developers can trigger every toast type before installing"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/copy.json",
+          "note": "False positive: this is a toast library demonstrating its Success toast API, not celebratory chrome"
+        }
+      ],
+      "slop": "interaction-celebratory-toast",
+      "judge": {
+        "model": "claude-opus-5-5",
+        "class": "human-signal",
+        "confidence": 0.55,
+        "note": "No toast appears in either shot; the buttons that would fire one (Render a toast, Default/Description/Success/…, top-left…bottom-right) exist only to show the toast, and each row sits above a code block that changes to match, so a toast here is the demo itself, not a repeat of what the screen already says.",
+        "agrees": true
+      },
+      "note": "Catalog false positive on a toast library demo page; still sent to blind judge via its catalog judge question."
+    },
+    {
+      "id": "pattern-code-component-drift",
+      "kind": "component",
+      "subject": "the code",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Preliminary ruling pending blind judge inspection of desktop and phone screenshots"
+        }
+      ],
+      "slop": "code-component-drift",
+      "judge": {
+        "model": "claude-opus-5-5",
+        "class": "human-signal",
+        "confidence": 0.6,
+        "note": "The hero has one primary button (solid near-black 'Render a toast') paired with a light 'GitHub' button of the same width, height and radius, plus a plain underlined 'Documentation' link, so there is one recipe with a dark and a light variant, not several near-duplicates.",
+        "agrees": false
+      },
+      "note": "Judge-only catalog check; awaiting blind judge from another model family."
+    },
+    {
+      "id": "pattern-imagery-crude-svg-illustration",
+      "kind": "imagery",
+      "subject": "the imagery",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Preliminary ruling pending blind judge inspection of desktop and phone screenshots"
+        }
+      ],
+      "slop": "imagery-crude-svg-illustration",
+      "judge": {
+        "model": "claude-opus-5-5",
+        "class": "human-signal",
+        "confidence": 0.7,
+        "note": "The only visual is three faint white rounded rectangles with soft shadows stacked behind the 'Sonner' title; they are primitive shapes, but they copy the product's own stacked-toast look, so they tie to the product rather than filling space.",
+        "agrees": false
+      },
+      "note": "Judge-only catalog check; awaiting blind judge from another model family."
+    },
+    {
+      "id": "pattern-layout-hero-misses-screen",
+      "kind": "layout",
+      "subject": "the layout",
+      "class": "convention",
+      "soul": null,
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Preliminary ruling pending blind judge inspection of desktop and phone screenshots"
+        }
+      ],
+      "slop": "layout-hero-misses-screen",
+      "judge": {
+        "model": "claude-opus-5-5",
+        "class": "human-signal",
+        "confidence": 0.6,
+        "note": "At 1440x900 the stacked-card visual, 'Sonner' headline, one-line description, both buttons and the Documentation link all end by about y=360, and the Installation block with npm install sonner starts by about y=480 with no empty band; the 1280x800 view was not captured, but a hero this short would fit there too.",
+        "agrees": false
+      },
+      "note": "Judge-only catalog check; awaiting blind judge from another model family."
+    },
+    {
+      "id": "loved-love-beautiful-defaults-feel",
+      "kind": "interaction",
+      "subject": "default toast styling, restrained palette, typography, borders, shadows, and stacking animation polish",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-beautiful-defaults-feel",
+          "note": "7 people, score 21"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Beauty and nice defaults cited by Emil as the primary differentiator"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "loved-love-simple-api-and-promise",
+      "kind": "interaction",
+      "subject": "imperative toast() and toast.promise() API with loading spinner to success/error transition",
+      "class": "human-signal",
+      "soul": "soul-promise-and-dx",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-simple-api-and-promise",
+          "note": "4 people, score 12"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Zero-context observer API and promise DX explicitly defended by Emil"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "interaction-stack-hover-expand",
+      "kind": "interaction",
+      "subject": "3-deep stacked notification deck expands to full heights on hover with :after gap bridges",
+      "class": "human-signal",
+      "soul": "soul-stack-deck",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Emil details stacking math, front-toast height matching, and :after gap bridge in Building a toast component"
+        },
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#[data-expanded=true]::after",
+          "note": "Bespoke height tracking and pseudo-element hover bridge"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "interaction-swipe-momentum",
+      "kind": "interaction",
+      "subject": "Momentum-based swipe-to-dismiss (>0.11 px/ms or threshold) with pointer capture and opposite-direction friction",
+      "class": "human-signal",
+      "soul": "soul-momentum-swipe",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Velocity 0.11, pointer capture, and upward damping explicitly detailed in Building a toast component"
+        },
+        {
+          "type": "specific",
+          "ref": "team.md",
+          "note": "0.11 px/ms velocity constant tuned by trial and error"
+        },
+        {
+          "type": "costly",
+          "ref": "team.md",
+          "note": "Custom pointer capture and resistance damping math"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "interaction-timer-pause-hidden",
+      "kind": "interaction",
+      "subject": "4000ms auto-dismiss timer freezes on hover, focus, and hidden browser tab (document.hidden)",
+      "class": "human-signal",
+      "soul": "soul-invisible-timer",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "useIsDocumentHidden hook and 4s lifetime highlighted under The big little details"
+        },
+        {
+          "type": "costly",
+          "ref": "team.md",
+          "note": "Remaining-time tracking across pause/resume and tab visibility transitions"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "interaction-observer-store",
+      "kind": "interaction",
+      "subject": "Zero-context Observer store allowing imperative toast() and toast.promise() calls from anywhere",
+      "class": "human-signal",
+      "soul": "soul-promise-and-dx",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Observer pattern explicitly chosen over React Context for zero-boilerplate DX"
+        },
+        {
+          "type": "loved",
+          "ref": "voice/voice.json#love-simple-api-and-promise",
+          "note": "4 people praised the simple imperative API and toast.promise()"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "component-hero-decorative-stack",
+      "kind": "component",
+      "subject": "Hero motif of 3 scaled toast cards fading upward behind the Sonner h1 via linear-gradient mask-image",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#.hero_toastWrapper__oeweV",
+          "note": "Bespoke hero graphic replicating the component stacking scales (0.9, 0.95, 1) with mask-image fade"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/shots/desktop-01.png",
+          "note": "Visualises the library motif before the user clicks Render a toast"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "component-secondary-cta-sheen",
+      "kind": "component",
+      "subject": "Secondary GitHub CTA with 156deg gradient, 5-stop shadow, and rising 16-stop eased :after hover sheen",
+      "class": "human-signal",
+      "soul": "soul-hero-stack-tactile",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "specific",
+          "ref": "taste/measure/styles.css#.hero_button__qYlMs:after",
+          "note": "16-stop eased gradient sliding up 100% in 200ms on hover"
+        },
+        {
+          "type": "costly",
+          "ref": "taste/measure/styles.css#.hero_button__qYlMs",
+          "note": "Hand-calibrated tactile elevation and hover lighting"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "copy-name-and-terse-voice",
+      "kind": "copy",
+      "subject": "French name Sonner (\"to ring\") and terse, unhyped technical copy (\"An opinionated toast component for React.\")",
+      "class": "human-signal",
+      "soul": "soul-monochrome-restraint",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Emil explains rejecting generic names like react-toast in favour of French sonner"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/copy.json",
+          "note": "234 total words across the whole page; direct one-line explanations per section"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "absence-no-sound",
+      "kind": "absence",
+      "subject": "Zero audio files or sound effects on toast appearance or dismissal",
+      "class": "human-signal",
+      "soul": "soul-silence-and-absence",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/assets.json",
+          "note": "No audio assets shipped; silent notifications keep UI unobtrusive"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "The less details users notice, the better"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "absence-no-pills-or-badges",
+      "kind": "absence",
+      "subject": "Zero pill badges, count chips, or decorative coloured chrome on the homepage",
+      "class": "human-signal",
+      "soul": "soul-silence-and-absence",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "consistent",
+          "ref": "taste/measure/digest.json#counts",
+          "note": "pills: 0, 10 rendered colours, 98.1% white ground"
+        },
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Restrained page design matching the library vibe"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "absence-no-keyframe-enter",
+      "kind": "absence",
+      "subject": "No CSS @keyframes for toast enter or stack repositioning (transitions only for interruptibility)",
+      "class": "human-signal",
+      "soul": "soul-interruptible-ease",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Emil explicitly switched from CSS keyframes to CSS transitions so rapid triggers retarget cleanly"
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css#[data-sonner-toast]",
+          "note": "Enter and stack movement use CSS transition only; keyframes reserved for swipe-out and spinner"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    },
+    {
+      "id": "absence-no-animation-knobs",
+      "kind": "absence",
+      "subject": "No animation-duration or easing customization props exposed; opinionated feel preserved",
+      "class": "human-signal",
+      "soul": "soul-silence-and-absence",
+      "rows": [],
+      "evidence": [
+        {
+          "type": "defended",
+          "ref": "team.md",
+          "note": "Emil declined PR #708: \"this is an opinionated to toast and I would like to minimize the amount of animation customization\""
+        },
+        {
+          "type": "consistent",
+          "ref": "taste/measure/styles.css",
+          "note": "Fixed 400ms ease enter and 200ms ease-out swipe-out across all toasts"
+        }
+      ],
+      "slop": null,
+      "judge": null,
+      "note": ""
+    }
+  ]
+}

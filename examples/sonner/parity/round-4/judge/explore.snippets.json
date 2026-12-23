@@ -1,0 +1,434 @@
+{
+ "snippets": {
+  "source": {
+   "Description": {
+    "code": "toast.message('Event has been created', {\n  description: 'Monday, January 3rd at 6:00pm',\n})",
+    "active": [
+     "Description"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Success": {
+    "code": "toast.success('Event has been created')",
+    "active": [
+     "Success"
+    ],
+    "toast": [
+     "success|Event has been created",
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Info": {
+    "code": "toast.info('Be at the area 10 minutes before the event time')",
+    "active": [
+     "Info"
+    ],
+    "toast": [
+     "info|Be at the area 10 minutes before the event time",
+     "success|Event has been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Warning": {
+    "code": "toast.warning('Event start time cannot be earlier than 8am')",
+    "active": [
+     "Warning"
+    ],
+    "toast": [
+     "warning|Event start time cannot be earlier than 8am",
+     "info|Be at the area 10 minutes before the event time"
+    ],
+    "pos": "bottom-right"
+   },
+   "Error": {
+    "code": "toast.error('Event has not been created')",
+    "active": [
+     "Error"
+    ],
+    "toast": [
+     "error|Event has not been created",
+     "warning|Event start time cannot be earlier than 8am"
+    ],
+    "pos": "bottom-right"
+   },
+   "Action": {
+    "code": "toast('Event has been created', {\n  action: {\n    label: 'Undo',\n    onClick: () => console.log('Undo')\n  },\n})",
+    "active": [
+     "Action"
+    ],
+    "toast": [
+     "|Event has been created / Undo",
+     "error|Event has not been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Promise": {
+    "code": "const promise = () => new Promise((resolve) => setTimeout(() => resolve({ name: 'Sonner' }), 2000));\n\n\ntoast.promise(promise, {\n  loading: 'Loading...',\n  success: (data) => {\n    return `${data.name} toast has been added`;\n  },\n  error: 'Error',\n});",
+    "active": [
+     "Promise"
+    ],
+    "toast": [
+     "loading|Loading...",
+     "|Event has been created / Undo"
+    ],
+    "pos": "bottom-right"
+   },
+   "Custom": {
+    "code": "toast(<div>A custom toast with default styling</div>)",
+    "active": [
+     "Custom"
+    ],
+    "toast": [
+     "|A custom toast with default styling",
+     "loading|Loading..."
+    ],
+    "pos": "bottom-right"
+   },
+   "top-left": {
+    "code": "<Toaster position=\"top-left\" />",
+    "active": [
+     "top-left"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-left"
+   },
+   "top-center": {
+    "code": "<Toaster position=\"top-center\" />",
+    "active": [
+     "top-center"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-center"
+   },
+   "top-right": {
+    "code": "<Toaster position=\"top-right\" />",
+    "active": [
+     "top-right"
+    ],
+    "toast": [
+     "success|Sonner toast has been added",
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-right"
+   },
+   "bottom-left": {
+    "code": "<Toaster position=\"bottom-left\" />",
+    "active": [
+     "bottom-left"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-left"
+   },
+   "bottom-center": {
+    "code": "<Toaster position=\"bottom-center\" />",
+    "active": [
+     "bottom-center"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-center"
+   },
+   "bottom-right": {
+    "code": "<Toaster position=\"bottom-right\" />",
+    "active": [
+     "bottom-right"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Expand": {
+    "code": "<Toaster expand={true} />",
+    "active": [
+     "Expand"
+    ],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm",
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Success": {
+    "code": "toast.success('Event has been created')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "success|Event has been created",
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Error": {
+    "code": "toast.error('Event has not been created')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "error|Event has not been created",
+     "success|Event has been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Info": {
+    "code": "toast.info('Be at the area 10 minutes before the event time')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "info|Be at the area 10 minutes before the event time",
+     "error|Event has not been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Warning": {
+    "code": "toast.warning('Event start time cannot be earlier than 8am')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "warning|Event start time cannot be earlier than 8am",
+     "info|Be at the area 10 minutes before the event time"
+    ],
+    "pos": "bottom-right"
+   },
+   "Close Button": {
+    "code": "toast('Event has been created', {\n  description: 'Monday, January 3rd at 6:00pm',\n})\n\n\n// ...\n\n\n<Toaster  closeButton />",
+    "active": [],
+    "toast": [
+     "|Event has been created / Monday, January 3rd at 6:00pm",
+     "warning|Event start time cannot be earlier than 8am"
+    ],
+    "pos": "bottom-right"
+   },
+   "Headless": {
+    "code": "toast.custom((t) => (\n  <div>\n    <h1>Custom toast</h1>\n     <button onClick={() => toast.dismiss(t)}>Dismiss</button>\n  </div>\n));\n\n\n// ...\n\n\n<Toaster  />",
+    "active": [],
+    "toast": [
+     "|Event Created /  / Today at 4:00pm - \"Louvre Museum\"",
+     "|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   }
+  },
+  "clone": {
+   "Description": {
+    "code": "toast.message('Event has been created', {\n  description: 'Monday, January 3rd at 6:00pm',\n})",
+    "active": [
+     "Description"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Success": {
+    "code": "toast.success('Event has been created')",
+    "active": [
+     "Success"
+    ],
+    "toast": [
+     "success|Event has been created",
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Info": {
+    "code": "toast.info('Be at the area 10 minutes before the event time')",
+    "active": [
+     "Info"
+    ],
+    "toast": [
+     "info|Be at the area 10 minutes before the event time",
+     "success|Event has been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Warning": {
+    "code": "toast.warning('Event start time cannot be earlier than 8am')",
+    "active": [
+     "Warning"
+    ],
+    "toast": [
+     "warning|Event start time cannot be earlier than 8am",
+     "info|Be at the area 10 minutes before the event time"
+    ],
+    "pos": "bottom-right"
+   },
+   "Error": {
+    "code": "toast.error('Event has not been created')",
+    "active": [
+     "Error"
+    ],
+    "toast": [
+     "error|Event has not been created",
+     "warning|Event start time cannot be earlier than 8am"
+    ],
+    "pos": "bottom-right"
+   },
+   "Action": {
+    "code": "toast('Event has been created', {\n  action: {\n    label: 'Undo',\n    onClick: () => console.log('Undo')\n  },\n})",
+    "active": [
+     "Action"
+    ],
+    "toast": [
+     "normal|Event has been created / Undo",
+     "error|Event has not been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Promise": {
+    "code": "const promise = () => new Promise((resolve) => setTimeout(() => resolve({ name: 'Sonner' }), 2000));\n\n\ntoast.promise(promise, {\n  loading: 'Loading...',\n  success: (data) => {\n    return `${data.name} toast has been added`;\n  },\n  error: 'Error',\n});",
+    "active": [
+     "Promise"
+    ],
+    "toast": [
+     "loading|Loading...",
+     "normal|Event has been created / Undo"
+    ],
+    "pos": "bottom-right"
+   },
+   "Custom": {
+    "code": "toast(<div>A custom toast with default styling</div>)",
+    "active": [
+     "Custom"
+    ],
+    "toast": [
+     "normal|A custom toast with default styling",
+     "loading|Loading..."
+    ],
+    "pos": "bottom-right"
+   },
+   "top-left": {
+    "code": "<Toaster position=\"top-left\" />",
+    "active": [
+     "top-left"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-left"
+   },
+   "top-center": {
+    "code": "<Toaster position=\"top-center\" />",
+    "active": [
+     "top-center"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-center"
+   },
+   "top-right": {
+    "code": "<Toaster position=\"top-right\" />",
+    "active": [
+     "top-right"
+    ],
+    "toast": [
+     "success|Sonner toast has been added",
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "top-right"
+   },
+   "bottom-left": {
+    "code": "<Toaster position=\"bottom-left\" />",
+    "active": [
+     "bottom-left"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-left"
+   },
+   "bottom-center": {
+    "code": "<Toaster position=\"bottom-center\" />",
+    "active": [
+     "bottom-center"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-center"
+   },
+   "bottom-right": {
+    "code": "<Toaster position=\"bottom-right\" />",
+    "active": [
+     "bottom-right"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Expand": {
+    "code": "<Toaster expand={true} />",
+    "active": [
+     "Expand"
+    ],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm",
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Success": {
+    "code": "toast.success('Event has been created')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "success|Event has been created",
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Error": {
+    "code": "toast.error('Event has not been created')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "error|Event has not been created",
+     "success|Event has been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Info": {
+    "code": "toast.info('Be at the area 10 minutes before the event time')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "info|Be at the area 10 minutes before the event time",
+     "error|Event has not been created"
+    ],
+    "pos": "bottom-right"
+   },
+   "Rich Colors Warning": {
+    "code": "toast.warning('Event start time cannot be earlier than 8am')\n\n\n// ...\n\n\n<Toaster richColors  />",
+    "active": [],
+    "toast": [
+     "warning|Event start time cannot be earlier than 8am",
+     "info|Be at the area 10 minutes before the event time"
+    ],
+    "pos": "bottom-right"
+   },
+   "Close Button": {
+    "code": "toast('Event has been created', {\n  description: 'Monday, January 3rd at 6:00pm',\n})\n\n\n// ...\n\n\n<Toaster  closeButton />",
+    "active": [],
+    "toast": [
+     "normal|Event has been created / Monday, January 3rd at 6:00pm",
+     "warning|Event start time cannot be earlier than 8am"
+    ],
+    "pos": "bottom-right"
+   },
+   "Headless": {
+    "code": "toast.custom((t) => (\n  <div>\n    <h1>Custom toast</h1>\n     <button onClick={() => toast.dismiss(t)}>Dismiss</button>\n  </div>\n));\n\n\n// ...\n\n\n<Toaster  />",
+    "active": [],
+    "toast": [
+     "normal|Event Created /  / Today at 4:00pm - \"Louvre Museum\"",
+     "normal|Event has been created / Monday, January 3rd at 6:00pm"
+    ],
+    "pos": "bottom-right"
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "a11y": {
+  "source": {
+   "before": {
+    "section": {
+     "aria-label": "Notifications alt+T",
+     "tabindex": "-1",
+     "aria-live": "polite",
+     "aria-relevant": "additions text",
+     "aria-atomic": "false"
+    },
+    "sectionTag": "SECTION",
+    "listBefore": null,
+    "title": "Sonner",
+    "lang": "en"
+   },
+   "during": {
+    "section": {
+     "aria-label": "Notifications alt+T",
+     "tabindex": "-1",
+     "aria-live": "polite",
+     "aria-relevant": "additions text",
+     "aria-atomic": "false"
+    },
+    "list": {
+     "dir": "ltr",
+     "tabindex": "-1"
+    },
+    "listTag": "OL",
+    "toast": {
+     "tabindex": "0"
+    },
+    "toastTag": "LI",
+    "toastCursor": "auto",
+    "touchAction": "none",
+    "userSelect": "auto",
+    "btns": [
+     {
+      "text": "Undo",
+      "attrs": {},
+      "cursor": "pointer"
+     }
+    ],
+    "zIndex": "999999999",
+    "listPointerEvents": "auto"
+   },
+   "close": {
+    "attrs": {
+     "aria-label": "Close toast"
+    },
+    "cursor": "pointer",
+    "w": "20px",
+    "h": "20px",
+    "transition": "opacity 0.1s, background 0.2s, border-color 0.2s"
+   }
+  },
+  "clone": {
+   "before": {
+    "section": {
+     "aria-label": "Notifications alt+T",
+     "tabindex": "-1",
+     "aria-live": "polite",
+     "aria-relevant": "additions text",
+     "aria-atomic": "false"
+    },
+    "sectionTag": "SECTION",
+    "listBefore": null,
+    "title": "Sonner",
+    "lang": "en"
+   },
+   "during": {
+    "section": {
+     "aria-label": "Notifications alt+T",
+     "tabindex": "-1",
+     "aria-live": "polite",
+     "aria-relevant": "additions text",
+     "aria-atomic": "false"
+    },
+    "list": {
+     "tabindex": "-1",
+     "dir": "ltr"
+    },
+    "listTag": "OL",
+    "toast": {
+     "tabindex": "0"
+    },
+    "toastTag": "LI",
+    "toastCursor": "auto",
+    "touchAction": "none",
+    "userSelect": "auto",
+    "btns": [
+     {
+      "text": "Undo",
+      "attrs": {},
+      "cursor": "pointer"
+     }
+    ],
+    "zIndex": "999999999",
+    "listPointerEvents": "auto"
+   },
+   "close": {
+    "attrs": {
+     "aria-label": "Close toast"
+    },
+    "cursor": "pointer",
+    "w": "20px",
+    "h": "20px",
+    "transition": "opacity 0.1s, background 0.2s, border-color 0.2s"
+   }
+  }
+ }
+}

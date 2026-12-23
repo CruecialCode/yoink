@@ -1,0 +1,132 @@
+[
+  {
+    "text": "Enrollment for AI for UI is open",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "!",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Other",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "Rich Colors Success",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Error",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Info",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Rich Colors Warning",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Close Button",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "Headless",
+    "tag": "button",
+    "role": "button"
+  },
+  {
+    "text": "toast",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ".",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "info",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "(",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "'Be at the area 10 minutes before the event time'",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": ")",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "// ...",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "<",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Toaster",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "richColors",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "/>",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Want to learn how to make components like this one?",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "I created a course that teaches you how to create animations that feel right.",
+    "tag": "p",
+    "role": "paragraph"
+  },
+  {
+    "text": "Check out my animations course",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "By",
+    "tag": "span",
+    "role": null
+  },
+  {
+    "text": "Emil Kowalski",
+    "tag": "a",
+    "role": "link"
+  },
+  {
+    "text": "Be at the area 10 minutes before the event time",
+    "tag": "div",
+    "role": null
+  }
+]

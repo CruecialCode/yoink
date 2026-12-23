@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Photo Booth · Yoink</title>
+<style>
+:root { --paper:#f5f3eb; --ink:#20201d; --mute:#66655e; --line:#cfcdc3; --signal:#fc5627; --gold:#ec4921; --mono:"SFMono-Regular",Menlo,"Courier New",monospace; color-scheme:light }
+* { box-sizing:border-box }
+html { height:100%; font-size:16px }
+body { min-height:100%; background:var(--paper); color:var(--ink); margin:0; font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; display:flex; flex-direction:column }
+button, input { color:inherit; font:inherit }
+button { border:0; padding:0; background:none; display:flex; align-items:center; justify-content:center; gap:9px; cursor:pointer; font-size:15px; letter-spacing:-.015em; font-weight:500; transition:background .16s,color .16s,transform .16s }
+button:hover { background:#e9e6da }
+button:active { transform:translateY(1px) }
+button:disabled { opacity:.55; cursor:wait }
+:focus-visible { outline:3px solid #236cb8; outline-offset:4px }
+svg { width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0 }
+[hidden] { display:none!important }
+header, main { width:min(calc(100% - 112px),1340px); margin-inline:auto }
+header { padding:30px 0; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line) }
+h1 { font-size:27px; letter-spacing:-.065em; line-height:1; margin:0; font-weight:700; display:flex; align-items:center; gap:12px }
+h1 svg { width:36px; height:36px; color:var(--signal); stroke:none; fill:currentColor }
+.actions { display:flex; align-items:center; gap:28px }
+#open { color:var(--paper); background:var(--ink); border-radius:99px; padding:13px 22px 13px 18px }
+#open:hover { background:#393933 }
+.private { display:flex; align-items:center; gap:7px; color:var(--mute); font-size:13px }
+.private svg { width:15px; height:15px }
+main { flex:1; display:grid; grid-template-columns:minmax(0, 1fr) clamp(282px,25vw,354px); align-items:center; gap:clamp(42px,5.8vw,91px); padding:clamp(42px,6vh,104px) 0 }
+figure { margin:0; min-width:0 }
+#mat { position:relative; display:grid; place-items:center; height:clamp(338px, min(65vh,45vw),740px); margin:0; line-height:0; cursor:pointer; isolation:isolate }
+#mat:before { content:""; position:absolute; inset:0; background:linear-gradient(currentColor 0 0) top left,linear-gradient(currentColor 0 0) top right,linear-gradient(currentColor 0 0) bottom left,linear-gradient(currentColor 0 0) bottom right; background-repeat:no-repeat; background-size:15px 1px; color:#908f86 }
+#mat:after { content:""; pointer-events:none; position:absolute; inset:0; background:inherit; border-inline:1px solid #908f86; mask:linear-gradient(black 15px,transparent 15px,transparent calc(100% - 15px),black calc(100% - 15px)) }
+#preview { display:block; position:absolute; inset:11px; width:calc(100% - 22px); height:calc(100% - 22px); object-fit:contain; filter:drop-shadow(0 2px 2px #37301c18) }
+#compare { position:absolute; left:50%; bottom:27px; z-index:1; transform:translateX(-50%); display:flex; align-items:center; gap:5px; background:#1a1a18dc; color:#fff; border-radius:25px; line-height:1; padding:9px 16px; font-size:13px; pointer-events:none }
+figcaption, .details, .step, .slider-label, .ends { display:flex; align-items:center; justify-content:space-between }
+figcaption { padding:18px 11px 0; gap:16px; color:var(--mute); font-size:13px }
+#name { white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+#dimensions { white-space:nowrap; font:12px var(--mono); font-variant-numeric:tabular-nums }
+.details { gap:10px; min-width:0 }
+.details svg { width:17px; height:17px }
+.panel { margin:0 0 9px; display:flex; flex-direction:column; min-width:0 }
+.step { color:var(--mute); font:500 12px var(--mono); letter-spacing:.1em; text-transform:uppercase; gap:14px; justify-content:start; line-height:1; }
+.step:before { content:""; background:var(--signal); width:9px; height:9px; border-radius:100% }
+.step:after { content:""; height:1px; background:var(--line); flex:1 }
+h2 { font:italic 400 clamp(65px,6.2vw,88px)/1.15 "Times New Roman",Times,serif; letter-spacing:-.065em; margin:13px 0 21px -2px }
+#strip { display:flex; height:27px; gap:2px; border-radius:3px; overflow:hidden; margin-bottom:clamp(28px,5vh,65px) }
+#strip i { flex:1 }
+.slider-label { font-size:16px; font-weight:500; letter-spacing:-.02em; margin-bottom:11px }
+output { font:500 15px var(--mono); color:var(--ink); letter-spacing:-.05em }
+#amount { --position:100%; width:100%; padding:0; appearance:none; -webkit-appearance:none; display:block; margin:0; height:32px; background:linear-gradient(to right,var(--signal) var(--position),#d4d0c5 var(--position)) center/100% 4px no-repeat; cursor:pointer; border-radius:8px }
+#amount::-webkit-slider-thumb { -webkit-appearance:none; width:20px; height:20px; background:var(--ink); border-radius:50%; border:2px solid var(--paper); box-shadow:0 1px 3px #29250922 }
+#amount::-moz-range-thumb { width:16px; height:16px; background:var(--ink); border-radius:50%; border:2px solid var(--paper) }
+.ends { position:relative; margin:1px -6px 0; padding-top:9px }
+.ends:before { position:absolute; content:""; inset:0 15px auto; height:6px; background:repeating-linear-gradient(to right,#aba89e 0 1px,transparent 1px calc((100% - 1px) / 20)) }
+.ends button { color:var(--mute); font-size:13px; font-weight:400; padding:5px 6px; border-radius:5px }
+.ends button:hover { color:var(--ink) }
+#hold, #save { font-size:16px; width:100%; border-radius:9px; min-height:52px; font-weight:500; letter-spacing:-.02em }
+#hold { border:1px solid #bbb8ad; margin:clamp(23px,4.5vh,52px) 0 12px; user-select:none; -webkit-user-select:none; touch-action:none; -webkit-touch-callout:none }
+#hold.pressed { background:var(--ink); color:var(--paper); transition:none }
+#save { font-weight:600; min-height:56px; background:var(--signal); color:#21160f }
+#save:hover { background:#ff6d43 }
+#save svg { stroke-width:2 }
+#hint { position:relative; text-align:center; font-size:13px; color:var(--mute); margin:19px 0 0; line-height:1.5; text-wrap:balance }
+#drop { position:fixed; inset:14px; background:#f5f3ebed; border:2px dashed var(--signal); border-radius:16px; z-index:5; pointer-events:none; display:grid; align-content:center; justify-items:center; gap:14px; font-size:clamp(20px,4vw,44px); letter-spacing:-.04em; font-weight:600 }
+#drop svg { color:var(--signal); width:56px; height:56px }
+#status { z-index:10; position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--ink); padding:12px 20px; border-radius:9px; color:white; text-align:center; font-size:14px; max-width:calc(100vw - 30px); width:max-content; line-height:1.4; pointer-events:none }
+#status:empty { display:none }
+@media(min-width:901px) {
+ #mat { height:auto; aspect-ratio:1.47; max-height:69vh; min-height:330px }
+}
+@media(max-width:1040px) { header,main { width:calc(100% - 68px) } main { gap:34px } }
+@media(min-width:801px) and (max-width:900px) { #mat { height:auto; aspect-ratio:1.45 } }
+@media(max-width:800px) {
+ header,main { width:min(100% - 40px,630px) }
+ header { padding:19px 0 }
+ h1 { font-size:23px; gap:9px }
+ h1 svg { width:30px; height:30px }
+ .actions { gap:16px }
+ #open { padding:11px 17px 11px 14px; font-size:14px; gap:5px }
+ main { display:block; padding:25px 0 29px }
+ #mat { height:auto; aspect-ratio:1.47; position:relative; max-height:44svh }
+ #preview { inset:8px; width:calc(100% - 16px); height:calc(100% - 16px) }
+ figcaption { padding:12px 8px 0; font-size:12px }
+ #dimensions { font-size:11px }
+ .panel { margin:31px 6px 0; display:grid; grid-template-columns:1fr 1fr; column-gap:11px; align-items:center }
+ .slider-label, #amount, .ends, #hint { grid-column:1/-1 }
+ .step { grid-column:1/-1; font-size:10px; gap:10px }
+ h2 { font-size:53px; margin:5px 0 18px }
+ #strip { margin:0 0 9px; height:21px }
+ .slider-label { margin-bottom:6px; font-size:15px }
+ #hold,#save { margin:24px 0 0; min-height:51px; font-size:15px; gap:7px }
+ #hint { margin-top:14px }
+}
+@media(max-width:540px) { .private { display:none } }
+@media(max-width:390px) { #hold,#save { font-size:14px; gap:4px } #hold svg { width:17px } h2 { font-size:45px } h1 { font-size:21px } #open { padding:9px 12px } }
+@media(max-width:349px) {
+ header,main { width:calc(100% - 26px) }
+ h1 { font-size:18px; gap:6px }
+ h1 svg { width:22px; height:22px }
+ #open { font-size:13px; padding:10px }
+ #hold svg { display:none }
+ #hold,#save { font-size:13px }
+}
+@media(max-width:540px) and (max-height:665px) {
+ header { padding:8px 0 }
+ main { padding:12px 0 }
+ #mat { max-height:clamp(110px,100svh - 350px,285px) }
+ figcaption { padding:7px 6px 0 }
+ .panel { margin-top:15px }
+ h2 { font-size:38px; margin:3px 0 9px }
+ #strip { height:17px }
+ #hold,#save { min-height:44px; margin-top:12px }
+ #hint { display:none }
+}
+@media (min-width:500px) and (max-height:430px) {
+ header,main { width:calc(100% - 32px) }
+ header { padding:6px 0 }
+ h1 { font-size:18px; gap:6px }
+ h1 svg { width:24px; height:24px }
+ #open { padding:8px 12px; font-size:13px }
+ .private,#hint,.step { display:none }
+ main { display:grid; grid-template-columns:minmax(0,1fr) minmax(222px,.85fr); align-items:center; gap:16px; padding:9px 0 }
+ #mat { max-height:calc(100svh - 106px) }
+ #mat canvas { inset:0; width:100%; height:100% }
+ figcaption { padding:6px 4px 0; gap:7px }
+ .details svg { display:none }
+ .panel { display:grid; margin:0; grid-template-columns:1fr 1fr; gap:0 6px; align-items:center }
+ h2 { font-size:32px; margin:0 0 7px }
+ #strip { height:14px; margin-bottom:6px }
+ .slider-label,#amount,.ends { grid-column:1/-1 }
+ .slider-label { margin-bottom:1px; font-size:14px }
+ #hold,#save { min-height:41px; margin:6px 0 0; font-size:13px }
+ #hold svg { display:none }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1><svg viewBox="0 0 40 40" aria-hidden="true"><defs><path id="blade" d="M19.9 1a19 19 0 0 1 15.4 7.8H15Z"/></defs><use href="#blade"/><use href="#blade" transform="rotate(60 20 20)"/><use href="#blade" transform="rotate(120 20 20)"/><use href="#blade" transform="rotate(180 20 20)"/><use href="#blade" transform="rotate(240 20 20)"/><use href="#blade" transform="rotate(300 20 20)"/></svg>Photo Booth</h1>
+  <div class="actions">
+    <span class="private"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></svg>Works offline</span>
+    <button id="open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Open photo</button>
+  </div>
+  <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/heic,image/heif,image/bmp,image/gif" hidden>
+</header>
+<main>
+  <figure>
+    <div id="mat" title="Drop a photo here or click to choose one" role="button" tabindex="0" aria-label="Choose a new photo">
+      <canvas id="preview" aria-label="Photo preview"></canvas>
+      <span id="compare" hidden>Original</span>
+    </div>
+    <figcaption>
+      <span class="details"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="m21 16-5-5-8 9"/></svg><span id="name">Sample · The crossing</span></span>
+      <span id="dimensions"></span>
+    </figcaption>
+  </figure>
+  <section class="panel" aria-label="Color controls">
+    <div class="step">Yoink look</div>
+    <h2>Sunfade</h2>
+    <div id="strip" role="img" aria-label="How this look tones a gray scale"></div>
+    <label class="slider-label" for="amount">Intensity <output id="value" for="amount">100%</output></label>
+    <input id="amount" type="range" min="0" max="100" step="1" value="100" aria-label="Look intensity">
+    <div class="ends"><button id="zero">Original</button><button id="full">Full look</button></div>
+    <button id="hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Hold to compare</button>
+    <button id="save"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Save PNG</span></button>
+    <p id="hint">Drop a photo anywhere to try your own.</p>
+  </section>
+</main>
+<div id="drop" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Drop your photo here</div>
+<div id="status" role="status" aria-live="polite"></div>
+<!-- Embedded from yoink-look/mix.json to support file:// and fully offline use.
+MIT License
+
+Copyright (c) 2026 CruecialCode
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<script type="application/json" id="mix">{
+  "channels": [
+    {
+      "mix": [
+        0.05782122380732712,
+        0.8651366981883137,
+        0.07704207800435924
+      ],
+      "offset": 0,
+      "curve": [
+        -0.002158577010093808,
+        0.0038970003928735773,
+        0.004993739817172004,
+        0.008044054100327193,
+        0.011080335814814424,
+        0.011957564382123267,
+        0.011707396227670345,
+        0.011788776062079197,
+        0.011722312931918107,
+        0.016549919851406334,
+        0.02922526742146828,
+        0.05758084121698651,
+        0.10637739298096159,
+        0.18182896405782634,
+        0.2839215392226172,
+        0.4029873616510543,
+        0.5288427261384471,
+        0.6522384593451666,
+        0.7627988498365172,
+        0.851493850602623,
+        0.9179005873065,
+        0.9642265618498979,
+        0.9962619800202221,
+        1.000883127861417,
+        0.9996641105435875,
+        1.00008834653258,
+        0.9999758929784632,
+        1.0000057832381557,
+        0.9999977304746488,
+        1.0000006284377407,
+        0.999999908000864,
+        0.9999999080008641,
+        0.999999908000864
+      ]
+    },
+    {
+      "mix": [
+        0.34890268693299953,
+        0.6503755918911267,
+        -0.0007217211758738535
+      ],
+      "offset": 0.0007217211758738535,
+      "curve": [
+        -0.0006639680109652061,
+        0.017169489368163142,
+        0.03524722947508876,
+        0.05477289221682501,
+        0.07592152600251154,
+        0.09967142679706384,
+        0.1265706514364611,
+        0.1580166080737638,
+        0.1952875436398174,
+        0.2397959208764123,
+        0.29268380903003377,
+        0.355237958188966,
+        0.4251017129163222,
+        0.49776401311538565,
+        0.5690623967135636,
+        0.6341248265841675,
+        0.6907791155338937,
+        0.7396323455397964,
+        0.7813615636096995,
+        0.8167415358466249,
+        0.8464932017540231,
+        0.8711913173585764,
+        0.8916445044777609,
+        0.9085966814795917,
+        0.9224951797576328,
+        0.9344594524159706,
+        0.9447899867563448,
+        0.9539554236256116,
+        0.9623080117545569,
+        0.9693890424651166,
+        0.9746143941239672,
+        0.9746143941239674,
+        0.9746143941239674
+      ]
+    },
+    {
+      "mix": [
+        0.447833865352831,
+        -0.2003812501093681,
+        0.35178488453780093
+      ],
+      "offset": 0.2003812501093681,
+      "curve": [
+        -0.020626933396519984,
+        -0.020626933396519984,
+        -0.020626933396519984,
+        -0.020626933396519984,
+        -0.020626933396519984,
+        -0.020626933396519984,
+        -0.020626933396519984,
+        0.03170215224096569,
+        0.08542637661870127,
+        0.1383293570944941,
+        0.1903978419974297,
+        0.24089609952308788,
+        0.28996422937970057,
+        0.338415865234991,
+        0.38669792925312785,
+        0.43480421951889586,
+        0.4830135829348997,
+        0.5318581428883618,
+        0.5814517023920993,
+        0.6315928227912038,
+        0.6813008436560862,
+        0.7256938248116852,
+        0.763801492063939,
+        0.7935003362436738,
+        0.8153034781056928,
+        0.8155283531645747,
+        0.8155283531645747,
+        0.8155283531645747,
+        0.8155283531645746,
+        0.8155283531645746,
+        0.8155283531645747,
+        0.8155283531645746,
+        0.8155283531645747
+      ]
+    }
+  ],
+  "report": {
+    "fit": 32056,
+    "select": 7873,
+    "test": 8071,
+    "unchanged": 48.759509354479,
+    "mean": 0.060298186924379465,
+    "p95": 1,
+    "worst": 3
+  }
+}</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const {channels} = JSON.parse(el('mix').textContent);
+const clip = n => Math.max(0, Math.min(1, n));
+
+function tone({mix, offset, curve}, r, g, b) {
+  const last = curve.length - 1;
+  const x = clip(mix[0] * r + mix[1] * g + mix[2] * b + offset) * last;
+  const i = Math.min(last - 1, Math.floor(x));
+  return Math.round(255 * clip(curve[i] + (curve[i + 1] - curve[i]) * (x - i)));
+}
+
+// Start from unmodified display RGB on every pass. Never mix alpha.
+function grade(pixels) {
+  const [red, green, blue] = channels;
+  for (let i = 0; i < pixels.length; i += 4) {
+    const r = pixels[i] / 255, g = pixels[i+1] / 255, b = pixels[i+2] / 255;
+    pixels[i] = tone(red, r, g, b);
+    pixels[i+1] = tone(green, r, g, b);
+    pixels[i+2] = tone(blue, r, g, b);
+  }
+}
+function blend(input, look, result, amount) {
+  const t = amount / 100;
+  for (let i = 0; i < input.length; i += 4) {
+    result[i] = Math.round(input[i] + t * (look[i] - input[i]));
+    result[i+1] = Math.round(input[i+1] + t * (look[i+1] - input[i+1]));
+    result[i+2] = Math.round(input[i+2] + t * (look[i+2] - input[i+2]));
+    result[i+3] = input[i+3];
+  }
+}
+for (let i = 0; i < 12; i++) {
+  const swatch = document.createElement('i'), gray = i / 11;
+  swatch.style.backgroundColor = 'rgb(' + channels.map(c => tone(c, gray, gray, gray)).join(',') + ')';
+  el('strip').append(swatch);
+}
+
+const canvas = el('preview'), ctx = canvas.getContext('2d', {colorSpace:'srgb',willReadFrequently:true});
+let source, original, treated, frame, filename, holding = false, tick = 0, loadId = 0, dismiss;
+function notify(text, duration = 3600) {
+  clearTimeout(dismiss);
+  el('status').textContent = text;
+  if (duration) dismiss = setTimeout(() => { el('status').textContent = ''; }, duration);
+}
+function paint() {
+  tick = 0;
+  if (!source) return;
+  const amount = holding ? 0 : el('amount').valueAsNumber;
+  if (amount === 0) ctx.putImageData(original,0,0);
+  else if (amount === 100) ctx.putImageData(treated,0,0);
+  else {
+    blend(original.data,treated.data,frame.data,amount);
+    ctx.putImageData(frame,0,0);
+  }
+}
+function adjust(value) {
+  if (value !== undefined) el('amount').value = value;
+  const actual = el('amount').value + '%';
+  el('value').value = actual;
+  el('amount').style.setProperty('--position',actual);
+  el('amount').setAttribute('aria-valuetext',actual);
+  if (!tick) tick = requestAnimationFrame(paint);
+}
+el('amount').addEventListener('input',() => adjust());
+el('zero').onclick = () => adjust(0);
+el('full').onclick = () => adjust(100);
+function compare(active) {
+  if (holding === active) return;
+  holding = active;
+  el('compare').hidden = !active;
+  el('hold').classList.toggle('pressed',active);
+  paint();
+}
+el('hold').onpointerdown = event => {
+  if (event.button !== 0) return;
+  el('hold').setPointerCapture(event.pointerId);
+  compare(true);
+};
+for (const evt of ['pointerup','pointercancel','lostpointercapture','blur']) el('hold').addEventListener(evt, () => compare(false));
+el('hold').oncontextmenu = e => e.preventDefault();
+el('hold').onkeydown = e => {
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); compare(true); }
+};
+el('hold').onkeyup = () => compare(false);
+window.addEventListener('blur', () => compare(false));
+
+function show(image, name) {
+  const w = image.naturalWidth || image.width, h = image.naturalHeight || image.height;
+  if (!w || !h) throw Error('No pixels');
+  const scale = Math.min(1, 2048 / Math.max(w,h));
+  canvas.width = Math.max(1,Math.round(w*scale));
+  canvas.height = Math.max(1,Math.round(h*scale));
+  ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(image,0,0,canvas.width,canvas.height);
+  original = ctx.getImageData(0,0,canvas.width,canvas.height);
+  treated = new ImageData(original.data.slice(),canvas.width,canvas.height);
+  frame = ctx.createImageData(canvas.width,canvas.height);
+  grade(treated.data);
+  source = image;
+  filename = name ? name.replace(/\.[^.]+$/,'') || 'photo' : 'the-crossing';
+  el('name').textContent = name || 'Sample · The crossing';
+  el('name').title = el('name').textContent;
+  el('dimensions').textContent = w + ' × ' + h;
+  el('hint').textContent = name ? 'Your photo stays on this device.' : 'Drop a photo anywhere to try your own.';
+  const ratio = Math.max(1,Math.min(1.9,w/h));
+  el('mat').style.aspectRatio = ratio;
+  el('mat').style.maxWidth = 'min(100%, ' + (ratio * 69) + 'vh)';
+  el('mat').style.marginInline = 'auto';
+  paint();
+}
+async function openPhoto(file) {
+  const id = ++loadId;
+  if (!file || !/^(image\/(jpeg|png|gif|webp|avif|heic|heif|bmp|x-bmp|x-ms-bmp)|)$/i.test(file.type) || /\.svgz?$/i.test(file.name)) {
+    notify('Choose a photo such as a JPG, PNG or WebP.');
+    return;
+  }
+  const url = URL.createObjectURL(file);
+  notify('Opening photo…',0);
+  try {
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+    if (id !== loadId) return;
+    show(image,file.name);
+    notify('');
+  } catch {
+    if (id === loadId) notify('Couldn’t read that image. Try a JPG, PNG or WebP.');
+  } finally { URL.revokeObjectURL(url); }
+}
+el('file').onchange = event => {
+  const file = event.target.files[0];
+  if (file) openPhoto(file);
+  event.target.value = '';
+};
+el('open').onclick = el('mat').onclick = () => el('file').click();
+el('mat').onkeydown = e => {
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); el('file').click(); }
+};
+let hovering = 0;
+window.addEventListener('dragenter',e => {
+  e.preventDefault();
+  if (e.dataTransfer.types.includes('Files')) { hovering++; el('drop').hidden = false; }
+});
+window.addEventListener('dragover',e => { e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; });
+window.addEventListener('dragleave',() => { hovering = Math.max(0, hovering-1); if (!hovering) el('drop').hidden = true; });
+window.addEventListener('drop',e => {
+  e.preventDefault(); hovering = 0; el('drop').hidden = true;
+  openPhoto(e.dataTransfer.files[0]);
+});
+window.addEventListener('paste',e => {
+  const photo = Array.from(e.clipboardData.files).find(f => f.type.startsWith('image/'));
+  if (photo) { e.preventDefault(); openPhoto(photo); }
+});
+const yieldFrame = () => new Promise(resolve => requestAnimationFrame(resolve));
+el('save').onclick = async () => {
+  const image = source, amount = el('amount').valueAsNumber;
+  const basename = filename + '-sunfade-' + amount + '.png';
+  const width = image.naturalWidth || image.width, height = image.naturalHeight || image.height;
+  const target = document.createElement('canvas');
+  el('save').disabled = true;
+  el('save').lastElementChild.textContent = 'Preparing PNG…';
+  try {
+    await yieldFrame();
+    target.width = width;
+    target.height = height;
+    const out = target.getContext('2d',{colorSpace:'srgb',willReadFrequently:true});
+    out.drawImage(image,0,0);
+    if (out.isContextLost?.()) throw Error('Too large');
+    // Work in bands so the adjustment buffers stay small even on full-resolution photos.
+    const band = Math.max(1,Math.floor(640000/width));
+    for (let y=0; y<height && amount>0; y+=band) {
+      const row = out.getImageData(0,y,width,Math.min(band,height-y));
+      const copy = amount === 100 ? null : row.data.slice();
+      grade(row.data);
+      if (copy) blend(copy,row.data,row.data,amount);
+      out.putImageData(row,0,y);
+      if (y+band < height) await yieldFrame();
+    }
+    if (out.isContextLost?.()) throw Error('Too large');
+    const blob = await new Promise(resolve => target.toBlob(resolve,'image/png'));
+    if (!blob) throw Error('No PNG');
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = basename;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+  } catch { notify('Couldn’t save this photo at full size. Try a smaller image.'); }
+  finally {
+    target.width = target.height = 1;
+    el('save').disabled = false;
+    el('save').lastElementChild.textContent = 'Save PNG';
+  }
+};
+
+// A deterministic test scene with luminous clouds, distant shorelines and a dark foreground.
+function crossing() {
+  const photo = document.createElement('canvas');
+  const W = photo.width = 1800, H = photo.height = 1200, sea = 715, sx = 1140, sy = 428;
+  const p = photo.getContext('2d',{willReadFrequently:true});
+  let seed = 1264;
+  function rand() {
+    seed = Math.imul(seed,1664525) + 1013904223 >>> 0;
+    return seed / 4294967296;
+  }
+  const grid = Float32Array.from({length:65536},rand);
+  function noise(x,y) {
+    const a = Math.floor(x), b = Math.floor(y);
+    let f = x-a, g = y-b;
+    f *= f*(3-2*f); g *= g*(3-2*g);
+    const i = (a+b*256) & 65535;
+    return (grid[i]*(1-f)+grid[(i+1)&65535]*f)*(1-g)+(grid[(i+256)&65535]*(1-f)+grid[(i+257)&65535]*f)*g;
+  }
+  function fbm(x,y) {
+    return noise(x,y)*.54+noise(x*2.1,y*2.1)*.26+noise(x*4.3,y*4.3)*.13+noise(x*9,y*9)*.07;
+  }
+  function gradient(y1,y2,stops) {
+    const g = p.createLinearGradient(0,y1,0,y2);
+    for (const [at,clr] of stops) g.addColorStop(at,clr);
+    p.fillStyle = g;
+    p.fillRect(0,y1,W,y2-y1);
+  }
+  function path(color, points) {
+    p.fillStyle = color;
+    p.beginPath();
+    for (let i=0; i<points.length; i+=2) p.lineTo(points[i],points[i+1]);
+    p.closePath();
+    p.fill();
+  }
+  function line(color,w,x1,y1,x2,y2) {
+    p.strokeStyle=color; p.lineWidth=w;
+    p.beginPath();p.moveTo(x1,y1);p.lineTo(x2,y2);p.stroke();
+  }
+  function circle(color,x,y,r) {
+    p.beginPath();p.arc(x,y,r,0,Math.PI*2);p.fillStyle=color;p.fill();
+  }
+  gradient(0,sea,[[0,'#3d71a2'],[.37,'#719aca'],[.65,'#e7b9b0'],[.9,'#f39d71'],[1,'#d87a61']]);
+  const sky = p.getImageData(0,0,W,sea);
+  for (let y=0,j=0;y<sea;y++) for (let x=0;x<W;x++,j+=4) {
+    const density = fbm(x*.002+27,y*.008+33) + .1*fbm(x*.01,y*.02);
+    const cloud = clip((density-.536)*4.8);
+    const d = Math.hypot((x-sx)*.83,y-sy);
+    const glow = 1/(1+d*d/88000);
+    const t = .1+.9*Math.abs(x/W-.5);
+    sky.data[j] += glow*67 + cloud*57 - t*9;
+    sky.data[j+1] += glow*34 + cloud*(26-y*.027) - t*19;
+    sky.data[j+2] += glow*15 + cloud*(11-y*.022) - t*18;
+  }
+  p.putImageData(sky,0,0);
+  const aureole = p.createRadialGradient(sx,sy,103,sx,sy,303);
+  aureole.addColorStop(0,'#ffeeaf70'); aureole.addColorStop(.3,'#ffe99a26'); aureole.addColorStop(1,'#ffe6a900');
+  circle(aureole,sx,sy,303);
+  circle('#fff9d9',sx,sy,105);
+  function ridge(n,color,x0,x1,base,top,amp) {
+    const points=[x0,sea];
+    for (let x=x0;x<=x1;x+=2) {
+      const f=(x-x0)/(x1-x0);
+      const y=base+(top-base)*f+amp*(.5-fbm(x*.004,n))*Math.sin(f*Math.PI)**.4;
+      points.push(x,y+rand()*2);
+    }
+    points.push(x1,sea);
+    path(color,points);
+  }
+  ridge(3,'#ce887a',0,W,520,484,269);
+  ridge(47,'#b97570',0,1180,361,sea,284);
+  ridge(14,'#936774',623,W,sea,453,230);
+  ridge(25,'#71586b',0,938,460,sea,221);
+  ridge(66,'#544958',963,W,sea,482,209);
+  gradient(sea,H,[[0,'#d5a99c'],[.15,'#9f8491'],[.5,'#536f87'],[1,'#21334b']]);
+  for (let i=0;i<69000;i++) {
+    const x=rand()*W, z=rand()**1.9, y=sea+z*(H-sea);
+    const wave=fbm(x*.004,y*.061);
+    const d=(x-sx)/(W*(.07+z*.13));
+    const reflect=Math.exp(-d*d)*rand();
+    const a = rand();
+    const light = reflect>.29 ? '#ffe4b6' : wave+rand()*.28>.65 ? '#dcb1a2' : '#2a4061';
+    p.fillStyle=light;
+    p.globalAlpha=reflect>.29 ? .14+reflect*.81 : .05+a*.25;
+    p.fillRect(x,y,(.24+rand())*(5+z*45),.5+z*3);
+  }
+  p.globalAlpha=1;
+  // A sloop under sail, and its broken reflection.
+  p.save();
+  p.translate(1039,849);
+  for(let y=6;y<160;y+=3) {
+    p.fillStyle=y<23?'#24324a84':'#ffdbaa81';
+    p.fillRect(-rand()*(155-y)*.27+Math.sin(y*.24)*11,y,(155-y)*rand()*.43,rand()*4);
+  }
+  path('#202939',[-76,-11,-42,-7,43,-9,77,-16,53,3,-55,5]);
+  path('#e6d2bf',[-40,-9,-25,-21,5,-21,17,-9]);
+  line('#302e39',3,4,-196,4,-8);
+  line('#322737',1,4,-190,-58,-14);
+  line('#382833',1,4,-193,61,-17);
+  p.beginPath();p.moveTo(-1,-189);p.quadraticCurveTo(-12,-119,-68,-32);p.lineTo(-1,-24);p.closePath();
+  p.fillStyle='#fff1d5';p.fill();
+  path('#edb68d',[10,-172,11,-26,54,-30]);
+  path('#a14e36',[4,-196,-20,-191,4,-187]);
+  line('#602b2b',2,-66,-28,6,-22);
+  p.restore();
+  // Dark wooded headland.
+  function tree(x,y,h) {
+    const lean = (rand()-.5)*.12;
+    const col='#182634';
+    path(col,[x-h*.022,y+3,x+h*.02,y+3,x+lean*h,y-h]);
+    for (let j=0;j<62;j++) {
+      const t=rand()*.94;
+      const a=x+h*lean*(1-t), b=y-h*(1-t);
+      const w=(rand()>.5?-1:1)*h*(.04+.135*t)*(.43+rand()*.72);
+      const lift=h*(.033+rand()*.096);
+      path(col,[a,b-lift*.5,a+w*.56,b,a+w,b+lift*.34,a+w*.6,b+lift*.33,a+w*.88,b+lift*.7,a+w*.29,b+lift*.6,a,b+lift]);
+    }
+  }
+  const bank=[-5,H];
+  for(let x=-5;x<685;x+=3) {
+    const y=712+x*.52+120*(noise(x*.008,5)-.5)+12*rand();
+    bank.push(x,y);
+    if (rand()>.33) tree(x,y,Math.max(6,(700-x)*(.04+rand()*.18)));
+  }
+  bank.push(778,1122,870,1170,909,H);
+  path('#172737',bank);
+  tree(42,836,552); tree(199,903,379); tree(299,937,272);
+  for (let i=0;i<11000;i++) {
+    const x = rand()*870, y=745+rand()*470;
+    if (y<786+x*.52) continue;
+    p.fillStyle = rand()<.56?'#3f56603c':'#0c15255a';
+    p.fillRect(x,y,rand()*11,rand()*7);
+  }
+  // Small birds silhouetted above the far shore.
+  for (const [x,y,w,roll] of [[661,258,21,-.17],[747,294,12,.21],[575,223,14,.18],[599,273,11,-.35],[694,210,8,.22]]) {
+    p.save();p.translate(x,y);p.rotate(roll);
+    p.beginPath();p.moveTo(-w,-w*.36);p.quadraticCurveTo(-w*.27,-w*.4,0,0);
+    p.quadraticCurveTo(w*.4,-w*.53,w,-w*.4);p.quadraticCurveTo(w*.34,-w*.2,0,w*.2);
+    p.closePath();p.fillStyle='#273345';p.fill();p.restore();
+  }
+  const plate=p.getImageData(0,0,W,H);
+  for(let j=0;j<plate.data.length;j+=4) {
+    const n=(rand()+rand()+rand()-1.5)*11;
+    for(let c=0;c<3;c++) plate.data[j+c]+=n;
+  }
+  p.putImageData(plate,0,0);
+  return photo;
+}
+show(crossing());
+</script>
+</body>
+</html>

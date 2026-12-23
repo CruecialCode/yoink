@@ -1,0 +1,499 @@
+{
+  "range": {
+    "from": "2023-02-23",
+    "to": "2026-12-07"
+  },
+  "searched": [
+    {
+      "source": "github",
+      "query": "emilkowalski/sonner issues sort:reactions-+1-desc (top 30)",
+      "found": 30
+    },
+    {
+      "source": "github",
+      "query": "emilkowalski/sonner issues sort:comments desc (top 30)",
+      "found": 30
+    },
+    {
+      "source": "github",
+      "query": "emilkowalski/sonner open issues (latest 50)",
+      "found": 50
+    },
+    {
+      "source": "github",
+      "query": "emilkowalski/sonner issues keyword searches: love, amazing, awesome, beautiful, smooth, stacking, simple, promise, react-hot-toast",
+      "found": 115
+    },
+    {
+      "source": "github",
+      "query": "shadcn-ui/ui issues and PRs mentioning sonner",
+      "found": 30
+    },
+    {
+      "source": "hacker-news",
+      "query": "hn.algolia.com exact \"sonner\", \"sonner.emilkowal.ski\", \"building-a-toast-component\" (thread #46135145)",
+      "found": 29
+    },
+    {
+      "source": "reddit",
+      "query": "reddit.com/search.json?q=sonner+toast+react (returned empty/blocked JSON)",
+      "found": 0
+    },
+    {
+      "source": "x",
+      "query": "X_BEARER_TOKEN / TWITTER_BEARER_TOKEN unset; X API not reachable",
+      "found": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "love-beautiful-defaults-feel",
+      "kind": "love",
+      "title": "Beautiful, clean defaults and seamless out-of-the-box feel",
+      "count": 7,
+      "intensity": 3,
+      "score": 21,
+      "quotes": [
+        {
+          "text": "First of all, great work, looks amazing and has a delightful user experience!!",
+          "url": "https://github.com/emilkowalski/sonner/issues/1",
+          "date": "2023-02-23"
+        },
+        {
+          "text": "Thanks for the making the most beautiful toast lib!",
+          "url": "https://github.com/emilkowalski/sonner/issues/113",
+          "date": "2023-08-07"
+        },
+        {
+          "text": "Thanks for this awesome simple & clean toast package, really love it",
+          "url": "https://github.com/emilkowalski/sonner/issues/62",
+          "date": "2023-04-25"
+        },
+        {
+          "text": "First of all much thanks, sonner is beautiful!",
+          "url": "https://github.com/emilkowalski/sonner/issues/618",
+          "date": "2025-04-04"
+        },
+        {
+          "text": "I've been using it for a long time and really appreciate how seamless and reliable it is out of the box.",
+          "url": "https://github.com/emilkowalski/sonner/issues/632",
+          "date": "2025-05-09"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "home.default",
+          "toast.hero-default",
+          "toast.stack-collapsed",
+          "toast.stack-expanded"
+        ],
+        "rows": [
+          "scr-home-desktop",
+          "scr-home-phone",
+          "state-toast-stack-collapsed-desktop",
+          "state-toast-stack-expanded-desktop",
+          "motion-toast-enter-desktop"
+        ],
+        "note": "default toast styling, restrained palette, typography, borders, shadows, and stacking animation polish"
+      },
+      "disposition": "protect",
+      "reason": "Core soul of Sonner (soul-monochrome-restraint, soul-stack-deck, soul-interruptible-ease); protected across home, stack, and enter rows."
+    },
+    {
+      "id": "love-simple-api-and-promise",
+      "kind": "love",
+      "title": "Simple imperative API and toast.promise ergonomics",
+      "count": 4,
+      "intensity": 3,
+      "score": 12,
+      "quotes": [
+        {
+          "text": "Great job on this package, it works perfectly and uses the same API as https://github.com/timolins/react-hot-toast :)",
+          "url": "https://github.com/emilkowalski/sonner/issues/17",
+          "date": "2023-02-28"
+        },
+        {
+          "text": "The promise toast `toast.promise()` is super handy",
+          "url": "https://github.com/emilkowalski/sonner/issues/681",
+          "date": "2025-08-27"
+        },
+        {
+          "text": "When using `toast.promise`, there is a subtle animation when the spinner is replaced by the checkmark icon.",
+          "url": "https://github.com/emilkowalski/sonner/issues/743",
+          "date": "2026-02-17"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.type-promise-loading",
+          "toast.type-promise-success",
+          "toast.type-default"
+        ],
+        "rows": [
+          "state-toast-type-promise-loading-desktop",
+          "state-toast-type-promise-success-desktop",
+          "int-observer-store"
+        ],
+        "note": "imperative toast() and toast.promise() API with loading spinner to success/error transition"
+      },
+      "disposition": "protect",
+      "reason": "Core DX and promise spinner-to-icon swap (soul-promise-and-dx); protected across promise and observer store rows."
+    },
+    {
+      "id": "complaint-strict-csp-inline-styles",
+      "kind": "complaint",
+      "title": "Incompatibility with strict CSPs due to inline styles",
+      "count": 22,
+      "intensity": 3,
+      "score": 66,
+      "quotes": [
+        {
+          "text": "Sonner does not work with strict CSPs as there's inline styles.",
+          "url": "https://github.com/emilkowalski/sonner/issues/449",
+          "date": "2024-06-13"
+        },
+        {
+          "text": "I'm currently (manually) creating hashes of the computed inline styles and using `unsafe-hashes` to allow them.",
+          "url": "https://github.com/emilkowalski/sonner/issues/449#issuecomment-2166002302",
+          "date": "2024-06-13"
+        },
+        {
+          "text": "Certain components don't work when unsafe-inline is not defined in the CSP, a security incompatibility",
+          "url": "https://github.com/shadcn-ui/ui/issues/4461",
+          "date": "2024-07-30"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "home.default",
+          "toast.hero-default"
+        ],
+        "rows": [
+          "scr-home-desktop"
+        ],
+        "note": "stylesheet injection and inline style attributes on toasts (partially addressed in v2 via CSS file)"
+      },
+      "disposition": "out-of-scope",
+      "reason": "Applies to downstream npm consumers running strict style-src CSP headers; this clone is a standalone local web app serving static CSS stylesheets rather than an npm package."
+    },
+    {
+      "id": "complaint-swipe-direction-discoverability",
+      "kind": "complaint",
+      "title": "Vertical-only swipe-to-dismiss felt unintuitive compared to horizontal swipe",
+      "count": 14,
+      "intensity": 3,
+      "score": 42,
+      "quotes": [
+        {
+          "text": "Oh, i didn't know that, i thought i was supposed to swipe it to some horizontal side (left/right) to dismiss it.",
+          "url": "https://github.com/emilkowalski/sonner/issues/141#issuecomment-1729804862",
+          "date": "2023-09-21"
+        },
+        {
+          "text": "I use Sonner in production, and our users are always trying to dismiss toasts by swiping right instead of up",
+          "url": "https://github.com/emilkowalski/sonner/issues/274#issuecomment-2382899674",
+          "date": "2024-09-30"
+        },
+        {
+          "text": "I had to double check the docs because swipe-to-dismiss appeared to not work, until realizing I need to swipe down. I think the majority of users are used to swiping right to dismiss toasts.",
+          "url": "https://github.com/emilkowalski/sonner/issues/460#issuecomment-2568748523",
+          "date": "2025-01-03"
+        },
+        {
+          "text": "Another argument for supporting horizontal swipe-to-dismiss is precedent; notifications are dismissed horizontally on MacOS and Android.",
+          "url": "https://github.com/emilkowalski/sonner/issues/460#issuecomment-2405654097",
+          "date": "2024-10-10"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast-swipe-out",
+          "toast-swipe-behaviors",
+          "toast.pos-bottom-right"
+        ],
+        "rows": [
+          "data-swipe-down-dismissed-desktop",
+          "data-swipe-right-dismissed-desktop",
+          "motion-toast-swipe-out-desktop"
+        ],
+        "note": "swipe-to-dismiss gesture directions (addressed in Sonner v2 via PR #544 adding horizontal swipe directions)"
+      },
+      "disposition": "keep",
+      "reason": "Already resolved in the live Sonner v2.0.x target (supports both vertical and outward horizontal swipe directions, matching soul-momentum-swipe)."
+    },
+    {
+      "id": "complaint-promise-config-flexibility",
+      "kind": "complaint",
+      "title": "Limited per-state configuration and awaiting on toast.promise",
+      "count": 17,
+      "intensity": 2,
+      "score": 34,
+      "quotes": [
+        {
+          "text": "Currently, `toast.promise` supports basic customization of messages for different states (loading, success, error), but lacks support for detailed configurations like different actions and descriptions for each state.",
+          "url": "https://github.com/emilkowalski/sonner/issues/464",
+          "date": "2024-07-02"
+        },
+        {
+          "text": "I've been struggling with the same thing here. I would love to have the same action buttons in my promise messages, but it lacks a lot of flexibility.",
+          "url": "https://github.com/emilkowalski/sonner/issues/464#issuecomment-2214007432",
+          "date": "2024-07-08"
+        },
+        {
+          "text": "Is it possible to expose promise from `toast.promise` to be able to await it? Maybe chaining a `.unwrap()` call could make it awaitable",
+          "url": "https://github.com/emilkowalski/sonner/issues/339",
+          "date": "2024-02-18"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.type-promise-loading",
+          "toast.type-promise-success"
+        ],
+        "rows": [
+          "state-toast-type-promise-loading-desktop",
+          "state-toast-type-promise-success-desktop"
+        ],
+        "note": "toast.promise state options and .unwrap() API"
+      },
+      "disposition": "out-of-scope",
+      "reason": "Downstream library API request for custom per-state action buttons inside toast.promise; the homepage demo only exercises loading/success text transitions (and .unwrap() is already shipped in v2)."
+    },
+    {
+      "id": "complaint-close-button-placement-styling",
+      "kind": "complaint",
+      "title": "Close button placement (top-left), discoverability, and dark/unstyled styling",
+      "count": 12,
+      "intensity": 2,
+      "score": 24,
+      "quotes": [
+        {
+          "text": "the default close button on toast notifications is positioned in the top-left corner rather than the more conventional top-right corner.",
+          "url": "https://github.com/emilkowalski/sonner/issues/747",
+          "date": "2026-02-26"
+        },
+        {
+          "text": "The close button is only visible on hover, which isn't easily discoverable for users. They may well not know the functionality exists if they never hover over the component.",
+          "url": "https://github.com/emilkowalski/sonner/issues/224",
+          "date": "2023-11-13"
+        },
+        {
+          "text": "There are no styles applied to the close button in dark mode:",
+          "url": "https://github.com/emilkowalski/sonner/issues/412",
+          "date": "2024-05-06"
+        },
+        {
+          "text": "I encountered the same issue. I believe it makes more sense for the closeButton to have no styles when {unstyled: true} is applied.",
+          "url": "https://github.com/emilkowalski/sonner/issues/433#issuecomment-2551398338",
+          "date": "2024-12-18"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.close-button",
+          "close-btn-dismiss"
+        ],
+        "rows": [
+          "state-toast-close-button-desktop",
+          "data-close-btn-dismiss-desktop"
+        ],
+        "note": "close button position, visibility, and styling in light/dark/unstyled modes"
+      },
+      "disposition": "keep",
+      "reason": "Top-left circular 20x20 close button is an intentional opinionated detail of the live source homepage; dark mode is not present on the light-only homepage."
+    },
+    {
+      "id": "complaint-accessibility-reduced-motion",
+      "kind": "complaint",
+      "title": "Accessibility gaps: screen reader announcements, ARIA labels, and reduced-motion glitches",
+      "count": 6,
+      "intensity": 3,
+      "score": 18,
+      "quotes": [
+        {
+          "text": "New toasts are not announced when using some screen readers like window's narrator (`ctrl+Start+Enter` on Windows 10/11) as well as old versions of iOS's VoiceOver",
+          "url": "https://github.com/emilkowalski/sonner/issues/306",
+          "date": "2024-01-19"
+        },
+        {
+          "text": "Not too hopeful with accessibility, as it isn't pleasant to use at all with reduced motion enabled. They flicker when added and linger around when swiped away.",
+          "url": "https://news.ycombinator.com/item?id=46184146",
+          "date": "2025-12-07"
+        },
+        {
+          "text": "It\u2019s notable that accessibility isn\u2019t mentioned once in this post, or, in fact, in the component\u2019s documentation. It's a red flag for sure.",
+          "url": "https://news.ycombinator.com/item?id=46183323",
+          "date": "2025-12-07"
+        },
+        {
+          "text": "Currently, it has the ARIA-label `aria-label=\"Close Button\"`. For multilingual applications, it would be perfect to have the ability to customize this label based on the application's language.",
+          "url": "https://github.com/emilkowalski/sonner/issues/617",
+          "date": "2025-04-01"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "home.reduced-motion",
+          "toast-hotkey"
+        ],
+        "rows": [
+          "state-home-reduced-motion-desktop",
+          "data-toast-hotkey-desktop"
+        ],
+        "note": "ARIA live region semantics, customizable ARIA labels, and prefers-reduced-motion transitions"
+      },
+      "disposition": "keep",
+      "reason": "Live Sonner v2.0.8 already ships aria-live=\"polite\", closeButtonAriaLabel, and prefers-reduced-motion media query disabling transitions/animations; OS screen-reader/Headless UI dialog quirks are outside this single-page clone."
+    },
+    {
+      "id": "complaint-modal-dialog-pointer-events",
+      "kind": "complaint",
+      "title": "Toasts rendered above modal dialogs cannot be clicked or swiped",
+      "count": 6,
+      "intensity": 3,
+      "score": 18,
+      "quotes": [
+        {
+          "text": "the toast renders visually above the modal but does not respond to swipe/dismiss interactions. Pointer events appear to be captured or blocked.",
+          "url": "https://github.com/emilkowalski/sonner/issues/667",
+          "date": "2025-07-17"
+        },
+        {
+          "text": "This will also close the dialog if the toast is in the backdrop area. The solution works only if you also add this to `DialogPrimitive.Content`",
+          "url": "https://github.com/emilkowalski/sonner/issues/667#issuecomment-3989558189",
+          "date": "2026-03-03"
+        },
+        {
+          "text": "A toast fired from inside a modal Dialog renders on top and its action button looks clickable, but `body` has `pointer-events: none` and the toaster inherits it.",
+          "url": "https://github.com/emilkowalski/sonner/issues/667#issuecomment-6501643605",
+          "date": "2026-10-29"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.hero-default"
+        ],
+        "rows": [
+          "state-toast-hero-default-desktop"
+        ],
+        "note": "toaster pointer-events layering when modal dialogs lock body pointer events"
+      },
+      "disposition": "out-of-scope",
+      "reason": "Involves third-party Radix UI / shadcn-ui modal dialogs setting body pointer-events: none; no modal dialog exists on the Sonner homepage."
+    },
+    {
+      "id": "complaint-mobile-breakpoint-and-offset",
+      "kind": "complaint",
+      "title": "Hardcoded 600px mobile breakpoint and mobile offset viewport overflow",
+      "count": 7,
+      "intensity": 2,
+      "score": 14,
+      "quotes": [
+        {
+          "text": "Sonner has a fixed `600px` as the mobile breakpoint, but that's different from our design system(`720px`).",
+          "url": "https://github.com/emilkowalski/sonner/issues/376",
+          "date": "2024-03-20"
+        },
+        {
+          "text": "This should be a feature, not great having to edit the source or overpower the styling",
+          "url": "https://github.com/emilkowalski/sonner/issues/376#issuecomment-2474471052",
+          "date": "2024-11-13"
+        },
+        {
+          "text": "Below the 600px breakpoint the toaster's own box is larger than the viewport and sits past the right edge.",
+          "url": "https://github.com/emilkowalski/sonner/issues/789",
+          "date": "2026-09-29"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.hero-default",
+          "toast.stack-collapsed"
+        ],
+        "rows": [
+          "scr-home-phone",
+          "state-toast-stack-collapsed-phone"
+        ],
+        "note": "mobile responsive layout below 600px and horizontal toaster offsets"
+      },
+      "disposition": "out-of-scope",
+      "reason": "Custom mobileBreakpoint prop is a downstream library customization feature; 1:1 parity requires preserving the source 600px breakpoint and 16px mobile offsets on phone width."
+    },
+    {
+      "id": "complaint-dynamic-custom-toast-height",
+      "kind": "complaint",
+      "title": "Dynamic and custom toast height changes break stacking and clipping",
+      "count": 4,
+      "intensity": 2,
+      "score": 8,
+      "quotes": [
+        {
+          "text": "When using `toast.custom()`, stacking a short custom toast in front of a tall custom toast causes the bottom of the taller toast to remain visually exposed beneath the shorter one.",
+          "url": "https://github.com/emilkowalski/sonner/issues/748",
+          "date": "2026-03-04"
+        },
+        {
+          "text": "if toast B's height is different than toast A's height, you would expect the positioning / sizing of the toast container to accommodate this change, but it doesn't",
+          "url": "https://github.com/emilkowalski/sonner/issues/719",
+          "date": "2025-12-04"
+        },
+        {
+          "text": "I am experiencing the same bug. I noticed it through the toast.promise API, when loading toasts have different height from the actual success / error toasts.",
+          "url": "https://github.com/emilkowalski/sonner/issues/719#issuecomment-3807334701",
+          "date": "2026-01-27"
+        }
+      ],
+      "maps_to": {
+        "screens": [
+          "toast.type-custom",
+          "toast.headless",
+          "toast.stack-collapsed"
+        ],
+        "rows": [
+          "state-toast-type-custom-desktop",
+          "state-toast-headless-desktop"
+        ],
+        "note": "toast height recalculation on update and stacked clipping of taller custom toasts"
+      },
+      "disposition": "out-of-scope",
+      "reason": "Height clipping bug only triggers when stacking arbitrary multi-height third-party custom JSX toasts; the homepage custom and headless examples render at fixed single heights."
+    }
+  ],
+  "thin": [
+    {
+      "title": "Toasts as a clean audit trail of UI actions",
+      "quotes": [
+        {
+          "text": "Toasts as an audit trail of actions taken across the UI seems nice to me though, otherwise the alternative affordances disappear as you click around. Sonner does it quite well",
+          "url": "https://news.ycombinator.com/item?id=46200004",
+          "date": "2025-12-09"
+        }
+      ]
+    },
+    {
+      "title": "Swipe state stuck on pointercancel or triggered during slow text selection drag",
+      "quotes": [
+        {
+          "text": "After a `pointercancel` the toast stays in the swiping state, and from then on it follows the mouse on plain hover, with no button pressed",
+          "url": "https://github.com/emilkowalski/sonner/issues/779#issuecomment-6124624038",
+          "date": "2026-10-12"
+        },
+        {
+          "text": "Dragging right across the title of a fresh, dismissible toast to select text can swipe the toast away.",
+          "url": "https://github.com/emilkowalski/sonner/issues/804",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "title": "Skepticism about the non-descriptive name 'Sonner'",
+      "quotes": [
+        {
+          "text": "Despite being the first point made, i feel that it\u2019s likely the name didn\u2019t contribute to its success, and possibly worked against it. It\u2019s not discoverable and it doesn\u2019t tell the reader much of anything.",
+          "url": "https://news.ycombinator.com/item?id=46183520",
+          "date": "2025-12-07"
+        }
+      ]
+    }
+  ]
+}

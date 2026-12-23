@@ -1,0 +1,367 @@
+# Slop catalog: colour, type, surfaces, depth.
+# Schema: references/slop.md. A hit is a candidate, never a verdict.
+# Hex values in `collapses_to` were checked against Tailwind v3.4 colors.js and the v4 theme.css.
+entries:
+  - id: visual-indigo-gradient
+    name: Indigo to violet gradient
+    looks_like: "A blue-violet or purple-to-blue gradient fills the hero, the primary button or a headline word"
+    collapses_to: "Tailwind's indigo-500 to purple-500 pair (#6366f1 to #a855f7 in v3, #615fff to #ad46ff in v4), usually written from-indigo-500 to-purple-600 or from-purple-600 via-indigo-600 to-blue-500"
+    severity: 3
+    intentional_when: "The gradient is the brand: the same hues are in the logo, the product and older marketing, or the team has defended it in public. One gradient on one owned surface is a choice; the same violet sweep on buttons, text and backgrounds is not"
+    detect:
+      - kind: test
+        name: gradient-hue
+        from: 235
+        to: 290
+        min: 1
+      - kind: css
+        in: classes
+        pattern: '\b(?:from|via|to)-(?:indigo|violet|purple|fuchsia)-[4-7]00\b'
+        min: 1
+      - kind: judge
+        question: "Is the gradient used once as an accent the brand owns, or spread across unrelated elements?"
+    sources:
+      - https://www.claude.com/blog/improving-frontend-design-through-skills
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: visual-indigo-accent
+    name: Default indigo or violet accent
+    looks_like: "The one saturated colour on buttons, links and active states is an indigo or violet near #6366f1"
+    collapses_to: "Tailwind indigo-500 (#6366f1 in v3, #615fff in v4) or its neighbour violet-500 (#8b5cf6, #8e51ff): the bg-indigo-500 button of Tailwind's own examples"
+    severity: 2
+    intentional_when: "Violet is the established brand colour and predates the generated look (it is in the logo, the app icon and print), or the value is a custom mix rather than a stock palette step"
+    detect:
+      - kind: test
+        name: accent-hue
+        from: 235
+        to: 280
+        min_sat: 0.6
+      - kind: css
+        in: colors
+        pattern: '#(?:6366f1|4f46e5|8b5cf6|7c3aed|a855f7|9333ea|615fff|4f39f6|8e51ff|7f22fe|ad46ff|9810fa)\b'
+        min: 1
+      - kind: judge
+        question: "Does this violet appear in the logo and older brand material, or only in the interface chrome?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://superdesign.dev/blog/why-ai-design-looks-generic
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+
+  - id: visual-default-sans
+    name: Inter or a system sans for every word
+    looks_like: "Headings, body and buttons are all set in Inter, Roboto, Arial or the system sans, with no display face and little contrast between levels"
+    collapses_to: "The safe sans of starter templates: Inter, Roboto, Arial, or Tailwind's font-sans system stack with nothing set"
+    severity: 2
+    intentional_when: "The team chose a neutral grotesque on purpose and tuned it (OpenType features, tighter tracking at display sizes, a clear size and weight scale), or the product deliberately uses the platform font to feel native"
+    detect:
+      - kind: test
+        name: font-default
+        families: [Inter, Roboto, Arial, Helvetica, Helvetica Neue, Open Sans, Lato, Segoe UI, system-ui, ui-sans-serif, sans-serif]
+        share_gte: 0.95
+      - kind: judge
+        question: "Is the type tuned (tracking, weights, a real scale), or is this the untouched default sans at default weights?"
+    sources:
+      - https://www.claude.com/blog/improving-frontend-design-through-skills
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+
+  - id: visual-second-default-fonts
+    name: Space Grotesk, Geist or Instrument Serif by reflex
+    looks_like: "The display face is one of the few a model reaches for once Inter is ruled out: Space Grotesk, Geist or Instrument Serif"
+    collapses_to: "The model's next most likely font after a ban on Inter; Anthropic's own prompt names Space Grotesk as a convergent choice"
+    severity: 1
+    intentional_when: "The face is the company's own or part of its identity (Geist on its maker's properties), was chosen before 2025, or is paired and tuned in a way a default never is"
+    detect:
+      - kind: css
+        in: fonts
+        pattern: 'Space Grotesk|Instrument Serif|\bGeist\b'
+        min: 1
+      - kind: judge
+        question: "Was this face chosen for the subject, or is it the usual stand-in for Inter?"
+    sources:
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://www.claude.com/blog/improving-frontend-design-through-skills
+      - https://khalidbuilds.com/guides/deslop-ai-website
+
+  - id: visual-cream-serif-terracotta
+    name: Cream paper, serif display, terracotta accent
+    looks_like: "A warm off-white page, a high-contrast serif headline and one clay-orange accent, whatever the subject"
+    collapses_to: "The second-generation default: background near #F4F1EA, a display serif such as Fraunces, Playfair or Cormorant, accent near #D97757 (close to Claude's own interface accent)"
+    severity: 2
+    intentional_when: "The product is editorial, bookish, food or craft and the palette comes from its own world (packaging, print, a physical space), or the brand had this look before 2025"
+    detect:
+      - kind: css
+        in: colors
+        pattern: '#(?:f4f1ea|fbf9f5|d97757)\b'
+        min: 1
+      - kind: judge
+        question: "Do the cream ground, the serif display and the clay accent come from this subject, or would the same three appear on any brief?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+  - id: visual-near-black-neon-accent
+    name: Near-black ground with one neon accent
+    looks_like: "An almost black page with a single acid-green, lime or vermilion accent on buttons and highlights"
+    collapses_to: "The 'techy' default cluster named in Anthropic's design skill: a near-black background and one bright acid-green or vermilion accent"
+    severity: 2
+    intentional_when: "Dark is the product's working condition (terminals, editors, trading, audio, night use) and the accent has a job such as status or the one primary action, or the neon is a long-standing brand colour"
+    detect:
+      - kind: test
+        name: accent-hue
+        from: 65
+        to: 115
+        min_sat: 0.75
+      - kind: judge
+        question: "Is the page dark because of how the product is used, and does the single bright accent mark something, or is this the default developer-tool costume?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://mowgli.ai/blog/why-ai-built-apps-look-the-same
+      - https://khalidbuilds.com/guides/deslop-ai-website
+
+  - id: visual-dark-glow
+    name: Blurred glows and aurora blobs
+    looks_like: "Soft coloured orbs, a radial halo or a glowing shadow sit behind the hero or under cards, usually on a dark ground"
+    collapses_to: "One-class atmosphere: Tailwind blur-3xl (64px) on an absolutely placed gradient div, or a coloured zero-offset box-shadow"
+    severity: 3
+    intentional_when: "Light is the subject (a camera, a display, a game, an audio visualiser), or the glow is a fixed part of an identity system the team built, used in one place and not animated"
+    detect:
+      - kind: test
+        name: dark-glow
+        min: 2
+      - kind: dom
+        selector: '[class*="blur-3xl"], [class*="blur-2xl"]'
+        min: 2
+      - kind: judge
+        question: "Does the glow show something about the product, or is it atmosphere added because the page looked plain?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://www.adriankrebs.ch/blog/design-slop/
+
+  - id: visual-glassmorphism
+    name: Frosted glass panels
+    looks_like: "Translucent blurred surfaces: a see-through sticky nav, glass cards over a gradient, a frosted pill above the headline"
+    collapses_to: "Tailwind backdrop-blur (backdrop-blur-md is 12px) on bg-white/10: the frosted card treatment that became a generated default after 2022"
+    severity: 2
+    intentional_when: "A real layer sits over moving or scrolling content and the blur keeps it legible (a toolbar over a map, a sheet over a photo, chrome that follows the OS material), and only that layer is glass"
+    detect:
+      - kind: dom
+        selector: '[class*="backdrop-blur"]'
+        min: 3
+      - kind: css
+        in: stylesheet
+        pattern: 'backdrop-filter:\s*blur\('
+        min: 3
+      - kind: judge
+        question: "Is there real content moving under each blurred surface, or is glass the page's default card style?"
+    sources:
+      - https://dev.to/polydraft/every-vibe-coded-site-looks-the-same-i-wrote-a-linter-for-the-default-look-2g0p
+      - https://www.developersdigest.tech/blog/ai-design-slop-and-how-to-spot-it
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+
+  - id: visual-uniform-radius
+    name: One big radius on everything
+    looks_like: "Cards, buttons, inputs, images and panels all share the same large rounded corner"
+    collapses_to: "Tailwind rounded-2xl (1rem) or rounded-xl (0.75rem) on every container; shadcn/ui's Card ships rounded-xl"
+    severity: 2
+    intentional_when: "A documented radius scale exists and one soft radius is the brand's shape language (the logo, app icon or hardware share it), or nested elements step the radius down on purpose"
+    detect:
+      - kind: test
+        name: radius-uniform
+        min_px: 12
+        share_gte: 0.8
+      - kind: judge
+        question: "Do corners vary by role and nesting, or is one large radius stamped on every box?"
+    sources:
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+
+  - id: visual-same-soft-shadow
+    name: The same soft grey shadow under every card
+    looks_like: "Every card and panel carries an identical faint drop shadow, black at ten percent"
+    collapses_to: "Tailwind shadow-sm (0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)), the shadow on shadcn/ui's Card"
+    severity: 1
+    intentional_when: "The product has an elevation system where shadow means something (resting, raised, overlay) and this is its lowest step, used consistently"
+    detect:
+      - kind: css
+        in: shadows
+        pattern: 'rgba?\(0,\s*0,\s*0,\s*0?\.1\)|rgb\(0 0 0 / 0?\.1\)'
+        share_gte: 0.7
+      - kind: judge
+        question: "Does shadow separate layers that really overlap, or does every box get the same one?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://prg.sh/ramblings/Why-Your-AI-Keeps-Building-the-Same-Purple-Gradient-Website
+      - https://news.ycombinator.com/item?id=48504912
+
+  - id: visual-accent-word
+    name: One coloured word in the headline
+    looks_like: "A headline with exactly one word or phrase picked out in the accent colour, a gradient, italics or a serif"
+    collapses_to: "The three-class Tailwind pattern bg-gradient-to-r bg-clip-text text-transparent on a span, or one serif italic word in an otherwise sans hero"
+    severity: 2
+    intentional_when: "The accented word is a signature the brand repeats as a system (always the verb, always the product name), appears once, and also exists in the lockup or campaigns outside the site"
+    detect:
+      - kind: test
+        name: accent-word
+      - kind: css
+        in: classes
+        pattern: '\bbg-clip-text(?![\w-])'
+        min: 1
+      - kind: judge
+        question: "Is the single accented word a repeated brand device, or decoration on this one headline?"
+    sources:
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://www.adriankrebs.ch/blog/design-slop/
+
+  - id: visual-tracked-caps-labels
+    name: Tracked all-caps micro labels
+    looks_like: "Small uppercase labels with wide letter-spacing on tags, table heads, nav items and captions"
+    collapses_to: "Tailwind uppercase tracking-widest (0.1em) or tracking-wider (0.05em) on text-xs, usually in muted grey"
+    severity: 2
+    intentional_when: "Capitals are the display voice of the identity (a wordmark-led or signage-led brand) and labels follow it, or the caps mark a real code system such as tickers, airport codes or legal classes"
+    detect:
+      - kind: dom
+        selector: '[class*="uppercase"][class*="tracking-wide"]'
+        min: 4
+      - kind: css
+        in: stylesheet
+        pattern: 'text-transform:\s*uppercase;[^}]*letter-spacing:\s*0?\.(?:0[5-9]|[1-9])\d*em|letter-spacing:\s*0?\.(?:0[5-9]|[1-9])\d*em;[^}]*text-transform:\s*uppercase'
+        min: 3
+      - kind: judge
+        question: "Would each small caps label say the same thing in sentence case at normal tracking?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+
+  - id: visual-mono-costume
+    name: Monospace as costume
+    looks_like: "Small labels, captions and meta rows are set in a monospace face although nothing on the page is code or data"
+    collapses_to: "font-mono (JetBrains Mono, Geist Mono, ui-monospace) on text-xs labels: the model's shorthand for technical"
+    severity: 2
+    intentional_when: "The content is code, a terminal, figures that must align or identifiers people copy, or the whole identity is typewriter or terminal-led and mono is the body face"
+    detect:
+      - kind: dom
+        selector: '[class*="font-mono"][class*="uppercase"]:not(code):not(pre):not(kbd)'
+        min: 3
+      - kind: judge
+        question: "Is the monospace text code, a figure or an identifier, or ordinary words dressed as technical?"
+    sources:
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+      - https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+  - id: visual-pill-overload
+    name: Pills on everything
+    looks_like: "Buttons, tags, badges, nav items and filters are all fully rounded capsules, often in clusters"
+    collapses_to: "Tailwind rounded-full on every control; shadcn/ui's Badge ships rounded-full"
+    severity: 2
+    intentional_when: "The capsule is the brand's one shape and is reserved for a role (only primary actions, or only filters), or a platform convention calls for it (chips in a mobile filter bar)"
+    detect:
+      - kind: test
+        name: pill-count
+        min: 12
+      - kind: judge
+        question: "Does the pill shape mark one kind of thing, or is it on buttons, tags, badges and nav alike?"
+    sources:
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+
+  - id: visual-colored-side-border
+    name: Coloured stripe on one edge of a card
+    looks_like: "Cards or callouts carry a thick accent-coloured border on the left or top edge only"
+    collapses_to: "Tailwind border-l-4 border-indigo-500 (or border-t-4) on a rounded card"
+    severity: 2
+    intentional_when: "The stripe encodes something (severity, status, category, a quoted passage) and its colours map to a legend used across the product"
+    detect:
+      - kind: css
+        in: classes
+        pattern: '\bborder-[lt]-(?:4|8|\[[3-8]px\])'
+        min: 1
+      - kind: css
+        in: stylesheet
+        pattern: 'border-(?:left|top):\s*[3-8]px solid'
+        min: 2
+      - kind: judge
+        question: "Does the coloured edge carry a meaning the reader can decode, or is it decoration?"
+    sources:
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://vibemole.com/resources/avoid-vibecoded-app-design
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md
+
+  - id: visual-grey-small-text
+    name: Tiny low-contrast grey text
+    looks_like: "Body copy and labels are small and mid-grey, hard to read, most often on a dark theme"
+    collapses_to: "text-xs or text-sm (12 and 14px) in a muted grey such as slate-400 or zinc-500 on a near-black ground"
+    severity: 2
+    intentional_when: "Small grey type is kept for true secondary matter (timestamps, legal lines) and passes contrast, in a dense professional tool whose users want density"
+    detect:
+      - kind: test
+        name: grey-small-text
+        max_px: 13
+        share_gte: 0.35
+      - kind: test
+        name: text-min-below
+        px: 11
+      - kind: judge
+        question: "Is the grey small text secondary information, or is the main reading text also small and faint?"
+    sources:
+      - https://www.adriankrebs.ch/blog/design-slop/
+      - https://raw.githubusercontent.com/cyxzdev/Uncodixfy/main/Uncodixfy.md
+      - https://www.developersdigest.tech/blog/ai-design-slop-and-how-to-spot-it
+
+  - id: visual-bordered-everything
+    name: A hairline box around everything
+    looks_like: "Every group of content sits in its own 1px bordered rounded container, so the page reads as a grid of outlines"
+    collapses_to: "The reflex wrapper border border-slate-200 rounded-xl p-4 shadow-sm, used in place of spacing or type hierarchy"
+    severity: 2
+    intentional_when: "The product is a dense tool where borders separate regions that scroll or resize on their own (panes, tables, editors), and its reading or marketing surfaces are not boxed"
+    detect:
+      - kind: test
+        name: boxed-containers
+        min: 10
+      - kind: judge
+        question: "Could spacing, a rule or type contrast replace most of these outlines without losing structure?"
+    sources:
+      - https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+      - https://dev.to/kkk_dev_1b0a00f5047cb4de6/why-every-claude-code-built-site-looks-the-same-and-the-image-layer-that-breaks-it-37jp
+      - https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4
+
+  - id: visual-hard-shadow-stickers
+    name: Hard offset shadows and sticker badges
+    looks_like: "Thick black outlines, solid offset drop shadows with no blur, and tilted sticker-like badges"
+    collapses_to: "The neo-brutalist kit (a 2px black border with a 4px 4px 0 black shadow), listed by Impeccable as how one model family designs"
+    severity: 1
+    intentional_when: "Neo-brutalism is the declared identity, applied with its own type and colour system across product and marketing, and the team shipped it before the generated version became common"
+    detect:
+      - kind: css
+        in: shadows
+        pattern: '(?:^|[",(]\s*|\)\s)-?[2-9]px -?[2-9]px 0(?:px)?(?:\s|,|"|$)'
+        min: 2
+      - kind: judge
+        question: "Is the hard-shadow style carried through type, colour and layout as a system, or applied as a skin to a standard template?"
+    sources:
+      - https://impeccable.style/slop/
+
+  - id: visual-decorative-grid-background
+    name: Decorative grid-line background
+    looks_like: "A faint graph-paper grid or dot pattern lies behind the hero with nothing plotted on it"
+    collapses_to: "Two crossed 1px linear-gradients tiled with a small background-size, often faded out with a radial mask"
+    severity: 1
+    intentional_when: "A canvas, map, chart or measuring tool sits on the grid, or the product is about drawing, layout or data and the grid is its working surface"
+    detect:
+      - kind: css
+        in: gradients
+        pattern: '1px,\s*(?:transparent|rgba\(0,\s*0,\s*0,\s*0\))\s+1px'
+        min: 1
+      - kind: judge
+        question: "Is anything drawn, placed or measured on the grid, or is it only texture?"
+    sources:
+      - https://impeccable.style/slop/
+      - https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md

@@ -1,0 +1,226 @@
+{
+  "bottom-right, right 60 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "5px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "30px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "60px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": false
+      }
+    }
+  },
+  "bottom-right, right 60 fast": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "15px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "30px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "60px",
+          "y": "0px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": false
+      }
+    }
+  },
+  "bottom-right, down 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "5px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "20px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "40px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "",
+        "out": "false"
+      }
+    }
+  },
+  "bottom-right, up 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-2.8571428571428568px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-8px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-11.428571428571427px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "",
+        "out": "false"
+      }
+    }
+  },
+  "top-center, down 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "2.8571428571428568px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "8px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "11.428571428571427px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "",
+        "out": "false"
+      }
+    }
+  },
+  "top-center, up 40 slow": {
+    "userSelect": "auto",
+    "onText": {
+      "trail": [
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-5px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-20px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        },
+        {
+          "present": true,
+          "x": "0px",
+          "y": "-40px",
+          "swiping": "true",
+          "sel": "",
+          "out": "false"
+        }
+      ],
+      "after": {
+        "present": true,
+        "x": "0px",
+        "y": "0px",
+        "swiping": "false",
+        "sel": "",
+        "out": "false"
+      }
+    }
+  }
+}

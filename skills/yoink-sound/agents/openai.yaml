@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Sound"
+  short_description: "Rebuild a cue and compare it in context"
+  default_prompt: "Use $yoink-sound to reproduce this cue and compare its attack and tail in context."
+  brand_color: "#FF4E13"

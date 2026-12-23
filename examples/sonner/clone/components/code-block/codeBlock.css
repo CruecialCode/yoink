@@ -1,0 +1,168 @@
+/* Installation bar and monochrome syntax-highlighted code block styles. */
+/* evidence: taste/measure/styles.css, taste/tokens.json, taste/rules.md#rule-4 */
+
+.install-code {
+  padding: 0 62px 0 var(--space-lg); /* yoink-allow: reserves right space for copy button */
+  border-radius: var(--radius-control);
+  background: linear-gradient(to top, var(--color-surface-hover), var(--color-surface) var(--space-md));
+  font-family: var(--font-mono);
+  font-size: var(--type-banner-size);
+  line-height: 28px; /* yoink-allow: matches source code chip line-height */
+  position: relative;
+  cursor: copy;
+  height: 40px; /* yoink-allow: matches hero CTA height */
+  border: var(--border-hairline);
+  display: flex;
+  align-items: center;
+  color: var(--color-ink);
+}
+
+.install-copy {
+  position: absolute;
+  right: var(--space-sm);
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  border: var(--border-control);
+  background: var(--color-ground);
+  color: var(--color-ink);
+  border-radius: var(--radius-copy);
+  width: 26px; /* yoink-allow: install bar copy button square width */
+  height: 26px; /* yoink-allow: install bar copy button square height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copy-icon-slot {
+  display: flex;
+  transform-origin: center;
+}
+
+.copy-icon-slot[data-phase='exiting'] {
+  animation: copy-icon-out var(--motion-fast-duration) var(--motion-exit-swipe-easing) forwards;
+}
+
+.copy-icon-slot[data-phase='entering'] {
+  animation: copy-icon-in var(--motion-fast-duration) var(--motion-exit-swipe-easing) forwards;
+}
+
+@keyframes copy-icon-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+@keyframes copy-icon-in {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy-icon-slot {
+    animation: none !important;
+  }
+}
+
+.code-outer {
+  position: relative;
+}
+
+.code-copy-btn {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  z-index: 1;
+  width: 26px; /* yoink-allow: code block copy button square width */
+  height: 26px; /* yoink-allow: code block copy button square height */
+  border: var(--border-control);
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-ground);
+  cursor: pointer;
+  opacity: 0;
+  color: var(--color-ink);
+  transition:
+    background var(--motion-control-duration) var(--motion-control-easing),
+    box-shadow var(--motion-control-duration) var(--motion-control-easing),
+    opacity var(--motion-control-duration) var(--motion-control-easing);
+}
+
+.code-outer:hover .code-copy-btn,
+.code-copy-btn:focus-visible {
+  opacity: 1;
+}
+
+.code-copy-btn:hover {
+  background: var(--color-surface);
+}
+
+.code-copy-btn:focus-visible {
+  box-shadow: 0 0 0 1px var(--color-line-control); /* yoink-allow: source 1px control border focus ring alongside global outline */
+}
+
+.code-wrapper {
+  overflow: hidden;
+  margin: var(--space-xl) 0;
+  position: relative;
+  border-radius: var(--radius-control);
+  border: var(--border-hairline);
+  padding: 0;
+}
+
+.code-root {
+  padding: var(--space-xl);
+  margin: 0;
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: var(--type-code-size);
+  line-height: var(--type-code-line);
+  font-weight: var(--type-code-weight);
+  letter-spacing: var(--type-code-tracking);
+  white-space: pre-wrap;
+  color: var(--color-ink);
+  background: linear-gradient(to top, var(--color-surface-hover), var(--color-surface) var(--space-xl));
+}
+
+.code-line {
+  line-height: 1.4; /* yoink-allow: matches source unitless 1.4 Blink LayoutUnit line-height */
+}
+
+.code-empty-line {
+  display: inline-block;
+}
+
+/* Monochrome Prism token palette */
+.tok-comment,
+.tok-punctuation,
+.tok-operator {
+  color: var(--color-ink-subtle);
+}
+
+.tok-keyword,
+.tok-attr-name,
+.tok-string {
+  color: var(--color-ink-muted);
+}
+
+.tok-class-name,
+.tok-function,
+.tok-tag,
+.tok-attr-value,
+.tok-boolean,
+.tok-plain {
+  color: var(--color-ink);
+}

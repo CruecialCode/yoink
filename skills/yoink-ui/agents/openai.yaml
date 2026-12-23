@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yoink · Interfaces"
+  short_description: "Recreate a whole interaction, including its edge cases"
+  default_prompt: "Use $yoink-ui to reconstruct this journey and check what happens if I interrupt it."
+  brand_color: "#FF4E13"

@@ -1,0 +1,4199 @@
+{
+  "round": 3,
+  "at": "2026-12-10T16:23:20.862Z",
+  "thresholds": {
+    "channel": 16,
+    "max_diff_pct": 1,
+    "timing_ms": 17,
+    "timing_pct": 5,
+    "curve_dev": 0.05,
+    "loosened": false
+  },
+  "results": [
+    {
+      "id": "home.default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.14,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.default.phone.png",
+      "clone": "clone-screens/shots/home.default.phone.png",
+      "side": "parity/round-3/home.default.phone.side.png",
+      "diff": "parity/round-3/home.default.phone.diff.png",
+      "regions": [
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ]
+    },
+    {
+      "id": "home.full.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.38,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.full.phone.png",
+      "clone": "clone-screens/shots/home.full.phone.png",
+      "side": "parity/round-3/home.full.phone.side.png",
+      "diff": "parity/round-3/home.full.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 2748,
+          "w": 476,
+          "h": 26,
+          "pixels": 2899
+        },
+        {
+          "x": 60,
+          "y": 4366,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 32,
+          "y": 5700,
+          "w": 48,
+          "h": 48,
+          "pixels": 1850
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 4366,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 4548,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 4549,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 509,
+          "y": 2528,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 2528,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 33,
+          "y": 4272,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.hero-default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.hero-default.desktop.png",
+      "clone": "clone-screens/shots/toast.hero-default.desktop.png",
+      "side": "parity/round-3/toast.hero-default.desktop.side.png",
+      "diff": "parity/round-3/toast.hero-default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "toast.type-default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-default.desktop.png",
+      "clone": "clone-screens/shots/toast.type-default.desktop.png",
+      "side": "parity/round-3/toast.type-default.desktop.side.png",
+      "diff": "parity/round-3/toast.type-default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.type-description.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.1,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-description.desktop.png",
+      "clone": "clone-screens/shots/toast.type-description.desktop.png",
+      "side": "parity/round-3/toast.type-description.desktop.side.png",
+      "diff": "parity/round-3/toast.type-description.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 804,
+          "w": 201,
+          "h": 15,
+          "pixels": 714
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 482,
+          "y": 763,
+          "w": 68,
+          "h": 3,
+          "pixels": 126
+        }
+      ]
+    },
+    {
+      "id": "toast.type-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-success.desktop.png",
+      "clone": "clone-screens/shots/toast.type-success.desktop.png",
+      "side": "parity/round-3/toast.type-success.desktop.side.png",
+      "diff": "parity/round-3/toast.type-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.type-info.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-info.desktop.png",
+      "clone": "clone-screens/shots/toast.type-info.desktop.png",
+      "side": "parity/round-3/toast.type-info.desktop.side.png",
+      "diff": "parity/round-3/toast.type-info.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.type-warning.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-warning.desktop.png",
+      "clone": "clone-screens/shots/toast.type-warning.desktop.png",
+      "side": "parity/round-3/toast.type-warning.desktop.side.png",
+      "diff": "parity/round-3/toast.type-warning.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.type-error.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-error.desktop.png",
+      "clone": "clone-screens/shots/toast.type-error.desktop.png",
+      "side": "parity/round-3/toast.type-error.desktop.side.png",
+      "diff": "parity/round-3/toast.type-error.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.type-action.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.39,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-action.desktop.png",
+      "clone": "clone-screens/shots/toast.type-action.desktop.png",
+      "side": "parity/round-3/toast.type-action.desktop.side.png",
+      "diff": "parity/round-3/toast.type-action.desktop.diff.png",
+      "regions": [
+        {
+          "x": 400,
+          "y": 708,
+          "w": 584,
+          "h": 99,
+          "pixels": 3239
+        },
+        {
+          "x": 418,
+          "y": 585,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 414,
+          "y": 795,
+          "w": 45,
+          "h": 14,
+          "pixels": 244
+        },
+        {
+          "x": 898,
+          "y": 544,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        },
+        {
+          "x": 434,
+          "y": 297,
+          "w": 11,
+          "h": 13,
+          "pixels": 31
+        },
+        {
+          "x": 691,
+          "y": 282,
+          "w": 6,
+          "h": 7,
+          "pixels": 24
+        },
+        {
+          "x": 653,
+          "y": 279,
+          "w": 5,
+          "h": 12,
+          "pixels": 17
+        }
+      ]
+    },
+    {
+      "id": "toast.type-promise-loading.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.34,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-loading.desktop.png",
+      "clone": "clone-screens/shots/toast.type-promise-loading.desktop.png",
+      "side": "parity/round-3/toast.type-promise-loading.desktop.side.png",
+      "diff": "parity/round-3/toast.type-promise-loading.desktop.diff.png",
+      "regions": [
+        {
+          "x": 400,
+          "y": 781,
+          "w": 584,
+          "h": 49,
+          "pixels": 2900
+        },
+        {
+          "x": 433,
+          "y": 297,
+          "w": 168,
+          "h": 14,
+          "pixels": 467
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 482,
+          "y": 855,
+          "w": 68,
+          "h": 25,
+          "pixels": 339
+        },
+        {
+          "x": 414,
+          "y": 868,
+          "w": 45,
+          "h": 14,
+          "pixels": 244
+        },
+        {
+          "x": 418,
+          "y": 388,
+          "w": 20,
+          "h": 13,
+          "pixels": 60
+        }
+      ]
+    },
+    {
+      "id": "home.default.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.default.desktop.png",
+      "clone": "clone-screens/shots/home.default.desktop.png",
+      "side": "parity/round-3/home.default.desktop.side.png",
+      "diff": "parity/round-3/home.default.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "home.full.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.05,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.full.desktop.png",
+      "clone": "clone-screens/shots/home.full.desktop.png",
+      "side": "parity/round-3/home.full.desktop.side.png",
+      "diff": "parity/round-3/home.full.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 1555,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 400,
+          "y": 2607,
+          "w": 24,
+          "h": 24,
+          "pixels": 473
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 1514,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 418,
+          "y": 944,
+          "w": 5,
+          "h": 13,
+          "pixels": 25
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        },
+        {
+          "x": 523,
+          "y": 2415,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.type-promise-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.34,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-success.desktop.png",
+      "clone": "clone-screens/shots/toast.type-promise-success.desktop.png",
+      "side": "parity/round-3/toast.type-promise-success.desktop.side.png",
+      "diff": "parity/round-3/toast.type-promise-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 400,
+          "y": 781,
+          "w": 584,
+          "h": 49,
+          "pixels": 2900
+        },
+        {
+          "x": 433,
+          "y": 297,
+          "w": 168,
+          "h": 14,
+          "pixels": 467
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 482,
+          "y": 855,
+          "w": 68,
+          "h": 25,
+          "pixels": 339
+        },
+        {
+          "x": 414,
+          "y": 868,
+          "w": 45,
+          "h": 14,
+          "pixels": 244
+        },
+        {
+          "x": 418,
+          "y": 388,
+          "w": 20,
+          "h": 13,
+          "pixels": 60
+        }
+      ]
+    },
+    {
+      "id": "home.cta-hover.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.cta-hover.desktop.png",
+      "clone": "clone-screens/shots/home.cta-hover.desktop.png",
+      "side": "parity/round-3/home.cta-hover.desktop.side.png",
+      "diff": "parity/round-3/home.cta-hover.desktop.diff.png",
+      "regions": []
+    },
+    {
+      "id": "home.github-hover.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.github-hover.desktop.png",
+      "clone": "clone-screens/shots/home.github-hover.desktop.png",
+      "side": "parity/round-3/home.github-hover.desktop.side.png",
+      "diff": "parity/round-3/home.github-hover.desktop.diff.png",
+      "regions": []
+    },
+    {
+      "id": "home.first-focus.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.first-focus.desktop.png",
+      "clone": "clone-screens/shots/home.first-focus.desktop.png",
+      "side": "parity/round-3/home.first-focus.desktop.side.png",
+      "diff": "parity/round-3/home.first-focus.desktop.diff.png",
+      "regions": []
+    },
+    {
+      "id": "home.install-copied.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.install-copied.desktop.png",
+      "clone": "clone-screens/shots/home.install-copied.desktop.png",
+      "side": "parity/round-3/home.install-copied.desktop.side.png",
+      "diff": "parity/round-3/home.install-copied.desktop.diff.png",
+      "regions": []
+    },
+    {
+      "id": "home.banner-dismissed.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.banner-dismissed.desktop.png",
+      "clone": "clone-screens/shots/home.banner-dismissed.desktop.png",
+      "side": "parity/round-3/home.banner-dismissed.desktop.side.png",
+      "diff": "parity/round-3/home.banner-dismissed.desktop.diff.png",
+      "regions": [
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "home.reduced-motion.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0,
+      "dimensions_equal": true,
+      "source": "screens/shots/home.reduced-motion.desktop.png",
+      "clone": "clone-screens/shots/home.reduced-motion.desktop.png",
+      "side": "parity/round-3/home.reduced-motion.desktop.side.png",
+      "diff": "parity/round-3/home.reduced-motion.desktop.diff.png",
+      "regions": [
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "toast.type-custom.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-custom.desktop.png",
+      "clone": "clone-screens/shots/toast.type-custom.desktop.png",
+      "side": "parity/round-3/toast.type-custom.desktop.side.png",
+      "diff": "parity/round-3/toast.type-custom.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 494,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 453,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.hero-default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.14,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.hero-default.phone.png",
+      "clone": "clone-screens/shots/toast.hero-default.phone.png",
+      "side": "parity/round-3/toast.hero-default.phone.side.png",
+      "diff": "parity/round-3/toast.hero-default.phone.diff.png",
+      "regions": [
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ]
+    },
+    {
+      "id": "toast.type-default.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.59,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-default.phone.png",
+      "clone": "clone-screens/shots/toast.type-default.phone.png",
+      "side": "parity/round-3/toast.type-default.phone.side.png",
+      "diff": "parity/round-3/toast.type-default.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 476,
+          "h": 26,
+          "pixels": 2899
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 32,
+          "y": 320,
+          "w": 142,
+          "h": 10,
+          "pixels": 546
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        }
+      ]
+    },
+    {
+      "id": "toast.type-description.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.69,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-description.phone.png",
+      "clone": "clone-screens/shots/toast.type-description.phone.png",
+      "side": "parity/round-3/toast.type-description.phone.side.png",
+      "diff": "parity/round-3/toast.type-description.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 601,
+          "h": 28,
+          "pixels": 3879
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 190,
+          "y": 320,
+          "w": 194,
+          "h": 10,
+          "pixels": 754
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        },
+        {
+          "x": 694,
+          "y": 590,
+          "w": 9,
+          "h": 26,
+          "pixels": 88
+        },
+        {
+          "x": 71,
+          "y": 1656,
+          "w": 4,
+          "h": 3,
+          "pixels": 12
+        },
+        {
+          "x": 34,
+          "y": 1650,
+          "w": 3,
+          "h": 2,
+          "pixels": 5
+        }
+      ]
+    },
+    {
+      "id": "toast.type-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.67,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-success.phone.png",
+      "clone": "clone-screens/shots/toast.type-success.phone.png",
+      "side": "parity/round-3/toast.type-success.phone.side.png",
+      "diff": "parity/round-3/toast.type-success.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 601,
+          "h": 26,
+          "pixels": 3867
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 400,
+          "y": 320,
+          "w": 158,
+          "h": 10,
+          "pixels": 610
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        }
+      ]
+    },
+    {
+      "id": "toast.type-info.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.6,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-info.phone.png",
+      "clone": "clone-screens/shots/toast.type-info.phone.png",
+      "side": "parity/round-3/toast.type-info.phone.side.png",
+      "diff": "parity/round-3/toast.type-info.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 573,
+          "h": 26,
+          "pixels": 3191
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        },
+        {
+          "x": 574,
+          "y": 320,
+          "w": 100,
+          "h": 10,
+          "pixels": 378
+        }
+      ]
+    },
+    {
+      "id": "toast.type-warning.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.65,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-warning.phone.png",
+      "clone": "clone-screens/shots/toast.type-warning.phone.png",
+      "side": "parity/round-3/toast.type-warning.phone.side.png",
+      "diff": "parity/round-3/toast.type-warning.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 636,
+          "h": 28,
+          "pixels": 3702
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 32,
+          "y": 344,
+          "w": 156,
+          "h": 54,
+          "pixels": 1376
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        }
+      ]
+    },
+    {
+      "id": "toast.type-error.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.63,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-error.phone.png",
+      "clone": "clone-screens/shots/toast.type-error.phone.png",
+      "side": "parity/round-3/toast.type-error.phone.side.png",
+      "diff": "parity/round-3/toast.type-error.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 632,
+          "h": 26,
+          "pixels": 3599
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 204,
+          "y": 344,
+          "w": 114,
+          "h": 49,
+          "pixels": 890
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        }
+      ]
+    },
+    {
+      "id": "toast.type-action.phone",
+      "type": "pixel",
+      "pass": false,
+      "diff_pct": 1.67,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-action.phone.png",
+      "clone": "clone-screens/shots/toast.type-action.phone.png",
+      "side": "parity/round-3/toast.type-action.phone.side.png",
+      "diff": "parity/round-3/toast.type-action.phone.diff.png",
+      "regions": [
+        {
+          "x": 34,
+          "y": 1080,
+          "w": 643,
+          "h": 83,
+          "pixels": 6297
+        },
+        {
+          "x": 68,
+          "y": 590,
+          "w": 476,
+          "h": 27,
+          "pixels": 2852
+        },
+        {
+          "x": 208,
+          "y": 1453,
+          "w": 402,
+          "h": 29,
+          "pixels": 2284
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 218,
+          "y": 1236,
+          "w": 132,
+          "h": 26,
+          "pixels": 1102
+        },
+        {
+          "x": 34,
+          "y": 1015,
+          "w": 119,
+          "h": 28,
+          "pixels": 996
+        },
+        {
+          "x": 69,
+          "y": 1456,
+          "w": 120,
+          "h": 21,
+          "pixels": 863
+        },
+        {
+          "x": 418,
+          "y": 1234,
+          "w": 110,
+          "h": 28,
+          "pixels": 851
+        },
+        {
+          "x": 488,
+          "y": 1366,
+          "w": 208,
+          "h": 10,
+          "pixels": 810
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        }
+      ]
+    },
+    {
+      "id": "toast.type-promise-loading.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.89,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-loading.phone.png",
+      "clone": "clone-screens/shots/toast.type-promise-loading.phone.png",
+      "side": "parity/round-3/toast.type-promise-loading.phone.side.png",
+      "diff": "parity/round-3/toast.type-promise-loading.phone.diff.png",
+      "regions": [
+        {
+          "x": 99,
+          "y": 772,
+          "w": 117,
+          "h": 59,
+          "pixels": 1783
+        },
+        {
+          "x": 243,
+          "y": 772,
+          "w": 192,
+          "h": 62,
+          "pixels": 1777
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 482,
+          "y": 344,
+          "w": 152,
+          "h": 49,
+          "pixels": 1380
+        },
+        {
+          "x": 162,
+          "y": 590,
+          "w": 137,
+          "h": 28,
+          "pixels": 914
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 69,
+          "y": 960,
+          "w": 116,
+          "h": 56,
+          "pixels": 701
+        },
+        {
+          "x": 321,
+          "y": 590,
+          "w": 135,
+          "h": 26,
+          "pixels": 690
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 68,
+          "y": 592,
+          "w": 74,
+          "h": 21,
+          "pixels": 526
+        }
+      ]
+    },
+    {
+      "id": "toast.type-promise-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.89,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-promise-success.phone.png",
+      "clone": "clone-screens/shots/toast.type-promise-success.phone.png",
+      "side": "parity/round-3/toast.type-promise-success.phone.side.png",
+      "diff": "parity/round-3/toast.type-promise-success.phone.diff.png",
+      "regions": [
+        {
+          "x": 99,
+          "y": 772,
+          "w": 117,
+          "h": 59,
+          "pixels": 1783
+        },
+        {
+          "x": 243,
+          "y": 772,
+          "w": 192,
+          "h": 62,
+          "pixels": 1777
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 482,
+          "y": 344,
+          "w": 152,
+          "h": 49,
+          "pixels": 1380
+        },
+        {
+          "x": 162,
+          "y": 590,
+          "w": 137,
+          "h": 28,
+          "pixels": 914
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 69,
+          "y": 960,
+          "w": 116,
+          "h": 56,
+          "pixels": 701
+        },
+        {
+          "x": 321,
+          "y": 590,
+          "w": 135,
+          "h": 26,
+          "pixels": 690
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 68,
+          "y": 592,
+          "w": 74,
+          "h": 21,
+          "pixels": 526
+        }
+      ]
+    },
+    {
+      "id": "toast.type-custom.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.65,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.type-custom.phone.png",
+      "clone": "clone-screens/shots/toast.type-custom.phone.png",
+      "side": "parity/round-3/toast.type-custom.phone.side.png",
+      "diff": "parity/round-3/toast.type-custom.phone.diff.png",
+      "regions": [
+        {
+          "x": 68,
+          "y": 590,
+          "w": 589,
+          "h": 26,
+          "pixels": 3658
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 509,
+          "y": 370,
+          "w": 98,
+          "h": 23,
+          "pixels": 800
+        },
+        {
+          "x": 58,
+          "y": 370,
+          "w": 102,
+          "h": 28,
+          "pixels": 778
+        },
+        {
+          "x": 360,
+          "y": 370,
+          "w": 78,
+          "h": 23,
+          "pixels": 626
+        },
+        {
+          "x": 32,
+          "y": 502,
+          "w": 148,
+          "h": 10,
+          "pixels": 570
+        },
+        {
+          "x": 231,
+          "y": 371,
+          "w": 60,
+          "h": 22,
+          "pixels": 457
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-left.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.1,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-left.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-left.desktop.png",
+      "side": "parity/round-3/toast.pos-top-left.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-top-left.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 240,
+          "h": 15,
+          "pixels": 763
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 401,
+          "y": 112,
+          "w": 70,
+          "h": 3,
+          "pixels": 130
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-center.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.08,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-center.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-center.desktop.png",
+      "side": "parity/round-3/toast.pos-top-center.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-top-center.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 255,
+          "h": 15,
+          "pixels": 831
+        },
+        {
+          "x": 481,
+          "y": 112,
+          "w": 90,
+          "h": 3,
+          "pixels": 170
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-right.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.08,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-right.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-top-right.desktop.png",
+      "side": "parity/round-3/toast.pos-top-right.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-top-right.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 255,
+          "h": 15,
+          "pixels": 831
+        },
+        {
+          "x": 481,
+          "y": 112,
+          "w": 90,
+          "h": 3,
+          "pixels": 170
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-left.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.08,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-left.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-left.desktop.png",
+      "side": "parity/round-3/toast.pos-bottom-left.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-left.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 255,
+          "h": 15,
+          "pixels": 831
+        },
+        {
+          "x": 481,
+          "y": 112,
+          "w": 90,
+          "h": 3,
+          "pixels": 170
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-center.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.08,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-center.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-center.desktop.png",
+      "side": "parity/round-3/toast.pos-bottom-center.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-center.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 255,
+          "h": 15,
+          "pixels": 831
+        },
+        {
+          "x": 481,
+          "y": 112,
+          "w": 90,
+          "h": 3,
+          "pixels": 170
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-right.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.11,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-right.desktop.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-right.desktop.png",
+      "side": "parity/round-3/toast.pos-bottom-right.desktop.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-right.desktop.diff.png",
+      "regions": [
+        {
+          "x": 418,
+          "y": 153,
+          "w": 271,
+          "h": 15,
+          "pixels": 879
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 898,
+          "y": 112,
+          "w": 102,
+          "h": 3,
+          "pixels": 194
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-success.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-success.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-success.desktop.png",
+      "side": "parity/round-3/toast.rich-success.desktop.side.png",
+      "diff": "parity/round-3/toast.rich-success.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 523,
+          "y": 664,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-error.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-error.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-error.desktop.png",
+      "side": "parity/round-3/toast.rich-error.desktop.side.png",
+      "diff": "parity/round-3/toast.rich-error.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 523,
+          "y": 664,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-info.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-info.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-info.desktop.png",
+      "side": "parity/round-3/toast.rich-info.desktop.side.png",
+      "diff": "parity/round-3/toast.rich-info.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 523,
+          "y": 664,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-warning.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-warning.desktop.png",
+      "clone": "clone-screens/shots/toast.rich-warning.desktop.png",
+      "side": "parity/round-3/toast.rich-warning.desktop.side.png",
+      "diff": "parity/round-3/toast.rich-warning.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 523,
+          "y": 664,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.close-button.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.16,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.close-button.desktop.png",
+      "clone": "clone-screens/shots/toast.close-button.desktop.png",
+      "side": "parity/round-3/toast.close-button.desktop.side.png",
+      "diff": "parity/round-3/toast.close-button.desktop.diff.png",
+      "regions": [
+        {
+          "x": 433,
+          "y": 376,
+          "w": 348,
+          "h": 14,
+          "pixels": 1020
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 496,
+          "y": 466,
+          "w": 107,
+          "h": 13,
+          "pixels": 353
+        },
+        {
+          "x": 418,
+          "y": 468,
+          "w": 61,
+          "h": 11,
+          "pixels": 240
+        }
+      ]
+    },
+    {
+      "id": "toast.headless.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.04,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.headless.desktop.png",
+      "clone": "clone-screens/shots/toast.headless.desktop.png",
+      "side": "parity/round-3/toast.headless.desktop.side.png",
+      "diff": "parity/round-3/toast.headless.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 434,
+          "y": 376,
+          "w": 36,
+          "h": 12,
+          "pixels": 132
+        },
+        {
+          "x": 652,
+          "y": 416,
+          "w": 6,
+          "h": 7,
+          "pixels": 22
+        },
+        {
+          "x": 523,
+          "y": 755,
+          "w": 1,
+          "h": 1,
+          "pixels": 1
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-left.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.52,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-left.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-left.phone.png",
+      "side": "parity/round-3/toast.pos-top-left.phone.side.png",
+      "diff": "parity/round-3/toast.pos-top-left.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 1566,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 1567,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-center.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.52,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-center.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-center.phone.png",
+      "side": "parity/round-3/toast.pos-top-center.phone.side.png",
+      "diff": "parity/round-3/toast.pos-top-center.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 1566,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 1567,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-top-right.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.52,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-top-right.phone.png",
+      "clone": "clone-screens/shots/toast.pos-top-right.phone.png",
+      "side": "parity/round-3/toast.pos-top-right.phone.side.png",
+      "diff": "parity/round-3/toast.pos-top-right.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 1566,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 1567,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-left.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.46,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-left.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-left.phone.png",
+      "side": "parity/round-3/toast.pos-bottom-left.phone.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-left.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-center.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.46,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-center.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-center.phone.png",
+      "side": "parity/round-3/toast.pos-bottom-center.phone.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-center.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.pos-bottom-right.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.46,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.pos-bottom-right.phone.png",
+      "clone": "clone-screens/shots/toast.pos-bottom-right.phone.png",
+      "side": "parity/round-3/toast.pos-bottom-right.phone.side.png",
+      "diff": "parity/round-3/toast.pos-bottom-right.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 1384,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 1384,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 33,
+          "y": 1290,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-success.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.7,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-success.phone.png",
+      "clone": "clone-screens/shots/toast.rich-success.phone.png",
+      "side": "parity/round-3/toast.rich-success.phone.side.png",
+      "diff": "parity/round-3/toast.rich-success.phone.diff.png",
+      "regions": [
+        {
+          "x": 34,
+          "y": 240,
+          "w": 302,
+          "h": 49,
+          "pixels": 2763
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 266,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 172,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 68,
+          "y": 649,
+          "w": 27,
+          "h": 25,
+          "pixels": 145
+        },
+        {
+          "x": 118,
+          "y": 666,
+          "w": 36,
+          "h": 6,
+          "pixels": 62
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-error.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.69,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-error.phone.png",
+      "clone": "clone-screens/shots/toast.rich-error.phone.png",
+      "side": "parity/round-3/toast.rich-error.phone.side.png",
+      "diff": "parity/round-3/toast.rich-error.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 356,
+          "y": 240,
+          "w": 260,
+          "h": 49,
+          "pixels": 2051
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 172,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 68,
+          "y": 649,
+          "w": 27,
+          "h": 25,
+          "pixels": 145
+        },
+        {
+          "x": 118,
+          "y": 666,
+          "w": 36,
+          "h": 6,
+          "pixels": 62
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-info.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.69,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-info.phone.png",
+      "clone": "clone-screens/shots/toast.rich-info.phone.png",
+      "side": "parity/round-3/toast.rich-info.phone.side.png",
+      "diff": "parity/round-3/toast.rich-info.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 266,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 172,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 34,
+          "y": 402,
+          "w": 244,
+          "h": 6,
+          "pixels": 470
+        },
+        {
+          "x": 68,
+          "y": 685,
+          "w": 27,
+          "h": 25,
+          "pixels": 145
+        },
+        {
+          "x": 118,
+          "y": 702,
+          "w": 36,
+          "h": 6,
+          "pixels": 62
+        },
+        {
+          "x": 279,
+          "y": 1324,
+          "w": 1,
+          "h": 2,
+          "pixels": 2
+        }
+      ]
+    },
+    {
+      "id": "toast.rich-warning.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.7,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.rich-warning.phone.png",
+      "clone": "clone-screens/shots/toast.rich-warning.phone.png",
+      "side": "parity/round-3/toast.rich-warning.phone.side.png",
+      "diff": "parity/round-3/toast.rich-warning.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 266,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 266,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 172,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 298,
+          "y": 402,
+          "w": 302,
+          "h": 6,
+          "pixels": 586
+        },
+        {
+          "x": 68,
+          "y": 685,
+          "w": 27,
+          "h": 25,
+          "pixels": 145
+        },
+        {
+          "x": 118,
+          "y": 702,
+          "w": 36,
+          "h": 6,
+          "pixels": 62
+        },
+        {
+          "x": 279,
+          "y": 1324,
+          "w": 1,
+          "h": 2,
+          "pixels": 2
+        }
+      ]
+    },
+    {
+      "id": "toast.close-button.phone",
+      "type": "pixel",
+      "pass": false,
+      "diff_pct": 2.48,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.close-button.phone.png",
+      "clone": "clone-screens/shots/toast.close-button.phone.png",
+      "side": "parity/round-3/toast.close-button.phone.side.png",
+      "diff": "parity/round-3/toast.close-button.phone.diff.png",
+      "regions": [
+        {
+          "x": 33,
+          "y": 1188,
+          "w": 642,
+          "h": 83,
+          "pixels": 8915
+        },
+        {
+          "x": 36,
+          "y": 1367,
+          "w": 540,
+          "h": 34,
+          "pixels": 5929
+        },
+        {
+          "x": 33,
+          "y": 1075,
+          "w": 663,
+          "h": 34,
+          "pixels": 4958
+        },
+        {
+          "x": 60,
+          "y": 266,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 266,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 224,
+          "y": 831,
+          "w": 214,
+          "h": 25,
+          "pixels": 1295
+        },
+        {
+          "x": 32,
+          "y": 1123,
+          "w": 137,
+          "h": 28,
+          "pixels": 1099
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        }
+      ]
+    },
+    {
+      "id": "toast.headless.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 1,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.headless.phone.png",
+      "clone": "clone-screens/shots/toast.headless.phone.png",
+      "side": "parity/round-3/toast.headless.phone.side.png",
+      "diff": "parity/round-3/toast.headless.phone.diff.png",
+      "regions": [
+        {
+          "x": 131,
+          "y": 649,
+          "w": 354,
+          "h": 63,
+          "pixels": 3751
+        },
+        {
+          "x": 60,
+          "y": 266,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 266,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 448,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 449,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 172,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 260,
+          "y": 422,
+          "w": 164,
+          "h": 6,
+          "pixels": 310
+        },
+        {
+          "x": 736,
+          "y": 1517,
+          "w": 12,
+          "h": 138,
+          "pixels": 266
+        },
+        {
+          "x": 697,
+          "y": 1545,
+          "w": 22,
+          "h": 18,
+          "pixels": 240
+        }
+      ]
+    },
+    {
+      "id": "toast.stack-collapsed.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-collapsed.desktop.png",
+      "clone": "clone-screens/shots/toast.stack-collapsed.desktop.png",
+      "side": "parity/round-3/toast.stack-collapsed.desktop.side.png",
+      "diff": "parity/round-3/toast.stack-collapsed.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "toast.stack-expanded.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.03,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-expanded.desktop.png",
+      "clone": "clone-screens/shots/toast.stack-expanded.desktop.png",
+      "side": "parity/round-3/toast.stack-expanded.desktop.side.png",
+      "diff": "parity/round-3/toast.stack-expanded.desktop.diff.png",
+      "regions": [
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 691,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 26
+        },
+        {
+          "x": 582,
+          "y": 711,
+          "w": 6,
+          "h": 7,
+          "pixels": 21
+        }
+      ]
+    },
+    {
+      "id": "toast.expand-prop.desktop",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.94,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.expand-prop.desktop.png",
+      "clone": "clone-screens/shots/toast.expand-prop.desktop.png",
+      "side": "parity/round-3/toast.expand-prop.desktop.side.png",
+      "diff": "parity/round-3/toast.expand-prop.desktop.diff.png",
+      "regions": [
+        {
+          "x": 400,
+          "y": 551,
+          "w": 569,
+          "h": 50,
+          "pixels": 4657
+        },
+        {
+          "x": 402,
+          "y": 648,
+          "w": 270,
+          "h": 18,
+          "pixels": 1735
+        },
+        {
+          "x": 418,
+          "y": 357,
+          "w": 301,
+          "h": 85,
+          "pixels": 1634
+        },
+        {
+          "x": 418,
+          "y": 77,
+          "w": 201,
+          "h": 15,
+          "pixels": 714
+        },
+        {
+          "x": 414,
+          "y": 246,
+          "w": 126,
+          "h": 13,
+          "pixels": 659
+        },
+        {
+          "x": 847,
+          "y": 246,
+          "w": 125,
+          "h": 15,
+          "pixels": 588
+        },
+        {
+          "x": 575,
+          "y": 246,
+          "w": 105,
+          "h": 13,
+          "pixels": 483
+        },
+        {
+          "x": 714,
+          "y": 246,
+          "w": 98,
+          "h": 13,
+          "pixels": 432
+        },
+        {
+          "x": 545,
+          "y": 31,
+          "w": 209,
+          "h": 2,
+          "pixels": 406
+        },
+        {
+          "x": 413,
+          "y": 293,
+          "w": 79,
+          "h": 12,
+          "pixels": 403
+        }
+      ]
+    },
+    {
+      "id": "toast.stack-collapsed.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.14,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.stack-collapsed.phone.png",
+      "clone": "clone-screens/shots/toast.stack-collapsed.phone.png",
+      "side": "parity/round-3/toast.stack-collapsed.phone.side.png",
+      "diff": "parity/round-3/toast.stack-collapsed.phone.diff.png",
+      "regions": [
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 519,
+          "y": 1417,
+          "w": 40,
+          "h": 19,
+          "pixels": 110
+        },
+        {
+          "x": 598,
+          "y": 1423,
+          "w": 12,
+          "h": 13,
+          "pixels": 53
+        },
+        {
+          "x": 380,
+          "y": 1422,
+          "w": 12,
+          "h": 14,
+          "pixels": 52
+        },
+        {
+          "x": 271,
+          "y": 1419,
+          "w": 11,
+          "h": 17,
+          "pixels": 37
+        }
+      ]
+    },
+    {
+      "id": "toast.expand-prop.phone",
+      "type": "pixel",
+      "pass": true,
+      "diff_pct": 0.66,
+      "dimensions_equal": true,
+      "source": "screens/shots/toast.expand-prop.phone.png",
+      "clone": "clone-screens/shots/toast.expand-prop.phone.png",
+      "side": "parity/round-3/toast.expand-prop.phone.side.png",
+      "diff": "parity/round-3/toast.expand-prop.phone.diff.png",
+      "regions": [
+        {
+          "x": 60,
+          "y": 492,
+          "w": 252,
+          "h": 23,
+          "pixels": 2179
+        },
+        {
+          "x": 158,
+          "y": 62,
+          "w": 416,
+          "h": 4,
+          "pixels": 1620
+        },
+        {
+          "x": 382,
+          "y": 492,
+          "w": 209,
+          "h": 23,
+          "pixels": 1551
+        },
+        {
+          "x": 59,
+          "y": 674,
+          "w": 156,
+          "h": 23,
+          "pixels": 1320
+        },
+        {
+          "x": 287,
+          "y": 675,
+          "w": 113,
+          "h": 22,
+          "pixels": 1052
+        },
+        {
+          "x": 33,
+          "y": 398,
+          "w": 85,
+          "h": 27,
+          "pixels": 721
+        },
+        {
+          "x": 68,
+          "y": 875,
+          "w": 27,
+          "h": 25,
+          "pixels": 145
+        },
+        {
+          "x": 118,
+          "y": 892,
+          "w": 36,
+          "h": 6,
+          "pixels": 62
+        }
+      ]
+    },
+    {
+      "id": "toast-enter.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-enter.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter.desktop.trace.json"
+    },
+    {
+      "id": "toast-enter-interrupt-early.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.001,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "interrupt_jump_delta": 0,
+      "source": "screens/motion/toast-enter-interrupt-early.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter-interrupt-early.desktop.trace.json"
+    },
+    {
+      "id": "toast-enter-interrupt-late.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.002,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "interrupt_jump_delta": 0,
+      "source": "screens/motion/toast-enter-interrupt-late.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-enter-interrupt-late.desktop.trace.json"
+    },
+    {
+      "id": "toast-expand.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.001,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-expand.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-expand.desktop.trace.json"
+    },
+    {
+      "id": "toast-collapse.desktop",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.005,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-collapse.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-collapse.desktop.trace.json"
+    },
+    {
+      "id": "toast-enter.phone",
+      "type": "timing",
+      "pass": true,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.005,
+      "easing_equal": true,
+      "source_duration_ms": 400,
+      "clone_duration_ms": 400,
+      "source": "screens/motion/toast-enter.phone.trace.json",
+      "clone": "clone-screens/motion/toast-enter.phone.trace.json"
+    },
+    {
+      "id": "toast-swipe-out.desktop",
+      "type": "timing",
+      "pass": false,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.175,
+      "easing_equal": true,
+      "source_duration_ms": 200,
+      "clone_duration_ms": 200,
+      "source": "screens/motion/toast-swipe-out.desktop.trace.json",
+      "clone": "clone-screens/motion/toast-swipe-out.desktop.trace.json"
+    },
+    {
+      "id": "toast-swipe-out.phone",
+      "type": "timing",
+      "pass": false,
+      "duration_delta_ms": 0,
+      "curve_max_dev": 0.174,
+      "easing_equal": true,
+      "source_duration_ms": 200,
+      "clone_duration_ms": 200,
+      "source": "screens/motion/toast-swipe-out.phone.trace.json",
+      "clone": "clone-screens/motion/toast-swipe-out.phone.trace.json"
+    },
+    {
+      "id": "action-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "banner-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "action-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "close-btn-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "headless-dismiss.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "close-btn-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "headless-dismiss.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-stack-metrics.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-timer-pause.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-timer-resumed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-stack-metrics.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-down-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-right-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-flick-dismissed.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-cancel-kept.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-swipe-behaviors.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-hotkey.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "toast-hotkey-escape.desktop",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-down-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-right-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-flick-dismissed.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "swipe-cancel-kept.phone",
+      "type": "probe",
+      "pass": true,
+      "diffs": []
+    },
+    {
+      "id": "home.enrollment-for-ai-for-ui",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.product",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.an-opinionated-toast-component-for",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.render-a-toast",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.github",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.documentation",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.installation",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.npm-install-product",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.usage",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.render-the-toaster-in-the",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.import",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.toaster",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.toast",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-3",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.from",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.product-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-4",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.function",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.app",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-5",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-6",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.return",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-7",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.div",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-8",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-9",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.button",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.onclick",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-10",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-11",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.my-first-toast",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.give-me-a-toast",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-12",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.types",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.you-can-customize-the-type",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.default",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.description",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.success",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.info",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.warning",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.error",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.action",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.promise",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.custom",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.event-has-been-created",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.position",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.swipe-direction-changes-depending-on",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.top-left",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.top-center",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.top-right",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.bottom-left",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.bottom-center",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.bottom-right",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.position-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-13",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.expand",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.you-can-change-the-amount",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.visibletoasts",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.expand-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.false",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.other",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.rich-colors-success",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.rich-colors-error",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.rich-colors-info",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.rich-colors-warning",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.close-button",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.headless",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.text-14",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.success-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.richcolors",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.want-to-learn-how-to",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.i-created-a-course-that",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.check-out-my-animations-course",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.by",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.emil-kowalski",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "home.8-days-left-to-join",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-has-been-created",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.message",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.description",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.text",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.monday-january-3rd-at-6",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.monday-january-3rd-at-6-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.info",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.be-at-the-area-10",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.be-at-the-area-10-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.warning",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-start-time-cannot-be",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-start-time-cannot-be-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.error",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-has-not-been-created",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-has-not-been-created-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.action",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.label",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.undo",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.console",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.log",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.undo-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.const",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.promise",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.new",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.resolve",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.settimeout",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.name",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.product",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.2000",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.text-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.loading",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.loading-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.data",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.text-3",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.text-4",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.toast-has-been-added",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.error-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.loading-3",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.product-toast-has-been-added",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.a-custom-toast-with-default",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.closebutton",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.custom",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.t",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.h1",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.custom-toast",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.dismiss",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.dismiss-2",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.event-created",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "toast.today-at-4-00pm-louvre",
+      "type": "string",
+      "pass": true
+    },
+    {
+      "id": "color.ground",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface-hover",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface-active",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface-code",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface-sheen",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.surface-sheen-hover",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-banner",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-hover",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-description",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-muted",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-subtle",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-underline",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.ink-on-dark",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.line",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.line-control",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.line-banner",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.line-active",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.line-close-hover",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.cancel-bg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.banner-close-hover",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.success-bg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.success-border",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.success-ink",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.info-bg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.info-border",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.info-ink",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.warning-bg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.warning-border",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.warning-ink",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.error-bg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.error-border",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "color.error-ink",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "font.sans",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "font.mono",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.display",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.lead",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.section-heading",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.body",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.banner",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.cta",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.control",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.code",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "type.action",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "radius.action",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "radius.copy",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "radius.control",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "radius.card",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "radius.round",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.unit",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.xxs",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.xs",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.sm",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.md",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.lg",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.stack-gap",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.xl",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.2xl",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.cta-x",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.edge",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.section",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.hero-to-content",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.page-top",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "space.footer-top",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "border.hairline",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "border.control",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "border.banner",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "border.active",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.card",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.primary-ring",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.button",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.button-focus",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.card-focus",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "shadow.action-focus",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.enter",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.exit-swipe",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.exit-back",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.control",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.fast",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.icon-fade",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.spinner",
+      "type": "value",
+      "pass": true
+    },
+    {
+      "id": "motion.close-fade",
+      "type": "value",
+      "pass": true
+    }
+  ],
+  "missing": {
+    "clone": [],
+    "source": []
+  },
+  "summary": {
+    "pass": 297,
+    "fail": 4,
+    "missing": 0
+  }
+}

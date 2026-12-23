@@ -1,0 +1,742 @@
+{
+  "strings": [
+    {
+      "text": "Enrollment for AI for UI is open!",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(1) > div > a > span:nth-of-type(1)"
+    },
+    {
+      "text": "8 days left to join.",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(1) > div > a > span:nth-of-type(2)"
+    },
+    {
+      "text": "Sonner",
+      "tag": "h1",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > h1"
+    },
+    {
+      "text": "An opinionated toast component for React.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > p"
+    },
+    {
+      "text": "Render a toast",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > div:nth-of-type(2) > button"
+    },
+    {
+      "text": "GitHub",
+      "tag": "a",
+      "role": "link",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > div:nth-of-type(2) > a"
+    },
+    {
+      "text": "Documentation",
+      "tag": "a",
+      "role": "link",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(1) > a"
+    },
+    {
+      "text": "Installation",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(1) > h2"
+    },
+    {
+      "text": "npm install sonner",
+      "tag": "code",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(1) > code"
+    },
+    {
+      "text": "Usage",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > h2"
+    },
+    {
+      "text": "Render the toaster in the root of your app.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "text": "import",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": "{",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(3)"
+    },
+    {
+      "text": "Toaster",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(4)"
+    },
+    {
+      "text": ",",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(5)"
+    },
+    {
+      "text": "toast",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(6)"
+    },
+    {
+      "text": "}",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(7)"
+    },
+    {
+      "text": "from",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(9)"
+    },
+    {
+      "text": "'sonner'",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(2) > span:nth-of-type(11)"
+    },
+    {
+      "text": "// ...",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(4) > span:nth-of-type(2)"
+    },
+    {
+      "text": "function",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(6) > span:nth-of-type(2)"
+    },
+    {
+      "text": "App",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(6) > span:nth-of-type(4)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(6) > span:nth-of-type(5)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(6) > span:nth-of-type(6)"
+    },
+    {
+      "text": "{",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(6) > span:nth-of-type(8)"
+    },
+    {
+      "text": "return",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(7) > span:nth-of-type(2)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(7) > span:nth-of-type(4)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(8) > span:nth-of-type(2)"
+    },
+    {
+      "text": "div",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(8) > span:nth-of-type(3)"
+    },
+    {
+      "text": ">",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(8) > span:nth-of-type(4)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(9) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Toaster",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(9) > span:nth-of-type(3)"
+    },
+    {
+      "text": "/>",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(9) > span:nth-of-type(5)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(2)"
+    },
+    {
+      "text": "button",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(3)"
+    },
+    {
+      "text": "onClick",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(5)"
+    },
+    {
+      "text": "=",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(6)"
+    },
+    {
+      "text": "{",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(7)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(8)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(9)"
+    },
+    {
+      "text": "=>",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(11)"
+    },
+    {
+      "text": "toast",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(13)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(14)"
+    },
+    {
+      "text": "'My first toast'",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(15)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(16)"
+    },
+    {
+      "text": "}",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(17)"
+    },
+    {
+      "text": ">",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(10) > span:nth-of-type(18)"
+    },
+    {
+      "text": "Give me a toast",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(11) > span"
+    },
+    {
+      "text": "</",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(12) > span:nth-of-type(2)"
+    },
+    {
+      "text": "button",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(12) > span:nth-of-type(3)"
+    },
+    {
+      "text": ">",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(12) > span:nth-of-type(4)"
+    },
+    {
+      "text": "</",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(13) > span:nth-of-type(2)"
+    },
+    {
+      "text": "div",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(13) > span:nth-of-type(3)"
+    },
+    {
+      "text": ">",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(13) > span:nth-of-type(4)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(14) > span:nth-of-type(2)"
+    },
+    {
+      "text": "}",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(2) > div > pre > div > div:nth-of-type(15) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Types",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > h2"
+    },
+    {
+      "text": "You can customize the type of toast you want to render, and pass an options object as the second argument.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > p"
+    },
+    {
+      "text": "Default",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(1)"
+    },
+    {
+      "text": "Description",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(2)"
+    },
+    {
+      "text": "Success",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(3)"
+    },
+    {
+      "text": "Info",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(4)"
+    },
+    {
+      "text": "Warning",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(5)"
+    },
+    {
+      "text": "Error",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(6)"
+    },
+    {
+      "text": "Action",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(7)"
+    },
+    {
+      "text": "Promise",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(8)"
+    },
+    {
+      "text": "Custom",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(9)"
+    },
+    {
+      "text": "toast",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(2)"
+    },
+    {
+      "text": "'Event has been created'",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(3)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(4)"
+    },
+    {
+      "text": "Position",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > h2"
+    },
+    {
+      "text": "Swipe direction changes depending on the position.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > p"
+    },
+    {
+      "text": "top-left",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(1)"
+    },
+    {
+      "text": "top-center",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(2)"
+    },
+    {
+      "text": "top-right",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(3)"
+    },
+    {
+      "text": "bottom-left",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(4)"
+    },
+    {
+      "text": "bottom-center",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(5)"
+    },
+    {
+      "text": "bottom-right",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > button:nth-of-type(6)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Toaster",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(2)"
+    },
+    {
+      "text": "position",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(4)"
+    },
+    {
+      "text": "=",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(5)"
+    },
+    {
+      "text": "\"",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(6)"
+    },
+    {
+      "text": "bottom-right",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(7)"
+    },
+    {
+      "text": "\"",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(8)"
+    },
+    {
+      "text": "/>",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(10)"
+    },
+    {
+      "text": "Expand",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > h2"
+    },
+    {
+      "text": "You can change the amount of toasts visible through the prop.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > p"
+    },
+    {
+      "text": "visibleToasts",
+      "tag": "code",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > p > code"
+    },
+    {
+      "text": "Expand",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > button:nth-of-type(1)"
+    },
+    {
+      "text": "Default",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > button:nth-of-type(2)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": "Toaster",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(2)"
+    },
+    {
+      "text": "expand",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(4)"
+    },
+    {
+      "text": "=",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(5)"
+    },
+    {
+      "text": "{",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(6)"
+    },
+    {
+      "text": "false",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(7)"
+    },
+    {
+      "text": "}",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(8)"
+    },
+    {
+      "text": "/>",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(10)"
+    },
+    {
+      "text": "Other",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > h2"
+    },
+    {
+      "text": "Rich Colors Success",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(1)"
+    },
+    {
+      "text": "Rich Colors Error",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(2)"
+    },
+    {
+      "text": "Rich Colors Info",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(3)"
+    },
+    {
+      "text": "Rich Colors Warning",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(4)"
+    },
+    {
+      "text": "Close Button",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(5)"
+    },
+    {
+      "text": "Headless",
+      "tag": "button",
+      "role": "button",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > button:nth-of-type(6)"
+    },
+    {
+      "text": "toast",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(1)"
+    },
+    {
+      "text": ".",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(2)"
+    },
+    {
+      "text": "success",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(3)"
+    },
+    {
+      "text": "(",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(4)"
+    },
+    {
+      "text": "'Event has been created'",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(5)"
+    },
+    {
+      "text": ")",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(2) > span:nth-of-type(6)"
+    },
+    {
+      "text": "// ...",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(4) > span:nth-of-type(2)"
+    },
+    {
+      "text": "<",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(6) > span:nth-of-type(2)"
+    },
+    {
+      "text": "Toaster",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(6) > span:nth-of-type(3)"
+    },
+    {
+      "text": "richColors",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(6) > span:nth-of-type(5)"
+    },
+    {
+      "text": "/>",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > pre > div > div:nth-of-type(6) > span:nth-of-type(7)"
+    },
+    {
+      "text": "Want to learn how to make components like this one?",
+      "tag": "h2",
+      "role": "heading",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(7) > h2"
+    },
+    {
+      "text": "I created a course that teaches you how to create animations that feel right.",
+      "tag": "p",
+      "role": "paragraph",
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(7) > p"
+    },
+    {
+      "text": "Check out my animations course",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > main > div:nth-of-type(2) > div:nth-of-type(7) > a > span"
+    },
+    {
+      "text": "By",
+      "tag": "span",
+      "role": null,
+      "selector": "body > div:nth-of-type(2) > div > footer > div > p > span"
+    },
+    {
+      "text": "Emil Kowalski",
+      "tag": "a",
+      "role": "link",
+      "selector": "body > div:nth-of-type(2) > div > footer > div > p > span > a"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Lark	ARTIST	Customers can see the corrected barcode under the flap. Only the old code was approved.	Prepare a proof with the flap open and the corrected barcode visible for approval.
+Linen	READY	The switch to eight-up leaves the finished piece identical to the approved one, including paper, crop and finish.	Mark the eight-up layout ready for press.
+Mint	HOLD	The ticket leaves it unclear whether the change affects printed text or a trim mark. Neither file is viewable.	Recover and compare both files within the finished trim area.
+Plover	ARTIST	The complete approval history confirms this first run has no approved proof or sign-off.	Prepare the first proof for artist approval.
+River	ARTIST	The proposed matte laminate changes the finished surface. Only gloss was approved.	Prepare a matte sample for approval.
+Wren	READY	The later signed blue sample matches the current ink, artwork, stock and finish.	Mark the blue stock job ready for press against the signed sample.
+Pear	HOLD	No one has checked for approval of this job. Routine campaign sign-offs do not establish it.	Check the approval folder for a signed proof matching the current job.
+Quartz	ARTIST	The signed proof reads “of 100.” The proposed “of 200” changes the printed edition line without further approval.	Prepare a revised proof showing “of 200” for artist approval.

@@ -1,0 +1,395 @@
+{
+  "hero-default": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-hero-default.clone.desktop.png"
+  },
+  "type-default": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-default.clone.desktop.png"
+  },
+  "type-description": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-description.clone.desktop.png"
+  },
+  "type-success": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-success.clone.desktop.png"
+  },
+  "type-info": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-info.clone.desktop.png"
+  },
+  "type-warning": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-warning.clone.desktop.png"
+  },
+  "type-error": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-error.clone.desktop.png"
+  },
+  "type-action": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        818,
+        356,
+        58,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-action.clone.desktop.png"
+  },
+  "type-custom": {
+    "scrollY": 777,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-custom.clone.desktop.png"
+  },
+  "type-promise-loading": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-promise-loading.clone.desktop.png"
+  },
+  "type-promise-success": {
+    "scrollY": 731,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-type-promise-success.clone.desktop.png"
+  },
+  "pos-top-left": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        24,
+        24,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-left.clone.desktop.png"
+  },
+  "pos-top-center": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        542,
+        24,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-center.clone.desktop.png"
+  },
+  "pos-top-right": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        1060,
+        24,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-top-right.clone.desktop.png"
+  },
+  "pos-bottom-left": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        24,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-left.clone.desktop.png"
+  },
+  "pos-bottom-center": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        542,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-center.clone.desktop.png"
+  },
+  "pos-bottom-right": {
+    "scrollY": 1048,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-pos-bottom-right.clone.desktop.png"
+  },
+  "rich-success": {
+    "scrollY": 1555,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-success.clone.desktop.png"
+  },
+  "rich-error": {
+    "scrollY": 1555,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-error.clone.desktop.png"
+  },
+  "rich-info": {
+    "scrollY": 1555,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-info.clone.desktop.png"
+  },
+  "rich-warning": {
+    "scrollY": 1555,
+    "toasts": [
+      [
+        1060,
+        822.5,
+        356,
+        53.5,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-rich-warning.clone.desktop.png"
+  },
+  "close-button": {
+    "scrollY": 1600,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-close-button.clone.desktop.png"
+  },
+  "headless": {
+    "scrollY": 1600,
+    "toasts": [
+      [
+        1060,
+        806,
+        356,
+        70,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-headless.clone.desktop.png"
+  },
+  "stack-collapsed": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ],
+      [
+        1068.9,
+        790.15,
+        338.2,
+        70.0032,
+        "1"
+      ],
+      [
+        1077.8,
+        778,
+        320.4,
+        66.3187,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-stack-collapsed.clone.desktop.png"
+  },
+  "stack-expanded": {
+    "scrollY": 0,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ],
+      [
+        1060,
+        714.63,
+        356,
+        73.6875,
+        "1"
+      ],
+      [
+        1060,
+        626.94,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-stack-expanded.clone.desktop.png"
+  },
+  "expand-prop": {
+    "scrollY": 1321,
+    "toasts": [
+      [
+        1060,
+        802.31,
+        356,
+        73.6875,
+        "1"
+      ],
+      [
+        1060,
+        714.63,
+        356,
+        73.6875,
+        "1"
+      ],
+      [
+        1060,
+        626.94,
+        356,
+        73.6875,
+        "1"
+      ]
+    ],
+    "shot": "parity/round-5/judge/still-expand-prop.clone.desktop.png"
+  },
+  "home-cta-hover": {
+    "shot": "parity/round-5/judge/still-home-cta-hover.clone.desktop.png"
+  },
+  "home-github-hover": {
+    "shot": "parity/round-5/judge/still-home-github-hover.clone.desktop.png"
+  },
+  "home-first-focus": {
+    "focused": "GitHub",
+    "shot": "parity/round-5/judge/still-home-first-focus.clone.desktop.png"
+  },
+  "home-install-copied": {
+    "shot": "parity/round-5/judge/still-home-install-copied.clone.desktop.png"
+  }
+}

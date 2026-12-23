@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {
+      "id": "c-01",
+      "claim": "The toast animates with a CSS transition, not keyframes",
+      "quote": "The toast rises sixty pixels in four hundred milliseconds",
+      "source": "https://example.org/fixture/notes",
+      "verify": "read the stylesheet for the toast transition",
+      "verdict": null,
+      "evidence": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+ "source": {
+  "hero": {
+   "gh": {
+    "backgroundImage": "linear-gradient(156deg, rgb(255, 255, 255), rgb(240, 240, 240))",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px",
+    "transition": "box-shadow 0.2s, background 0.2s",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "6px",
+    "width": "152px",
+    "height": "40px",
+    "content": "normal",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, \"Inter Fallback\"",
+    "border": "0px none rgb(23, 23, 23)",
+    "inset": "0px",
+    "position": "relative"
+   },
+   "ghAfter": {
+    "backgroundImage": "linear-gradient(0deg, rgb(232, 232, 232) 0px, rgba(232, 232, 232, 0.99) 8.1%, rgba(232, 232, 232, 0.953) 15.5%, rgba(232, 232, 232, 0.894) 22.5%, rgba(232, 232, 232, 0.824) 29%, rgba(232, 232, 232, 0.74) 35.3%, rgba(232, 232, 232, 0.647) 41.2%, rgba(232, 232, 232, 0.55) 47.1%, rgba(232, 232, 232, 0.45) 52.9%, rgba(232, 232, 232, 0.353) 58.8%, rgba(232, 232, 232, 0.26) 64.7%, rgba(232, 232, 232, 0.176) 71%, rgba(232, 232, 232, 0.106) 77.5%, rgba(232, 232, 232, 0.047) 84.5%, rgba(232, 232, 232, 0.01) 91.9%, rgba(232, 232, 232, 0))",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "transition": "transform 0.2s",
+    "opacity": "0.6",
+    "transform": "none",
+    "borderRadius": "0px",
+    "width": "152px",
+    "height": "14px",
+    "content": "\"\"",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, \"Inter Fallback\"",
+    "border": "0px solid rgb(228, 228, 231)",
+    "inset": "40px 0px -14px",
+    "position": "absolute"
+   },
+   "ghBefore": {
+    "backgroundImage": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "transition": "all",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "0px",
+    "width": "auto",
+    "height": "auto",
+    "content": "none",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, \"Inter Fallback\"",
+    "border": "0px solid rgb(228, 228, 231)",
+    "inset": "auto",
+    "position": "static"
+   },
+   "cta": {
+    "backgroundImage": "none",
+    "backgroundColor": "rgb(23, 23, 23)",
+    "boxShadow": "rgb(23, 23, 23) 0px 0px 0px 1px",
+    "transition": "box-shadow 0.2s, background 0.2s",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "6px",
+    "width": "152px",
+    "height": "40px",
+    "content": "normal",
+    "color": "rgb(252, 252, 252)",
+    "font": "600 13px / 19.5px Inter, \"Inter Fallback\"",
+    "border": "0px none rgb(252, 252, 252)",
+    "inset": "0px",
+    "position": "relative"
+   },
+   "ghTag": "<a class=\"hero_button__qYlMs\" href=\"https://github.com/emilkowalski/sonner\" target=\"_blank\">GitHub</a>",
+   "ctaTag": "<button data-primary=\"\" class=\"hero_button__qYlMs\">Render a toast</button>"
+  },
+  "dom": {
+   "section": "<section aria-label=\"Notifications alt+T\" tabindex=\"-1\" aria-live=\"polite\" aria-relevant=\"additions text\" aria-atomic=\"false\" data-react-aria-top-layer=\"true\"></section>",
+   "list": "<ol dir=\"ltr\" tabindex=\"-1\" data-sonner-toaster=\"true\" data-sonner-theme=\"light\" data-y-position=\"bottom\" data-x-position=\"right\" style=\"--front-toast-height: 73.6875px; --width: 356px; --gap: 14px; --offset-top: 24px; --offset-right: 24px; --offset-bottom: 24px; --offset-left: 24px; --mobile-offset-top: 16px; --mobile-offset-right: 16px; --mobile-offset-bottom: 16px; --mobile-offset-left: 16px;\"></ol>",
+   "toasts": [
+    {
+     "html": "<li tabindex=\"0\" class=\"\" data-sonner-toast=\"\" data-rich-colors=\"false\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"0\" data-front=\"true\" data-swiping=\"false\" data-dismissible=\"true\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 0; --toasts-before: 0; --z-index: 3; --offset: 0px; --initial-height: 73.6875px;\"><div data-content=\"\" class=\"\"><div data-title=\"\" class=\"\">Sonner</div><div data-description=\"\" class=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1060,
+      "y": 802.3125,
+      "width": 356,
+      "height": 73.6875,
+      "top": 802.3125,
+      "right": 1416,
+      "bottom": 876,
+      "left": 1060
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    },
+    {
+     "html": "<li tabindex=\"0\" class=\"\" data-sonner-toast=\"\" data-rich-colors=\"false\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"1\" data-front=\"false\" data-swiping=\"false\" data-dismissible=\"true\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 1; --toasts-before: 1; --z-index: 2; --offset: 87.6875px; --initial-height: 73.6875px;\"><div data-content=\"\" class=\"\"><div data-title=\"\" class=\"\">Sonner</div><div data-description=\"\" class=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1068.9000244140625,
+      "y": 790.1546630859375,
+      "width": 338.199951171875,
+      "height": 70.003173828125,
+      "top": 790.1546630859375,
+      "right": 1407.0999755859375,
+      "bottom": 860.1578369140625,
+      "left": 1068.9000244140625
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    },
+    {
+     "html": "<li tabindex=\"0\" class=\"\" data-sonner-toast=\"\" data-rich-colors=\"false\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"2\" data-front=\"false\" data-swiping=\"false\" data-dismissible=\"true\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 2; --toasts-before: 2; --z-index: 1; --offset: 175.375px; --initial-height: 73.6875px;\"><div data-content=\"\" class=\"\"><div data-title=\"\" class=\"\">Sonner</div><div data-description=\"\" class=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1077.800048828125,
+      "y": 777.9968872070312,
+      "width": 320.39990234375,
+      "height": 66.3187255859375,
+      "top": 777.9968872070312,
+      "right": 1398.199951171875,
+      "bottom": 844.3156127929688,
+      "left": 1077.800048828125
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    }
+   ]
+  }
+ },
+ "clone": {
+  "hero": {
+   "gh": {
+    "backgroundImage": "linear-gradient(156deg, rgb(255, 255, 255), rgb(240, 240, 240))",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.02) 0px 3px 3px 0px, rgba(0, 0, 0, 0.01) 0px 4px 4px 0px",
+    "transition": "box-shadow 0.2s, background 0.2s",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "6px",
+    "width": "152px",
+    "height": "40px",
+    "content": "normal",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+    "border": "0px none rgb(23, 23, 23)",
+    "inset": "0px",
+    "position": "relative"
+   },
+   "ghAfter": {
+    "backgroundImage": "linear-gradient(0deg, rgb(232, 232, 232) 0%, color(srgb 0.909804 0.909804 0.909804 / 0.987) 8.1%, color(srgb 0.909804 0.909804 0.909804 / 0.951) 15.5%, color(srgb 0.909804 0.909804 0.909804 / 0.896) 22.5%, color(srgb 0.909804 0.909804 0.909804 / 0.825) 29%, color(srgb 0.909804 0.909804 0.909804 / 0.741) 35.3%, color(srgb 0.909804 0.909804 0.909804 / 0.648) 41.2%, color(srgb 0.909804 0.909804 0.909804 / 0.55) 47.1%, color(srgb 0.909804 0.909804 0.909804 / 0.45) 52.9%, color(srgb 0.909804 0.909804 0.909804 / 0.352) 58.8%, color(srgb 0.909804 0.909804 0.909804 / 0.259) 64.7%, color(srgb 0.909804 0.909804 0.909804 / 0.175) 71%, color(srgb 0.909804 0.909804 0.909804 / 0.104) 77.5%, color(srgb 0.909804 0.909804 0.909804 / 0.049) 84.5%, color(srgb 0.909804 0.909804 0.909804 / 0.013) 91.9%, rgba(0, 0, 0, 0) 100%)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "transition": "transform 0.2s",
+    "opacity": "0.6",
+    "transform": "none",
+    "borderRadius": "0px",
+    "width": "152px",
+    "height": "14px",
+    "content": "\"\"",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+    "border": "0px none rgb(23, 23, 23)",
+    "inset": "40px 0px -14px",
+    "position": "absolute"
+   },
+   "ghBefore": {
+    "backgroundImage": "none",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "boxShadow": "none",
+    "transition": "all",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "0px",
+    "width": "auto",
+    "height": "auto",
+    "content": "none",
+    "color": "rgb(23, 23, 23)",
+    "font": "600 13px / 19.5px Inter, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+    "border": "0px none rgb(23, 23, 23)",
+    "inset": "auto",
+    "position": "static"
+   },
+   "cta": {
+    "backgroundImage": "none",
+    "backgroundColor": "rgb(23, 23, 23)",
+    "boxShadow": "rgb(23, 23, 23) 0px 0px 0px 1px",
+    "transition": "box-shadow 0.2s, background 0.2s",
+    "opacity": "1",
+    "transform": "none",
+    "borderRadius": "6px",
+    "width": "152px",
+    "height": "40px",
+    "content": "normal",
+    "color": "rgb(252, 252, 252)",
+    "font": "600 13px / 19.5px Inter, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, sans-serif",
+    "border": "0px none rgb(252, 252, 252)",
+    "inset": "0px",
+    "position": "relative"
+   },
+   "ghTag": "<a class=\"hero-button\" href=\"https://github.com/emilkowalski/sonner\" target=\"_blank\" rel=\"noreferrer\">GitHub</a>",
+   "ctaTag": "<button type=\"button\" data-primary=\"\" class=\"hero-button\">Render a toast</button>"
+  },
+  "dom": {
+   "section": "<section aria-label=\"Notifications alt+T\" tabindex=\"-1\" aria-live=\"polite\" aria-relevant=\"additions text\" aria-atomic=\"false\"></section>",
+   "list": "<ol tabindex=\"-1\" dir=\"ltr\" data-toast-list=\"\" data-theme=\"light\" data-y-position=\"bottom\" data-x-position=\"right\" style=\"--front-toast-height: 73.6875px; --width: 356px; --gap: 14px; --offset-top: 24px; --offset-right: 24px; --offset-bottom: 24px; --offset-left: 24px; --mobile-offset-top: 16px; --mobile-offset-right: 16px; --mobile-offset-bottom: 16px; --mobile-offset-left: 16px;\"></ol>",
+   "toasts": [
+    {
+     "html": "<li tabindex=\"0\" data-toast-item=\"\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"0\" data-front=\"true\" data-swiping=\"false\" data-dismissible=\"true\" data-type=\"normal\" data-rich-colors=\"false\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 0; --toasts-before: 0; --z-index: 3; --offset: 0px; --initial-height: 73.6875px; --front-toast-height: 73.6875px;\"><div data-content=\"\"><div data-title=\"\">Sonner</div><div data-description=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1060,
+      "y": 802.3125,
+      "width": 356,
+      "height": 73.6875,
+      "top": 802.3125,
+      "right": 1416,
+      "bottom": 876,
+      "left": 1060
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    },
+    {
+     "html": "<li tabindex=\"0\" data-toast-item=\"\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"1\" data-front=\"false\" data-swiping=\"false\" data-dismissible=\"true\" data-type=\"normal\" data-rich-colors=\"false\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 1; --toasts-before: 1; --z-index: 2; --offset: 87.6875px; --initial-height: 73.6875px; --front-toast-height: 73.6875px;\"><div data-content=\"\"><div data-title=\"\">Sonner</div><div data-description=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1068.9000244140625,
+      "y": 790.1546630859375,
+      "width": 338.199951171875,
+      "height": 70.003173828125,
+      "top": 790.1546630859375,
+      "right": 1407.0999755859375,
+      "bottom": 860.1578369140625,
+      "left": 1068.9000244140625
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    },
+    {
+     "html": "<li tabindex=\"0\" data-toast-item=\"\" data-styled=\"true\" data-mounted=\"true\" data-promise=\"false\" data-swiped=\"false\" data-removed=\"false\" data-visible=\"true\" data-y-position=\"bottom\" data-x-position=\"right\" data-index=\"2\" data-front=\"false\" data-swiping=\"false\" data-dismissible=\"true\" data-type=\"normal\" data-rich-colors=\"false\" data-swipe-out=\"false\" data-expanded=\"false\" style=\"--index: 2; --toasts-before: 2; --z-index: 1; --offset: 175.375px; --initial-height: 73.6875px; --front-toast-height: 73.6875px;\"><div data-content=\"\"><div data-title=\"\">Sonner</div><div data-description=\"\">An opinionated toast component for React.</div></div></li>",
+     "rect": {
+      "x": 1077.800048828125,
+      "y": 777.9968872070312,
+      "width": 320.39990234375,
+      "height": 66.3187255859375,
+      "top": 777.9968872070312,
+      "right": 1398.199951171875,
+      "bottom": 844.3156127929688,
+      "left": 1077.800048828125
+     },
+     "after": {
+      "content": "none",
+      "height": "auto",
+      "bottom": "auto",
+      "top": "auto",
+      "left": "auto",
+      "width": "auto",
+      "position": "static"
+     }
+    }
+   ]
+  }
+ }
+}

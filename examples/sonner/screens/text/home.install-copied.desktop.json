@@ -1,0 +1,12 @@
+[
+  {
+    "text": "Installation",
+    "tag": "h2",
+    "role": "heading"
+  },
+  {
+    "text": "npm install sonner",
+    "tag": "code",
+    "role": null
+  }
+]

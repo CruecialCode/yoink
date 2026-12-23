@@ -1,0 +1,26 @@
+
+#### swipe-mid-expanded (desktop)
+  clone vs clone (noise):
+    click Render a toast   n= 12 count≠ 0  l:0 t:0.65@115 w:0 h:0 o:0.01 ko:0
+    click Render a toast   n= 12 count≠ 0  l:0.09 t:0.58 w:0.18 h:0.04 o:0.01 ko:0.01
+      END source ["SonnerAn opini|1060,816.86,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.03x70.59|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.88,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.04x70.59|o1|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 41 count≠ 0  l:0.05 t:0.36 w:0.12 h:0.03 o:0 ko:0
+    hover 1238,838         n= 39 count≠ 0  l:0.17 t:1.41@67 w:0.33 h:0.07 o:0 ko:0.01
+    down                   n= 15 count≠ 0  l:5.06@35 t:0 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 52 count≠ 0  l:4.86@31 t:0.7@98 w:0 h:0 o:0.02 ko:0
+    hover 700,450          n= 47 count≠ 0  l:0.11 t:0.89@99 w:0.21 h:0.04 o:0 ko:0.01
+  source vs clone:
+    click Render a toast   n= 12 count≠ 0  l:0 t:0.57 w:0 h:0 o:0.01 ko:0
+      END source ["SonnerAn opini|1060,816.86,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.87,356x73.69|o0.8|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 12 count≠ 0  l:0.08 t:0.5 w:0.17 h:0.04 o:0.01 ko:0.01
+      END source ["SonnerAn opini|1060,816.89,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.04x70.59|o1|nb0|rgb(255, 255, 255)"]
+      END clone  ["SonnerAn opini|1060,816.88,356x73.69|o0.8|nb0|rgb(255, 255, 255)","SonnerAn opini|1067.48,793.96,341.04x70.59|o1|nb0|rgb(255, 255, 255)"]
+    click Render a toast   n= 40 count≠ 0  l:0.11 t:0.68@99 w:0.21 h:0.05 o:0.01 ko:0.01
+    hover 1238,838         n= 39 count≠ 0  l:0.16 t:1.33@131 w:0.31 h:0.07 o:0 ko:0.01
+    down                   n= 15 count≠ 0  l:2.41@168 t:0 w:0 h:0 o:0 ko:0
+    held                   n=  4 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    up                     n= 52 count≠ 0  l:45.99@32 t:8.48@99 w:0 h:0 o:0.13 ko:0
+    hover 700,450          n= 47 count≠ 0  l:0.11 t:0.87@148 w:0.2 h:0.04 o:0 ko:0.01

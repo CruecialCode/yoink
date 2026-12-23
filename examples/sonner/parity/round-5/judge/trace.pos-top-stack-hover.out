@@ -1,0 +1,18 @@
+
+#### pos-top-stack-hover (desktop)
+  clone vs clone (noise):
+    click top-center       n= 18 count≠ 0  l:0 t:0.71@146 w:0 h:0 o:0.01 ko:0
+      END source ["Event has been|542,19.9,356x73.69|o0.94|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|542,19.89,356x73.69|o0.94|nb0|rgb(255, 255, 255)"]
+    click top-center       n= 16 count≠ 0  l:0.03 t:0.4 w:0.07 h:0.01 o:0.01 ko:0.01
+    click top-center       n= 44 count≠ 0  l:0.03 t:0.72@115 w:0.05 h:0.01 o:0.02 ko:0.01
+    hover 720,60           n= 48 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    hover 700,450          n= 52 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+  source vs clone:
+    click top-center       n= 17 count≠ 0  l:0 t:0.94@147 w:0 h:0 o:0.01 ko:0
+      END source ["Event has been|542,19.9,356x73.69|o0.94|nb0|rgb(255, 255, 255)"]
+      END clone  ["Event has been|542,19.89,356x73.69|o0.94|nb0|rgb(255, 255, 255)"]
+    click top-center       n= 16 count≠ 0  l:0.01 t:0.3 w:0.01 h:0.01 o:0.01 ko:0
+    click top-center       n= 45 count≠ 0  l:0 t:0.59 w:0.01 h:0 o:0.01 ko:0.01
+    hover 720,60           n= 48 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0
+    hover 700,450          n= 53 count≠ 0  l:0 t:0 w:0 h:0 o:0 ko:0

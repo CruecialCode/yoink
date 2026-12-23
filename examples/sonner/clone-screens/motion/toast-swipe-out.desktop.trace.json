@@ -1,0 +1,310 @@
+{
+  "how": "trace",
+  "name": "toast-swipe-out",
+  "viewport": "desktop",
+  "selector": "@toast-front ([data-toast-item][data-front='true'])",
+  "declared": [
+    {
+      "property": null,
+      "name": "swipe-out-down",
+      "type": "CSSAnimation",
+      "duration_ms": 200,
+      "delay_ms": 0,
+      "easing": "ease-out",
+      "start_ms": 174.2
+    }
+  ],
+  "samples": [
+    {
+      "t": 8.5,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 802.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 24.3,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 802.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 41,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 802.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 57.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 802.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 74.3,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 802.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 91,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 22)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 824.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 107.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 22)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 824.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 124.3,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 33)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 835.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 140.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 44)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 846.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 157.7,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 55)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 857.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 174.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 55)",
+        "opacity": "1",
+        "rect": {
+          "x": 1060,
+          "y": 857.31,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 190.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 64.9077)",
+        "opacity": "0.865544",
+        "rect": {
+          "x": 1060,
+          "y": 867.22,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 207.7,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 74.2304)",
+        "opacity": "0.739028",
+        "rect": {
+          "x": 1060,
+          "y": 876.54,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 224.3,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 82.8741)",
+        "opacity": "0.621725",
+        "rect": {
+          "x": 1060,
+          "y": 885.19,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 241,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 91.0103)",
+        "opacity": "0.511311",
+        "rect": {
+          "x": 1060,
+          "y": 893.32,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 257.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 98.5213)",
+        "opacity": "0.40938",
+        "rect": {
+          "x": 1060,
+          "y": 900.83,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 274.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 105.418)",
+        "opacity": "0.315786",
+        "rect": {
+          "x": 1060,
+          "y": 907.73,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 291,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 111.713)",
+        "opacity": "0.23036",
+        "rect": {
+          "x": 1060,
+          "y": 914.03,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 307.6,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 117.176)",
+        "opacity": "0.156219",
+        "rect": {
+          "x": 1060,
+          "y": 919.49,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 324.2,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 121.78)",
+        "opacity": "0.0937346",
+        "rect": {
+          "x": 1060,
+          "y": 924.09,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 340.9,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 125.4)",
+        "opacity": "0.0446139",
+        "rect": {
+          "x": 1060,
+          "y": 927.71,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    },
+    {
+      "t": 357.7,
+      "values": {
+        "transform": "matrix(1, 0, 0, 1, 0, 127.811)",
+        "opacity": "0.0118977",
+        "rect": {
+          "x": 1060,
+          "y": 930.12,
+          "w": 356,
+          "h": 73.69
+        }
+      }
+    }
+  ],
+  "start_ms": 174,
+  "end_ms": 374,
+  "duration_ms": 200,
+  "easing": "ease-out",
+  "stopped_by": "quiet"
+}

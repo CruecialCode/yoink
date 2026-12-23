@@ -1,0 +1,14 @@
+/* toast: the card that rises in. evidence: screens/motion/toast-enter.desktop.trace.json, ledger motion-toast-enter-desktop */
+.toasts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-unit); }
+.toast {
+  background: var(--color-surface-2);
+  border: 1px solid #ededed; /* yoink-allow: the hairline grey is not among the drafted colour tokens */
+  border-radius: var(--radius-control);
+  padding: 12px var(--space-step-2); /* yoink-allow: the 12 px inset is off the drafted spacing steps */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* yoink-allow: the toast shadow appears only once a toast exists, after the digest */
+  opacity: 0;
+  transform: translateY(60px);
+  transition: transform 400ms ease, opacity 400ms ease; /* yoink-allow: the 400 ms comes from the trace; the digest never saw a toast */
+}
+.toast.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .toast { transition: none; } }

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Step 0 of every use of the skill: fast-forward it from its origin. Always exits 0.
+command -v node >/dev/null 2>&1 || { echo 'yoink: node is not on PATH: no auto-update, carrying on'; exit 0; }
+exec node "$(dirname "$0")/yoink.mjs" update "$@"

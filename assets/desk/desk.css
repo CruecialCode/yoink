@@ -1,0 +1,201 @@
+#made {
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--ink);
+  background: radial-gradient(ellipse 58% 65% at 26% 7%,#fff9ea9e,transparent),linear-gradient(162deg,#efe6d8, var(--cream) 67%);
+  padding: clamp(72px,7.3vw,180px) var(--frame) 0;
+}
+.receipts {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.receipts h2 {
+  flex: none;
+  margin-left: -.045em;
+  font-size: clamp(52px,7.1vw,210px);
+  font-weight: 525;
+  letter-spacing: -.075em;
+  line-height: 1.02;
+}
+.receipts p {
+  font-size: clamp(17px,1.45vw,32px);
+  line-height: 1.38;
+  max-width: 20.6em;
+  margin-top: .44em;
+  color: var(--letter);
+  font-weight: 425;
+  text-wrap: pretty;
+}
+.receipts a { min-height: 44px; color: #923711; gap: .28em; font-weight: 535 }
+.receipts a:hover { text-decoration: underline; text-underline-offset: .18em }
+.receipts a svg { width: .95em }
+.takes {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 1.4vw;
+  margin: clamp(28px,3.7vw,96px) auto 0;
+  padding-bottom: clamp(52px,6.3vw,162px);
+  border-bottom: 1px solid #35250a36;
+}
+.takes > * {
+  display: block;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+}
+.takes :focus-visible { outline-color: #a94016 }
+.takes .handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .34em;
+  font-size: clamp(15px,1.21vw,28px);
+  letter-spacing: -.027em;
+  font-weight: 555;
+  min-height: 44px;
+  margin-top: .8em;
+}
+.handle svg { width: 1em; height: 1em }
+.tape { position: relative }
+#listen-back { display: block; width: 100% }
+#listen-back .handle { width: 50%; justify-content: end; padding-right: .8em }
+#listen-back .handle svg { width: .86em; height: .86em }
+#score-link { position: absolute; bottom: 0; left: 50%; padding-left: .8em }
+#score-link::before { content:""; position:absolute; height:1.05em; width:1px; background:#36231144; left:0 }
+.paper {
+  --lift: 0;
+  display: grid;
+  aspect-ratio: .95;
+  place-items: center;
+  position: relative;
+  container-type: inline-size;
+  pointer-events: none;
+}
+.paper img { display: block; width: 100%; height: auto; pointer-events: none }
+.paper > span {
+  --rise: calc(var(--lift)*var(--lift));
+  pointer-events: auto;
+  position: relative;
+  transform:
+    translate(calc(var(--slide) * var(--rise)),calc(72cqw * var(--rise)))
+    rotate(calc(var(--turn) + var(--lift) * var(--swing)))
+    scale(calc(1 + .1 * var(--rise)));
+  box-shadow: .18cqw .54cqw .6cqw #35200836, .5cqw 1.7cqw 1.9cqw #3c230c32, 2.1cqw 5cqw 5cqw -1.4cqw #3d200e26;
+  transition: scale .26s, translate .26s, rotate .26s;
+}
+.cassette {
+  --turn: -9deg;
+  --swing: 34deg;
+  --slide: 44cqw;
+  width: 99%;
+}
+.paper .cassette { box-shadow: none }
+.cassette::before {
+  content: "";
+  position: absolute;
+  inset: 5% 2% 4%;
+  border-radius: 3.5%;
+  box-shadow: .28cqw 1.1cqw .8cqw #572a11a3, .75cqw 3.6cqw 3cqw #351c0757, 2.5cqw 7.5cqw 7cqw -1.2cqw #471f0938;
+}
+.cassette img + img {
+  position: absolute;
+  width: 15.096%;
+  left: 29.567%;
+  top: 44.54%;
+  translate: -50% -50%;
+  border-radius: 50%;
+}
+/* Same tape speed, two different winding radii. */
+.cassette img:last-child { left: 70.433% }
+.playing .cassette img + img { animation: wind 2.68s steps(36) infinite }
+.playing .cassette img:last-child { animation-duration: 1.79s; animation-timing-function: steps(24) }
+@keyframes wind { to { rotate: -360deg } }
+.ticket {
+  --turn: 6deg;
+  --swing: -24deg;
+  --slide: 12cqw;
+  width: 68%;
+  border-radius: .7cqw 1cqw 1cqw .7cqw;
+  background: #eedab3;
+  padding: 0 .42cqw .77cqw 0;
+}
+.ticket img { border-radius: inherit }
+.instant {
+  --turn: -6deg;
+  --swing: 28deg;
+  --slide: -14cqw;
+  width: 91%;
+  background: linear-gradient(112deg,#f9f8ef,#fffef9 48%,#fff 71%,#ece9df);
+  padding: 4cqw 4cqw 0;
+}
+.instant > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 14cqw;
+  color: #292b2f;
+  font: italic 400 9cqw/1 "Times New Roman",Times,serif;
+  letter-spacing: -.065em;
+}
+.instant svg { width: 7.2cqw; height: 7.2cqw; stroke-width: 2.2; color: #ed4710 }
+.lp {
+  --turn: 7deg;
+  --swing: -42deg;
+  --slide: -32cqw;
+  width: 78%;
+  margin-right: 17%;
+}
+.lp .vinyl {
+  inset: 1%;
+  width: 98%;
+  height: 98%;
+  scale: 1;
+  rotate: -72deg;
+  z-index: -1;
+  translate: calc(23% * (1 - var(--lift))) 0;
+  transition: right .36s, left .36s;
+  box-shadow: inset 0 0 0 .4cqw #ffeedc63, inset 0 0 0 .88cqw #9219004c, .6cqw 1cqw 2.8cqw #6529094f;
+}
+.ticket::after,.lp::after,.instant::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #432c0712;
+  background: linear-gradient(120deg,#fff2,transparent 35%,transparent 82%,#2919051a);
+}
+.lp::after,.ticket::after {
+  background: linear-gradient(90deg,#1114,#fff2 1%,#0001 2.5%,#fff1 4%,transparent 7%),
+    linear-gradient(135deg,#fff1,transparent 50%,#0806030e);
+}
+#postcard.wide { width: min(96vw,1140px); height: min(94dvh,885px) }
+@media (hover:hover) {
+  .takes > :hover .paper > span { scale: 1.05; translate: 0 -3cqw; rotate: calc(-.55 * var(--turn)) }
+  .takes > :hover .lp .vinyl { left: 11% }
+  .takes a:hover .handle,.tape :hover .handle,#score-link:hover { color: #923711 }
+}
+@media (max-width: 900px) {
+  .takes .handle { font-size: 14px; gap:.25em }
+  .receipts p { max-width: 18em }
+}
+@media (min-width: 540px) and (max-width: 720px) and (orientation: landscape) {
+  #made { padding-top: 26px }
+  .receipts { gap: 1em }
+  .receipts h2 { font-size: 6.7vw }
+  .receipts p { font-size: 14px; margin: 0 }
+  .receipts a { font-size: 13px; min-height: 36px }
+  .takes { margin-top: 12px; padding-bottom: 24px }
+  .takes .handle { margin-top: 0; font-size: 13px }
+}
+@media (max-width: 720px) and (orientation: portrait), (max-width: 539px) {
+  #made { padding-top: clamp(46px,11vw,84px) }
+  .receipts { display: block }
+  .receipts h2 { font-size: 10.8vw }
+  .receipts p { max-width: 23em; font-size: clamp(16px,4.32vw,21px); margin-top: .88em }
+  .receipts a { font-size: .95em }
+  .takes { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4vw 2.6vw; margin-top: 4vw }
+  .takes .handle { margin-top: 0; font-size: clamp(14px,3.85vw,19px) }
+}
+@media(max-width:355px) {
+  .takes .handle { font-size: 13px; gap: .2em }
+  #postcard > div { font-size: 13px; padding-inline: 11px 5px }
+  #postcard a { margin-right: 0 }
+}

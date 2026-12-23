@@ -1,0 +1,79 @@
+{
+  "scanned_at": "2026-12-10T09:18:19Z",
+  "side": "source",
+  "catalog": {
+    "entries": 98,
+    "version": "84da5068f193"
+  },
+  "inputs": {
+    "digest": "taste/measure/digest.json",
+    "copy": "taste/measure/copy.json",
+    "stylesheet": "taste/measure/styles.css",
+    "html": "taste/measure/dom.html",
+    "page": "https://sonner.emilkowal.ski"
+  },
+  "candidates": [
+    {
+      "id": "interaction-celebratory-toast",
+      "area": "interaction",
+      "severity": 1,
+      "name": "A toast for what you can already see",
+      "hits": [
+        {
+          "kind": "text",
+          "scope": "all",
+          "evidence": "taste/measure/copy.json",
+          "found": [
+            "Success",
+            "success"
+          ],
+          "count": 2
+        }
+      ],
+      "questions": [
+        "After each action, does a toast confirm something the screen already shows?"
+      ],
+      "intentional_when": "The effect is invisible or remote (an email sent, a background job queued, a copy to the clipboard), or the action failed and the toast carries the recovery"
+    }
+  ],
+  "judge_only": [
+    {
+      "id": "code-component-drift",
+      "area": "code",
+      "severity": 2,
+      "name": "The same button in five stylings",
+      "questions": [
+        "Collect every primary button across the captured screens: is it one recipe, or several near-duplicates?"
+      ],
+      "intentional_when": "The variants are named in a design system (primary, secondary, destructive, compact) and each is used for its role"
+    },
+    {
+      "id": "imagery-crude-svg-illustration",
+      "area": "imagery",
+      "severity": 2,
+      "name": "Hand-coded SVG illustration",
+      "questions": [
+        "Is any illustration built from a handful of primitive SVG shapes, rather than drawn by an illustrator or captured from the product?"
+      ],
+      "intentional_when": "An illustrator's work exported as SVG in a style consistent across the brand, or a real diagram, chart or map of the product's data"
+    },
+    {
+      "id": "layout-hero-misses-screen",
+      "area": "layout",
+      "severity": 2,
+      "name": "A hero that misses its screen",
+      "questions": [
+        "At 1280 by 800 and 1440 by 900, are the headline, the supporting line, the primary action and the visual all inside the first screen, with no dead band below them?"
+      ],
+      "intentional_when": "The cut is a composed tease (the next section or a product image is meant to peek above the fold) and it holds at every common viewport"
+    }
+  ],
+  "skipped": [],
+  "score": {
+    "hits": 1,
+    "weighted": 1,
+    "by_area": {
+      "interaction": 1
+    }
+  }
+}
