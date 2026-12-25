@@ -8,7 +8,7 @@ Follow the busiest path, the most valuable path and the path a devoted minority 
 
 Check actual use against Help, release notes, fee schedules, customer complaints and demonstrations. Open menus, settings, history, notifications and recovery paths. Change roles. Start empty, then try an account with years of work. Find what a regular can do in a second that a newcomer misses. Capture the spacing, visible choices, default selection, motion, sound and deliberate silences that make it easy.
 
-For each distinct action, keep the **source, actor, starting state, action, consequence, evidence and destination** together in the existing inventory. Include what changes for other people and what persists. Give each action a home in the same place, a shared feature, an explicit substitute, or a reason it falls outside the brief. Mark unobserved or unfinished cases open. A clean screen earns no credit for deleting the hard case.
+For each distinct action, keep the **source, actor, starting state, action, consequence, evidence and destination** together in the existing inventory. Include what changes for other people and what persists. Give each action a home in the same place, a shared feature or an explicit substitute that is as easy to find and takes no more steps. Leaving one out needs the owner's own words. A reason you wrote yourself doesn't count. Mark unobserved or unfinished cases open. A clean screen earns no credit for deleting the hard case. [Keep the list and let it fail the design](kept.md).
 
 ## Follow the money and the repeat visit
 

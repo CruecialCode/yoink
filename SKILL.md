@@ -10,7 +10,9 @@ For a new run in an installed clone, run `sh <skill>/scripts/yoink-update`. Rere
 
 Use [the Yoink skill](skills/yoink/method.md) for the work itself. Its companions live beside it in `skills/`. Follow the requested depth, from a single question to a working replica. Keep the faithful version available when the user wants to branch into Dream.
 
-When a product should absorb a successful rival, [study why people stay](skills/yoink/references/competition.md). Start from its design. Account for every relevant capability, trace the behavior that sustains the business and show where each promise will live in the host product.
+When a product should absorb a successful rival, [study why people stay](skills/yoink/references/competition.md). Start from its design. Account for every capability, trace the behavior that sustains the business and show where each promise will live in the host product.
+
+Before a redesign, a port or a simplification, [list everything people can do](skills/yoink/references/kept.md). Nothing leaves that list, or gets harder to find, without the owner's own words. Make it calmer by taking out text and showing things as pictures.
 
 For a field study, follow [the same decision across works](skills/yoink/references/field-study.md). Look for the change a maker paid for and the change a user could feel. Keep a case that resists the emerging story.
 

@@ -14,7 +14,7 @@ Follow the request. For a question, answer it. For a study, leave the next maker
 
 Experience the original. Pin down the edition and conditions. Get a wide view of what’s there, then follow one real example all the way through. What does the next person get? What changes for the next use? Look for sources that show the actual work in use, how it was made and what it promises. When choosing where to look, favor a missing part of that story over another mention of the subject.
 
-For a competitive product, [find the reasons someone would keep using the original](references/competition.md). Preserve its design as the comparison. Account for quiet features as carefully as the main attraction. Use actual behavior and economics to decide which path deserves the shortest route.
+For a competitive product, [find the reasons someone would keep using the original](references/competition.md). Preserve its design as the comparison. Account for quiet features as carefully as the main attraction. [List everything a person can do, and how they find it](references/kept.md), before anyone redraws it. Use actual behavior and economics to decide which path deserves the shortest route.
 
 Follow the [source trail](references/sources.md) to the people who made those choices. Compare their account with a discarded attempt, a devoted user's workaround or a critic's objection. What did they go to ridiculous lengths to get right? Where else can you see that priority, even when things go wrong?
 
@@ -38,4 +38,4 @@ For software, run `Y journeys scan` on the ledger. Compare two independent clien
 
 Show the result, the most revealing comparison and what remains different, substituted or unknown. Keep invented details and proposed fixes out of the baseline. Distinguish what you haven’t checked from what can’t be known. Give the next observation that would settle it. For reuse, give the cue, the choice, the evidence and when to break the rule. Try it on new material.
 
-When the user wants a departure, give **Dream** the baseline, the effect worth keeping, the evidence and the new ambition. Carry over a disagreement the new work can settle. Change the copy separately. Without Dream, try the strongest alternative yourself. Replay what must survive.
+When the user wants a departure, give **Dream** the baseline, the effect worth keeping, the evidence, the new ambition and the list of abilities. A departure can move, merge or redraw any of them. Losing one, or hiding a visible one behind a word or a gesture, takes the owner's own words. `node scripts/kept.mjs` [checks the list](references/kept.md#let-the-list-fail-the-design). Carry over a disagreement the new work can settle. Change the copy separately. Without Dream, try the strongest alternative yourself. Replay what must survive.

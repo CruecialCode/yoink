@@ -65,6 +65,7 @@ intended difference from the source, and nothing else may differ.
    "protects": ["soul-stack", "soul-swipe"],
    "source_value": "bottom offset 16 px",
    "replacement": {"value": "bottom offset 16 px plus the safe-area inset", "drawn_from": "token space.step-4, already used for the desktop offset"},
+   "kept": "Toasts open, stack and dismiss as before, above the action bar",
    "why": "The offset ignores the home indicator; 14 people report covered buttons",
    "status": "planned"}]}
 ```
@@ -78,6 +79,10 @@ Rules, all enforced by `Y idealize check`:
 - **The replacement comes from the product's own human signals**: its palette, its type, its
   motion, its spacing. `drawn_from` names the token, rule or soul decision it reuses. Nothing is
   imported from generic good taste: that is how the average creeps back in.
+- **Nobody loses an ability.** A change to a screen, state, element, interaction, data or backend
+  row says in `kept` where a person does the same thing afterwards, as easy to find and in no more
+  steps. To take it away, quote the owner in `user_approved`. Slop is wording and decoration.
+  Something a person can do is never slop. [How to keep the list](../skills/yoink/references/kept.md).
 - **The budget**: at most 15 percent of ledger rows changed, and zero protected rows. Removing
   slop usually means deleting or quieting, so most changes are small.
 - A plan with no changes is valid. Some sources are already clean; say so.

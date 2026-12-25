@@ -27,6 +27,7 @@ function change(extra = {}) {
     rows: ['el-toast-offset'], protects: ['soul-stack'],
     source_value: 'bottom offset 16 px',
     replacement: { value: 'bottom offset 16 px plus the safe-area inset', drawn_from: 'token space.step-4, already used for the desktop offset' },
+    kept: 'Toasts open, stack and dismiss as before, above the action bar',
     why: 'The offset ignores the home indicator; 14 people report covered buttons', status: 'planned', ...extra,
   };
 }
@@ -66,6 +67,12 @@ describe('idealize check', () => {
 
   test('a plan with no changes is valid', () => {
     assert.deepEqual(checkIdealize(setup({ plan: { budget: { max_changed_share: 0.15 }, changes: [] } })), []);
+  });
+
+  test('taking an ability away needs a home for it or the owner\'s words', () => {
+    const plan = (extra) => ({ budget: { max_changed_share: 0.15 }, changes: [change(extra)] });
+    assert.match(checkIdealize(setup({ plan: plan({ kept: ' ' }) })).join('\n'), /what a person can see or do \(el-toast-offset\)/);
+    assert.deepEqual(checkIdealize(setup({ plan: plan({ kept: undefined, user_approved: 'Drop it, I never use it' }) })), []);
   });
 
   const rules = [

@@ -53,7 +53,7 @@ assets still need a side-by-side comparison against the source and the restraint
 
 ## The rule for divergence
 
-Preserve the source's restraint. When the brief calls for [integration into an existing product](../skills/yoink/references/competition.md), a capability can move into shared search, identity, settings or another familiar place. Follow the same object there and back. Keep every applicable action reachable. A new control earns its place by making a specific decision clearer or a frequent journey easier. Check the result beside the unchanged baseline.
+Preserve the source's restraint. When the brief calls for [integration into an existing product](../skills/yoink/references/competition.md), a capability can move into shared search, identity, settings or another familiar place. Follow the same object there and back. Keep every action, as easy to find and in no more steps, and [run the list](../skills/yoink/references/kept.md#let-the-list-fail-the-design). A new control earns its place by making a specific decision clearer or a frequent journey easier. Check the result beside the unchanged baseline.
 
 ## Done when
 

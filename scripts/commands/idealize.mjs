@@ -7,7 +7,8 @@ import { loadLedger, readSoul } from './ledger.mjs';
 import { readRules } from './intent.mjs';
 
 export const usage = `Y idealize check [--run D] [--json]   every change cites a fix complaint or a slop ruling, names its
-                                      rows, touches no protected row, and the total is within budget
+                                      rows, touches no protected row, says where each ability lives now,
+                                      and the total is within budget
 Y idealize render                    write idealize.md from idealize.json
 Y idealize status                    planned or applied, and whether its ideal- row is matched, per change
 Rules: references/stage-7-spec.md. Taste alone is never a reason.`;
@@ -15,6 +16,9 @@ Rules: references/stage-7-spec.md. Taste alone is never a reason.`;
 const isMap = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = (v) => (Array.isArray(v) ? v : []);
 const STATUSES = ['planned', 'applied'];
+// Rows a person would notice losing. Words, colours, timing and sound can change without taking anything away.
+const ABILITIES = new Set(['screen', 'state', 'element', 'interaction', 'data', 'backend']);
+const said = (v) => typeof v === 'string' && v.trim() !== '';
 
 function loadPlan(runDir) {
   const file = paths(runDir).idealizeJson;
@@ -119,6 +123,10 @@ export function checkIdealize(runDir) {
       const row = rows.get(r);
       if (ledger && !row) err(`row ${r} is not in the ledger`);
       else if (row && row.protected) err(`row ${r} is protected (${row.soul}): the idealization plan can never change it`);
+    }
+    const able = arr(c.rows).filter((r) => ABILITIES.has(rows.get(r)?.kind));
+    if (able.length && !said(c.kept) && !said(c.user_approved)) {
+      err(`changes what a person can see or do (${able.join(', ')}): say in kept where they do it now, as easy to find and in no more steps, or quote the owner letting it go in user_approved`);
     }
     for (const s of arr(c.protects)) if (!soulIds.has(s)) err(`protects ${s}, which is not a decision in intent/soul.md`);
 

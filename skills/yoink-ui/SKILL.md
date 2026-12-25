@@ -6,7 +6,7 @@ license: MIT
 
 # Yoink · Interfaces
 
-Give someone the same ability. A menu that looks right while open can still disappear on the way to its second item.
+Give someone the same ability. A menu that looks right while open can still disappear on the way to its second item. When the new screen is meant to be simpler, [account for everything the old one could do](../yoink/references/kept.md) and take out words instead.
 
 ## Start at the end of a real task
 

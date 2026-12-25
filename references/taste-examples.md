@@ -48,7 +48,7 @@ asked for precisely, and a before, after and why table for every change.
 | Ruling soul versus slop | A physical, specific, costly interaction is almost always soul. A decorative effect that responds to nothing is a candidate for slop |
 | Writing rules | Prefer the rule that protects calm: the smallest text size, the count of accents, where borders are allowed |
 | The `Application` piece | Apply the taste to something quiet (a settings row, an empty state) and see whether it still reads as the product without its logo |
-| Idealizing | Remove before you add. The improvement is nearly always less: one fewer border, one fewer label, a consistent gap |
+| Idealizing | Remove before you add. The improvement is nearly always less: one fewer border, one fewer label, a consistent gap. Never one fewer thing a person can do |
 | Judging | "Would a person who loves the original recognise this at once?" beats "is this attractive?" |
 
 ## The anti-pattern this guards against
