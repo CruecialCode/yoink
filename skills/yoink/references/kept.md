@@ -47,6 +47,16 @@ node scripts/kept.mjs abilities.tsv
 
 Here `a2` fails. Sorting still works and one key is saved, yet nobody can see that it exists. `a3` passes because the owner chose it. A row without proof stays open. Exit 0 means every ability has a place that is as easy to find, takes no more steps and has been seen working.
 
-Then test the list itself. Ask a regular to do ten real jobs in both versions, counting steps and pauses. Ask what they can't do any more. Whatever they name that has no row is the most useful thing you will learn. Add it and look for its neighbors.
+Then test the list itself. Ask a regular to do ten [real jobs](#the-list-looks-back-jobs-look-forward) in both versions, counting steps and pauses. Ask what they can't do any more. Whatever they name that has no row is the most useful thing you will learn. Add it and look for its neighbors.
 
 Pass the finished list on with the baseline. The next redesign starts from it.
+
+## The list looks back. Jobs look forward.
+
+Every row can pass while the work stays undone. In one rebuild more than nine in ten old abilities had a home, and a tester with real jobs finished 28 of 55.
+
+Take the jobs from what users write to each other, in forums, reviews and support threads. Keep the wording, what they had in hand and what they did by hand because no tool did it. Write down the search that counts each job, and read twenty random hits to learn how many were really about it. A phrase can be common and mean something else.
+
+Walk the most frequent ones with the writer's own kind of material. Mark each `works`, `half` or `no`. It works when a tired person gets it done without guessing. If you had to read the code to find something, it isn't there. Press on until the answer appears and check that it is true. A control with the right words on it proves that somebody wrote the words.
+
+Turn the walks into tests in words of your own. The messages stay where you read them. No names, no links to people, no text of theirs in the project.

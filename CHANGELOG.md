@@ -6,7 +6,7 @@ All notable changes to Yoink are recorded here. The format follows
 
 ## Unreleased
 
-- [Simplify without losing anything](skills/yoink/references/kept.md). List every ability and how people find it, then run `node scripts/kept.mjs LIST.tsv`. It fails when one goes missing, gets harder to find or takes more steps without the owner's own words. `Y idealize check` asks the same of every planned change.
+- [Simplify without losing anything](skills/yoink/references/kept.md). List every ability and how people find it, then run `node scripts/kept.mjs LIST.tsv`. It fails when one goes missing, gets harder to find or takes more steps without the owner's own words. Then [walk real jobs](skills/yoink/references/kept.md#the-list-looks-back-jobs-look-forward) taken from what users write to each other: a complete list can still leave the work undone. `Y idealize check` asks the same of every planned change.
 
 - [Check small movements against a second landmark](skills/yoink-motion/references/cues.md#did-the-subject-shift-with-the-camera) with `Y motion --cue change --anchors x,y,x,y`. Uncertain matches leave a gap. Package studies repeat both measurements.
 

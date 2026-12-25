@@ -41,3 +41,7 @@ ffmpeg -v error -n -i clip.mov -vn -c:a pcm_s24le listen.wav
 Pick a time inside the event. Verify a detail that distinguishes adjacent states. For a canceled edit, the intermediate value must change before the original returns. Three filenames can describe the same frame. Check that the frame and audio actually contain it. For precise timing, inspect presentation timestamps in the source. A still or a re-encoded preview cannot establish the original cadence.
 
 For a quick local demonstration from the `yoink` folder, run `node scripts/demo.mjs` with Node 22+. [Seven drawer releases](releases.json) distinguish position from momentum. To fit your own measurements, give the script a JSON file in that format. The search covers whole-percent thresholds from 1 to 100 and lookahead from 0 to 300 ms in steps of 10. A unique fit in that family still needs a fresh gesture.
+
+## Keep the ruler apart from the part
+
+A check that shares a step with the thing it checks shares its mistakes. A search was scored against a list of words cut by the same script that had built its dictionary. Both had lost the same names, so it scored 96 out of 100. Counted again from the raw messages it was 82. Take the expected answers from the source, by another route, before you look at a score. When a number is better than you hoped, look at how the test was made first.
