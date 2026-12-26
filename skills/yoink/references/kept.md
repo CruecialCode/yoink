@@ -51,6 +51,8 @@ Then test the list itself. Ask a regular to do ten [real jobs](#the-list-looks-b
 
 Pass the finished list on with the baseline. The next redesign starts from it.
 
+Check the printed total against the inventory. A silent command or a file with only headings proves nothing. Open the evidence for each important action. Try it once while earlier work is still loading, then after quitting and reopening. Capture the press and its result. In a long list, verify the identity of the item that opened. A control can be visible and still move under the pointer when a background answer arrives.
+
 ## The list looks back. Jobs look forward.
 
 Every row can pass while the work stays undone. In one rebuild more than nine in ten old abilities had a home, and a tester with real jobs finished 28 of 55.

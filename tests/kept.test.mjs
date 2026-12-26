@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { check } from '../skills/yoink/scripts/kept.mjs';
 
 const HEAD = 'id\tcan\twas_seen\twas_steps\tnow\tnow_seen\tnow_steps\tproof\tcut';
@@ -30,16 +31,29 @@ describe('nothing a person could do goes missing', () => {
     assert.deepEqual(verdict('a', 'Preview a swap', '', '', 'Point at a card', 'point', '0', '', ''), ['open', false]);
     assert.deepEqual(verdict('a', 'Preview a swap', '', '', 'Point at a card', 'point', '0', 'x.mp4', ''), ['new', true]);
   });
-  test('the command: 0, 1 and 2, with a path that has spaces', () => {
+  test('the command: 0, 1 and 2, with a path that has spaces', (t) => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kept test '));
-    const run = (text) => { const f = path.join(dir, 'a list.tsv'); fs.writeFileSync(f, text); return spawnSync(process.execPath, [new URL('../skills/yoink/scripts/kept.mjs', import.meta.url).pathname, f], { encoding: 'utf8' }); };
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const run = (text) => { const f = path.join(dir, 'a list.tsv'); fs.writeFileSync(f, text); return spawnSync(process.execPath, [fileURLToPath(new URL('../skills/yoink/scripts/kept.mjs', import.meta.url)), f], { encoding: 'utf8' }); };
     const good = run(list(['a', 'Print', 'press', '2', 'Share', 'press', '2', 'x.png', '']));
     assert.equal(good.status, 0, good.stderr);
     const bad = run(list(['a', 'Print', 'press', '2', '', 'gone', '', '', '']));
     assert.equal(bad.status, 1);
     assert.match(bad.stdout, /Lost, and nobody who owns the work said so \(1\):\n {2}a {2}Print/);
     assert.equal(run('can\tnow\nPrint\tShare\n').status, 2);
+    assert.equal(run(list()).status, 2);
     assert.equal(run(list(['a', 'Print', 'hidden', '2', 'Share', 'press', '2', 'x', ''])).status, 2);
-    fs.rmSync(dir, { recursive: true });
+    assert.equal(run(list(['a', 'Print', 'constructor', '2', 'Share', 'press', '2', 'x', ''])).status, 2);
+  });
+  test('an installed skill linked into a path with spaces still rejects a lost control', (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'linked skill '));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const skill = path.join(dir, 'yoink');
+    fs.symlinkSync(fileURLToPath(new URL('../skills/yoink', import.meta.url)), skill, 'junction');
+    const file = path.join(dir, 'inventory.tsv');
+    fs.writeFileSync(file, list(['a', 'Sort', 'view', '1', 'Type sort', 'know', '1', 'trace', '']));
+    const run = spawnSync(process.execPath, [path.join(skill, 'scripts', 'kept.mjs'), file, '--json'], { encoding: 'utf8' });
+    assert.equal(run.status, 1, run.stderr);
+    assert.equal(JSON.parse(run.stdout).lost, 1);
   });
 });

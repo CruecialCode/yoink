@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Did anything a person could do go missing? Reads one tab separated list, before beside after.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export const usage = `node kept.mjs LIST.tsv [--json]
@@ -28,6 +28,7 @@ export function read(text) {
   const head = lines[0].split('\t').map((h) => h.trim());
   const missing = NEED.filter((n) => !head.includes(n));
   if (missing.length) throw new Error(`no column ${missing.join(', ')}`);
+  if (lines.length === 1) throw new Error('the list has headings but no abilities');
   return lines.slice(1).map((l, i) => {
     const cells = l.split('\t');
     if (cells.length > head.length) throw new Error(`line ${i + 2} has ${cells.length} cells, the first line has ${head.length}`);
@@ -46,7 +47,7 @@ const steps = (row, key) => {
 export function judge(row) {
   if (!row.can) throw new Error(`line ${row.line}: nothing in "can"`);
   for (const k of ['was_seen', 'now_seen']) {
-    if (row[k] && !(row[k] in EASE)) throw new Error(`line ${row.line}: ${k} is "${row[k]}", not one of ${Object.keys(EASE).join(', ')}`);
+    if (row[k] && !Object.hasOwn(EASE, row[k])) throw new Error(`line ${row.line}: ${k} is "${row[k]}", not one of ${Object.keys(EASE).join(', ')}`);
   }
   const [was, now] = [EASE[row.was_seen] ?? 0, EASE[row.now_seen] ?? 0];
   const [before, after] = [steps(row, 'was_steps'), steps(row, 'now_steps')];
@@ -91,4 +92,9 @@ function main(args) {
   return result.ok ? 0 : 1;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) process.exitCode = main(process.argv.slice(2));
+// Installed skills often sit behind a directory symlink. Older Node versions
+// resolve that link for the module URL and keep the original spelling in argv.
+const entry = process.argv[1];
+if (import.meta.main ?? (entry && existsSync(entry) && import.meta.url === pathToFileURL(realpathSync(entry)).href)) {
+  process.exitCode = main(process.argv.slice(2));
+}
